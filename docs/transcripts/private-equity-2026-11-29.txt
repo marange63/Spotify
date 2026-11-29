@@ -1,0 +1,45 @@
+Good morning. It's Sunday, November 29th, and here's where the private equity machine stands.
+
+The new fact this week is a filing. GTCR is already the largest shareholder in Global Payments. Its latest SEC filing switched from a passive holder's disclosure to an activist-style one. That filing flags that GTCR may submit a proposal to acquire the company, in a deal reported at roughly 50 billion dollars.
+
+That's a formal signal of intent, but it stops well short of a bid. The filing says GTCR "has not made a final decision." There is still no per-share price and no premium. That 50 billion is a reported deal size, not a disclosed price. The same filing puts GTCR's stake at 16.35 percent, a touch above the figure we gave last Monday. That move comes from a later share count, not from GTCR buying more stock.
+
+Now the money behind the deal. On Friday we said Blackstone, Apollo and Warburg Pincus were reportedly in talks to help finance it. What we didn't know was what kind of money they would bring. It could be equity alongside GTCR, or it could be their credit arms lending into the deal. The Reuters report behind that story, relayed secondhand and citing unnamed people familiar with the matter, gives a partial answer. The three firms are discussing "equity or preferred equity investments." Treat that as a closer read of the reporting we cited Friday, not a fresh scoop.
+
+Straight equity is one of the two options we floated Friday. It would mean three large balance sheets sharing GTCR's residual risk. Preferred equity is a third option we didn't pose. Preferred sits senior to GTCR's common. It carries a contractual return. And it leaves GTCR's common equity holding most of the downside. So if the mix leans preferred, this is credit-like capital in an equity wrapper. The risk-sharing would be real, but tiered, and narrower than "three mega-managers club up" sounds. Nobody has disclosed the split between common and preferred, or any firm's ticket. And no agreement exists with any of the three.
+
+So the takeaway is this. Rival mega-managers are lining up as financing partners on another sponsor's megadeal. But the deal is being assembled in public, one disclosure at a time, and nothing is confirmed.
+
+That raises an obvious question. If the big sponsors have record capital, why club the equity at all? Look at the firm that left. Clayton, Dubilier and Rice was GTCR's partner on the earlier joint bid for Global Payments, before that bid fell apart. For days, this show read that collapse as a sign the megadeal buyer pool had gotten short.
+
+CD&R's own fundraising undercuts that read. Per Bloomberg, relayed by Private Equity Wire, CD&R has raised about 20 billion dollars for its thirteenth flagship fund. That's roughly double the pace of its predecessor. The prior fund drew about 10 billion dollars over a comparable early stretch, back in 2023.
+
+So raw capital was not CD&R's constraint. Our inference is that the binding limit is concentration inside a single fund. No flagship wants one deal of roughly 50 billion dollars, debt included, to dominate its book. That would explain why GTCR is talking to three firms rather than one. Nothing reported ties CD&R's fundraising to its exit from the bid, so treat that link as ours.
+
+Now the skeptic's discount on CD&R. The 20 billion is an interim, reported figure against a 26 billion dollar target, not a final close and not a CD&R disclosure. One top brand raising fast says nothing about the median fund. It's evidence of limited partners concentrating on proven names, not of a healed fundraising market. And committed capital isn't deployed capital. A bigger fund is more dry powder that has to go to work at today's entry multiples. So fundraising is working, but for the brands, and that's concentration rather than breadth.
+
+So the money keeps coming in at the top. What do managers earn on it, and what do limited partners get back? Carlyle's third-quarter call, per a third-party transcript, is the cleanest illustration. Fee-related earnings were 293 million dollars for the quarter, at a 47 percent margin. Year to date, that fee line is a record.
+
+Now set the carry against that same quarter. Realized performance revenue was 100 million dollars, up fivefold from a year ago. By our arithmetic, that's off a base of about 20 million dollars. So in the quarter, carry came to roughly a third of fee earnings. That's real growth, but from a tiny base, and it's small next to a fee line running at a record. Carlyle's management said it plainly on the call. It is "still going to take the industry a bit of time to digest the capital that is a bit trapped." That's a candid admission from inside the business. The management company is printing record fees on committed capital while limited partners' cash sits stuck.
+
+Carlyle does have a pipeline. Management cited "almost $6 billion of deals already signed up for exits" coming through in the fourth quarter. But signed is not closed. And that figure is deal value, not proceeds or carry to Carlyle. So the test is whether Carlyle's next results show it arriving as cash.
+
+The counterpoint is KKR. On its own third-quarter call, KKR said its sale of the insurance brokerage USI is expected to deliver about six times its cost on the original 2017 investment. But it's one asset. The sale is still expected, not booked. And a roughly nine-year hold clearing at six times is exactly the outlier the industry likes to present as typical.
+
+So the firm-by-firm picture is this. Fees are a locked-in win for the manager. Carry is lumpy, small next to fees, and still mostly ahead. That's why alternative-manager earnings can look resilient through a realization drought. A strong manager stock is not a read on limited-partner outcomes.
+
+Where exits don't come, managers build their own liquidity. And the pricing on those deals tells you which marks hold. One caveat first. This data is months old. It's StepStone's read on the first half of this year, the latest comprehensive set available. GP-led deals, mostly continuation vehicles, made up 53 percent of a record secondary market.
+
+Inside that GP-led bucket, the split is stark. About two-thirds of single-asset continuation vehicles priced at or above net asset value. Meanwhile, 71 percent of multi-asset continuation vehicles traded below it. StepStone's summary gives no depth for that discount, so don't assume a size.
+
+There are two honest readings of the gap. The first is selection. GPs pick their trophy assets for single-asset vehicles, so those clear near full value. A multi-asset pool forces a buyer to take the weaker names too. That looks much more like an LP's whole-fund exposure. The second reading is anchoring. In a single-asset deal, a lead buyer negotiates off the GP's own mark. That would make the near-NAV prints less independent than they look. Under the first reading, the assets are better. Under the second, the price discovery is weaker.
+
+Either way, the conclusion is the same. A continuation vehicle clearing near net asset value validates one hand-picked asset. It does not validate the fund's marks. There's a second-order risk here too, and it's our inference. If the best assets keep leaving through single-asset vehicles, the portfolios left in older funds are adversely selected. That would widen the gap between reported NAV and what an LP could get for a whole-fund stake.
+
+So where does the private-equity cycle actually stand? The fee and fundraising engines are running at records for proven managers. Think Carlyle's fee line and CD&R's raise pace. The cash-return engine is still being engineered rather than restored. It runs through clubbed equity, hand-picked continuation vehicles and a few standout exits. The biggest unresolved risk is the distribution logjam. Behind it sits the adverse selection in the assets nobody wants to put into a continuation vehicle.
+
+The complacent read is that club megadeals plus record fundraising mean the cycle has turned. The over-discounting read is that "trapped" capital means the asset class is broken. The fairer read sits between them. The machine pays its managers first, and its limited partners later.
+
+Watch four things into the new year. First, whether the GTCR talks become a signed deal, with a price and a common-versus-preferred split. Second, whether Carlyle's signed exits show up as cash in early-2027 results. Third, the size of CD&R's final close, targeted for the first quarter of 2027. Fourth, the first second-half secondaries pricing data. Together, they'll tell you whether this cycle is genuinely turning, or just getting better at looking like it is.
+
+That's the briefing. Talk again soon.
