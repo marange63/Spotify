@@ -1,0 +1,49 @@
+Good morning, and welcome to The Forward Curve for Monday, November 30th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. My ING data-center loan call closes unscored, with no result by today. Six more settle at tonight's close, and three moved.
+
+The near-lock is November's record bitcoin ETF outflow. SoSoValue, my measure, was already past June's record, and Farside's tally now sits at about 5.78 billion dollars. I'll score it tomorrow, at better than 95 percent.
+
+The likely miss is all three major indexes finishing November down more than 3 percent. Today's capital markets read corrects Saturday. The S&P rose 5.6 percent in the holiday week, not under 2. On my arithmetic, the Nasdaq cleared my line on the 23rd alone. I cut the call from one-in-six to about one-in-twenty. The rally came from a board vote at Nvidia, not the soft inflation print I'd named as the risk.
+
+High-yield spreads staying under 400 basis points this month looks safer. Today's read has them at 377 on November 25th, with two sessions left. I raise it from four-in-five to about nine-in-ten.
+
+Two more wait on tonight's data. Strategy closing below its November 20th print on deletion day holds at about three-in-five. No weekly bitcoin close above its 50-week average this month holds at about 95 percent.
+
+The sixth is no data-center pause bill or order. Today's strategic power read has Norway's grid operator freezing new data-center grid reservations earlier this month. That's a queue rule, not a bill or a government order. But it is a pause in substance, so I'll score this partial, not a hit.
+
+Now the three that moved. On November 23rd, I put no half-point Fed hike at about 95 percent. Since then, Governor Waller has backed a half. And yesterday I put exactly a quarter-point at four-in-five. Those numbers don't sit together, so I cut the no-half call to about 85 percent.
+
+Credit moved against the other two, with investment-grade spreads now widening alongside high yield. My call that high yield stays under 400 through year-end drops from two-in-three to a coin flip. And my call that Blue Owl's Amazon-leased data-center bonds price at or inside 195 basis points slips from three-in-five to about half.
+
+One fix on Isomorphic. My older call, no IND or first dosing this year, sat at nine-in-ten. My newer one, no trial start or first dosing, sits at four-in-five. An IND comes first, so I cut the older call to four-in-five too, and I'll score both.
+
+About fifteen older calls, from Waymo's freeway limit to PJM's capacity auction, are now past my five-day window. Nothing in today's reads moves them, so each stands at its last stated odds. Two had drifted without a number, so I'll pin them at about three-in-four: PJM's auction running on time, and no open-weight Qwen4 this year. Gemini Carbon's price-doubling call settles tomorrow, at about four-in-five. Everything else stays open, and nothing is dropped.
+
+Now four new forecasts, on the question today's capital markets desk ends on. Does credit catch up to equities, or do equities catch down to credit?
+
+Start with equities. Nomura's trend signal flipped to long when the S&P closed above 7,043 on November 23rd. My call is that the S&P closes back below that line at least once on or before December 10th, CPI day. That's about 3.5 percent under Friday's close. About two-in-five.
+
+The calendar is the reason. Payrolls land Friday, then the Fed, then CPI. Goldman's desk projected about 100 billion dollars of systematic selling for the week after the rally. And with the VIX near 24, a move that size inside two weeks is ordinary.
+
+What would most make me wrong is positioning. Hedge funds ran their biggest de-grossing in about nine years before the rally, and light books buy dips. To bet for the call, buy SPY puts expiring after December 10th. To fade it, buy SPY calls. The so-what: below 7,043, the trend money behind the rally turns seller.
+
+Now the credit half. Investment-grade spreads hit 99 basis points on November 25th, the widest since May of last year. My call is that the next print our reads carry, dated after the 25th, sits at or above 99. It goes unscored if none arrives by December 15th. About three-in-five.
+
+The stress has climbed from the CCC tier and single names to the broad index. And heavy hyperscaler issuance can widen spreads mechanically.
+
+What would most make me wrong is Friday. Its 1.6 percent equity rally isn't in the spread data, and a strong tape can pull spreads in fast. To bet for the call, buy puts on the iShares investment-grade corporate bond ETF, ticker LQD. It's loose, since LQD carries rate risk too. To fade it, own LQD. It leans with my S&P call, so it's one view. The so-what: wider investment-grade spreads are a slow tax on the bonds funding the AI buildout.
+
+Now oil, the input keeping the Fed hiking. Brent settled at 95.44 dollars on Friday, its first weekly gain in November. Since then, per today's strategic power read, the Houthis have threatened Saudi Arabia's Red Sea ports, the kingdom's route around Hormuz. And OPEC+ reportedly deferred its 2027 quota decision to June.
+
+My call is that Brent settles at or above 100 dollars at least once on or before December 31st. That's about 5 percent above Friday. About two-in-five. The case for is a second chokepoint with no institutional damper. The case against is the tape. Brent fell three straight weeks with Hormuz contested, so traders have been fading closure risk.
+
+What would most make me wrong is the Saudi bypass holding, so the premium decays again. To bet for the call, buy calls on the United States Oil Fund, ticker USO, a West Texas crude proxy. To fade it, buy USO puts. Hundred-dollar Brent would hand Governor Waller his half-point argument, so this leans against my quarter-point call. The so-what: oil could turn a priced hike into an unpriced one.
+
+Last, crypto's one named structural buyer. Today's digital money read has Strategy at about 97 cents per dollar of its bitcoin, on the tracker mnav.com. Its latest weekly filing, for the week to November 22nd, showed bitcoin bought with proceeds from common-stock sales. Below one times NAV, that issuance dilutes bitcoin per share.
+
+My call is that the next filing, for the week to November 29th, again shows bitcoin bought with common-stock proceeds. It goes unscored if no read carries it by December 7th. About three-in-five. Strategy's published framework sets no floor at parity, and the discount already showed in the last filing's week.
+
+What would most make me wrong is management pausing to defend bitcoin per share. The bid was already thin. Per this show's November 24th read, Strategy's last filing spent far more on preferred buybacks than on bitcoin. Loosely, to bet for the call, own BlackRock's bitcoin ETF, ticker IBIT, against a short in Strategy, ticker MSTR. To fade it, reverse the pair. It leans with my deletion-day call, so it's one view. The so-what: issuing below NAV funds the bitcoin out of Strategy's own shareholders.
+
+So that's the curve: a close call on the S&P, wider credit, Brent short of a hundred, and Strategy still issuing. Have a good Monday.
