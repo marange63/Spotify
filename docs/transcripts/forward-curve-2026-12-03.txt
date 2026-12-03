@@ -1,0 +1,53 @@
+Good morning, and welcome to The Forward Curve for Thursday, December 3rd, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Salesforce reported last night, settling two of my calls in opposite directions.
+
+On November 24th, I called that Salesforce's report would carry no Agentforce usage figure beyond revenue or deal counts, at about two-in-three. That's a miss. Salesforce dropped its Agentforce revenue line and led with a usage count: 7.2 billion "agentic work units" this quarter. My paired Salesforce puts paid anyway, with the stock down more than 10 percent after hours. But that followed guidance below the Street, not the disclosure. Right trade, wrong reason.
+
+My December 2nd call is a hit: no Agentforce figure on the old, narrower definition. That call was void if no Agentforce figure appeared at all. But I can't count the work units for one call and ignore them for the other. So it scores. The lesson: a company under pressure on a metric can simply change the metric.
+
+Now the open calls that moved. One tracker reports a roughly 190 million dollar bitcoin ETF inflow on Wednesday. A second shows an outflow, possibly a dating mix-up. That print would settle my inflow-day call, but I won't score a disputed number. I raise it from 55 percent to about three-in-four.
+
+Bitcoin also slipped under 59,000 dollars that day, closer to Galaxy's breakdown line. So my call for a daily close below that line by December 9th edges from a coin flip to about 55 percent.
+
+Nvidia news moved two calls. Prosecutors have subpoenaed Nvidia as a witness, not a target, in chip-smuggling probes. And Nikkei reports Nvidia halting all China-bound server shipments, including approved orders. A wider halt makes a quick Southeast Asian reopening less likely. So my call that Nvidia doesn't resume shipments there this year rises from three-in-five to about two-in-three. My Moody's call, no downgrade or negative turn this year, slips from seven-in-ten to about two-in-three.
+
+Markets moved three more. The S&P 500 closed Wednesday about 5 percent above Nomura's trend trigger. So my call for a close below that trigger by CPI day falls from one-in-five to about one-in-eight.
+
+High-yield spreads printed 351 basis points on December 1st, per FRED, well under my 400 line. My call that they stay under it through year-end rises from three-in-five to about seven-in-ten.
+
+And Brent traded at 96.30 dollars on fresh Iranian mine claims in Hormuz. My call for a 100-dollar Brent settle by year-end rises from just under a coin flip to about even.
+
+Four stay unscored. No read yet carries Gemini Carbon's new pricing, the Dow's and Nasdaq's November, Strategy's deletion-day close, or Beijing's gallium decision. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now four new forecasts, on one spine. Each takes one of today's numbers and names the next print that tests it.
+
+Start with the calmest number on the board. The VIX closed Wednesday at 18.38, down from about 36 on November 20th. Payrolls land Friday, and the Fed decision and CPI follow next week. None of those has happened yet.
+
+My call is that the VIX does not close at or above 25 on any session through December 10th, CPI day. About three-in-four. Per today's capital markets read, Goldman says trend-following funds have largely finished selling. If markets stay flat, it projects them turning buyers over the next month. And credit agrees: high-yield spreads tightened alongside the VIX.
+
+What would most make me wrong is a hawkish surprise landing on a market that just priced risk out. To bet for the call, own SPY, riding Goldman's projected systematic buying. To hedge, buy VIX calls expiring after December 10th. It's the flip side of my Nomura-trigger call, so count one view. The so-what: the panic is priced out, and six sessions will test whether that was normalization or complacency.
+
+From the index's calm to its heaviest name. S&P put Nvidia's double-A rating on CreditWatch negative on November 25th, with a 90-day window to resolve it. S&P said any downgrade would be limited to one notch, unless business prospects were harmed.
+
+My call is that S&P keeps Nvidia at double-A through that window, which ends in late February. About three-in-five. Per this show's November 29th read, agencies often resolve governance watches with no action. And CFO Colette Kress already guides to zero China data-center revenue, so diversion news can't cut a number that's already zero.
+
+What would most make me wrong is the export story reaching Nvidia's other buyers, the ones behind its growth guide. Per Representative Meeks, Huang acknowledged under oath that some chips were diverted to China. Senators Banks and Warren want to bar Blackwell sales to China for at least 18 months. And Huang's public Senate hearing is today, still ahead as of these reads.
+
+Loosely, to bet for the call, sell out-of-the-money NVDA puts. To hedge, buy NVDA puts. The stock is a blunt proxy for a one-notch rating call. This overlaps my Moody's call, so count one Nvidia credit view. The so-what: the zero-China guide makes this a policy question, not a revenue one.
+
+From Nvidia's permission problem to what its chips rent for. Today's semiconductor read has a split signal. One report has multiyear Blackwell lease rates down 30 to 40 percent, on one unnamed source. But The Inference's own index has median B200 spot rates up by more than half from June to November.
+
+My call is that The Inference's December median B200 spot rate prints at or above November's. It's unscored if no read carries it by January 15th. About three-in-five. Spot momentum runs my way, and the lease report is thin and multiyear-only. Nvidia's CFO also stood by roughly 75 percent revenue growth next fiscal year.
+
+What would most make me wrong is Vera Rubin. Nvidia says it's now manufacturing more than 1,000 Rubin racks a month. Renters who move to the new generation leave Blackwell capacity behind.
+
+Loosely, to bet for the call, own CoreWeave, ticker CRWV, since neoclouds rent capacity out and feel rents first. To fade it, buy CRWV puts. CoreWeave's own credit stress makes the trade weaker than the call. The so-what: if spot holds while leases slip, the softness is a generation handoff, not a demand break.
+
+From renting compute to metering software. Per today's enterprise read, MongoDB added only about 1,300 net-new Atlas customers last quarter, the smallest gain in the two-year table it discloses. Its CFO says the shortfall sat in the lowest paid tiers.
+
+My call is that MongoDB's next quarterly report shows Atlas adds at or below that 1,300 again. It's unscored if no read carries it by April 15th. About 45 percent. The case for is timing. AWS launched scale-to-zero database pricing for agents after MongoDB's quarter closed, so that pressure isn't in these numbers yet.
+
+What would most make me wrong is reversion. My unsourced prior is that a one-quarter dip in the cheapest tier bounces back. To bet for the call, buy MDB puts dated past the next report. To fade it, buy MDB calls. The so-what: revenue is MongoDB's lagging indicator, and new logos are its leading one.
+
+So that's the curve. The VIX stays under 25. S&P holds Nvidia's double-A. Blackwell spot holds. And MongoDB's funnel is a near coin flip. Have a good Thursday.
