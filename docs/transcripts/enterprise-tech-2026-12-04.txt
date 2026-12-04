@@ -1,0 +1,45 @@
+Good morning, this is your enterprise technology briefing for Friday, December 4th, 2026.
+
+Across this week's software prints, the current quarter mostly came in ahead of expectations. Snowflake, MongoDB, and Okta all reported revenue above consensus. All three stocks fell anyway, and so did Salesforce. The market's verdict came from the forward numbers: backlog, guidance, and new customers. That's the thread today, and it ends with a case that complicates it.
+
+Start with Snowflake. Total revenue grew 43 percent year over year. Snowflake doesn't break out how much of that consumption comes from AI workloads, so the quarter can't be read as an AI-adoption figure. The forward number tells a different story. Remaining performance obligations, the contracted backlog, grew only 21 percent, to 9.57 billion dollars. That's about half the revenue growth rate.
+
+Here's why that gap matters. For a consumption vendor, revenue is a coincident indicator. It gets counted as customers burn through capacity. Backlog is the commitment signal. It's what customers have actually signed up for. When backlog grows at half the pace of revenue, consumption is outrunning new commitments.
+
+Nor is this a quirk of one comparison. Snowflake's backlog growth was reported at 42 percent in the fourth quarter of last fiscal year. Snowflake's own first-quarter release then put it at 38 percent. Now it's 21. That's a real, continuing slide, not an artifact of picking a distant base quarter.
+
+There are two ways to read it. The benign read is that customers are burning through prepaid capacity faster than planned. That sets up larger renewals later. The bearish read is that buyers are avoiding new multi-year commitments and buying on demand instead. That trades away revenue visibility for flexibility. Net revenue retention of 129 percent tells you existing customers are spending more. It doesn't tell you whether they're committing more. Snowflake won't settle the question for us. Its own filings carry a standing caveat that backlog "is not necessarily indicative of future product revenue growth." What would settle it is next quarter's backlog print, plus any disclosure on contract duration.
+
+The rest of the print was mixed. Non-GAAP operating margin rose 580 basis points year over year. But according to Investing.com, adjusted earnings per share of 57 cents missed the estimate by three cents. The stock sold off. Some reporting tied that selloff to sector sentiment after Salesforce's guidance. That's press interpretation, not a company disclosure. Snowflake's own earnings miss and backlog slowdown are just as plausible drivers. So of this week's market verdicts, Snowflake's is the least clean.
+
+It also qualifies a read from this desk's Thursday episode. We argued then that Snowflake's metered revenue was the week's most trustworthy demand signal, because consumption billing counts dollars actually spent. That still holds. But counted isn't the same as committed, and the backlog is where commitment shows up.
+
+If Snowflake's forward book is trailing its revenue, Salesforce's cash is trailing its earnings. First, the market verdict, which we covered Thursday. Salesforce shares fell more than 10 percent after hours, according to Longbridge, when its fourth-quarter revenue guide came in below what the Street expected. The quarter's 13 percent revenue growth, flattered by the Informatica acquisition, was Thursday's story too. What's new is the quality underneath the headline.
+
+Non-GAAP earnings per share rose 27 percent. Over the same quarter, free cash flow fell 33 percent. Operating cash flow fell almost as sharply. A single quarter's cash flow is noisy, and the release doesn't say why it fell. That's a question for the 10-Q or the next call, not something to guess at here. It bears on the AI story too. Management's line in the release is that "adoption and consumption of our AI products are accelerating." Whatever that acceleration is worth, it doesn't yet show up in the cash line.
+
+Then the backlog. Current remaining performance obligations, the twelve-month slice of contracted revenue, rose 14 percent. Total remaining performance obligations grew only 10 percent. Two cautions here. First, the year-ago quarter predates the Informatica acquisition. So that 14 percent likely includes acquired backlog, and Salesforce discloses no organic figure. Second, total backlog growing slower than the near-term slice suggests longer-dated commitments are growing more slowly.
+
+The second-order risk follows. If cash trails adjusted earnings for another quarter, the earnings growth gets harder for investors to credit. And the Informatica deal will be judged on the cash it brings in, not the revenue it adds. So the market punished Salesforce on its guide, but the cash line is the next forward number to watch.
+
+Backlog, guidance, and cash are the forward reads at the big platforms. For developer tools, the forward read is new customers, and MongoDB is where that one landed hardest. On Thursday this desk noted that MongoDB's new-customer adds came in soft at the lowest paid tiers. Now the market has priced that funnel.
+
+According to a Yahoo Finance report, MongoDB fell 16.3 percent despite beating on revenue. The stated trigger was gross margin. But non-GAAP gross margin missed expectations by just 30 basis points. That's far too small to explain a drop that size on its own. The real story is the funnel, since analysts also flagged weaker new-customer additions.
+
+What's new is a specific mechanism. The explanation offered is friction at the low end as discovery shifts from SEO to AEO, meaning AI answer engines are replacing search as the way developers find tools. The sourcing is thin. The Yahoo Finance piece credits that explanation to management, while other summaries credit Wells Fargo analysts. Either way it reaches us secondhand, through one report, and it isn't in MongoDB's own release. Treat it as a hypothesis, not a settled fact.
+
+But if it's even partly right, the implication is broad. Customer-acquisition economics would shift for every product-led developer tool, not just MongoDB. Vendors that AI answer engines surface well would gain. Vendors that depend on search-driven, free-tier funnels would lose. That would be AI reshaping enterprise software from the outside, through how developers find tools rather than what the tools do. Either way, the market is pricing MongoDB's funnel, not its quarter.
+
+Now the case that complicates the thread, where the backlog is the strong number. Okta's remaining performance obligations rose 17 percent, against revenue growth of 12 percent. That's the mirror image of Snowflake: committed demand outgrowing recognized revenue. Free cash flow also grew from a year earlier.
+
+By the logic we just applied to Snowflake, that should read as forward strength. Instead, the stock fell. The trigger was guidance. Okta guided fourth-quarter adjusted earnings to 97 to 99 cents a share, below the 1.03-dollar estimate. It did that even while raising full-year guidance above consensus. One sourcing note. These Okta figures come from Benzinga's reporting on the release. We didn't independently check Okta's own release, so hold them a little more loosely than the Snowflake and Salesforce numbers.
+
+And backlog outgrowing revenue isn't automatically a demand story. It can also reflect longer contract durations or renewals pulled forward. On November 30th, this desk raised that caveat about Workday, which credited early renewals for its own backlog strength. Nothing in our sources gives Okta's contract duration or renewal timing. So either the market is underpricing Okta's committed demand, or Okta's backlog needs the same scrutiny we're applying everywhere else this week.
+
+Put together, the market punished whichever forward number disappointed. At Snowflake it was the backlog, alongside an earnings miss. At Salesforce it was the fourth-quarter guide. At MongoDB it was the new-customer funnel. At Okta it was next quarter's profit guide. And Okta shows that a strong backlog alone didn't buy protection this week.
+
+By our read, that carries a valuation consequence. Consumption vendors with slowing backlogs face pressure on their multiples, even as reported revenue accelerates. Subscription vendors with backlogs outgrowing revenue aren't being credited for it on its own, at least until investors can see the backlog's quality. And for how enterprises buy, the Snowflake gap is the open question. If the bearish read holds, companies are buying data-platform capacity as they consume it, rather than committing years ahead. That shifts the visibility risk from the buyer to the vendor.
+
+Three things to watch next. Snowflake's next backlog print, and any word on contract duration. Salesforce's 10-Q explanation for its cash-flow drop. And whether MongoDB's new-customer count stabilizes.
+
+That's the briefing for December 4th. Stay cautiously optimistic, and I'll talk to you tomorrow.
