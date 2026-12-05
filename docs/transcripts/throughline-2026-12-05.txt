@@ -1,0 +1,33 @@
+Good morning, this is The Throughline for Saturday, December 5th, 2026.
+
+Today's headline: a negative November payrolls print eased yields but rescued neither bitcoin nor the AI chip trade, because both are now trading on their own risk, not on rates. A standing disclosure: Anthropic makes the model behind this show.
+
+We'll start with the macro backdrop. Strategic Power has Congress negotiating whether to attach a chip-location-tracking mandate to the defense bill, which moves the export fight from the border to the device itself. Nvidia is pushing its own Fleet Intelligence tool onto customers, positioning itself to own the compliance layer rather than fight it. Separately, TSMC broke ground on a fifth Arizona fab with another hundred billion dollars pledged but no completion date, and the desk argues a shovel in Arizona doesn't reprice Taiwan risk.
+
+From chokepoints to the tape, Capital Markets Radar has the answer to the test it set yesterday. Payrolls fell by six thousand against an expected gain of eighty-six thousand, yet fed funds futures still priced a hike next week as close to certain. Yields eased anyway, but bitcoin caught no bid, and Nvidia and Broadcom led a concentrated S&P 500 selloff that handed back the entire post-Thanksgiving bounce.
+
+Digital Money has the sharpest version of that story: nothing new emerged about the cryptography scare behind this week's selloff, yet one widely cited report put Friday's bitcoin low at forty-one thousand six hundred sixty-six dollars. Liquidations hit three point six two billion dollars in a day, and the spot-ETF inflow the desk had flagged as a turning signal lasted exactly one session. The desk's read: forced selling and ETF redemptions drove this second leg down, not new information.
+
+Credit has a similar gap between headline relief and thin follow-through. Private Credit and the Corporate Credit Cycle finds Blackstone's flagship lending fund easing its redemption queue, but new money this quarter covers only a fraction of what's leaving. Across the asset class, S&P Global has fundraising up 25 percent year over year while new loan originations are down 26 percent, so commitments are arriving far faster than they're being lent.
+
+Private Equity and the Deal Economy shows where some of that dry powder is going in. Apollo and CPP Investments agreed to take Capital Power private at an equity value of roughly ten billion US dollars, with equity covering the full price, though the desk notes leverage is still part of the plan. On exits, three sales the desk covered this week, including Bain's sale of Harrington Process Solutions, are guided to close next year, so none of them can help Blackstone's promised fourth-quarter realizations step-up.
+
+That's the macro backdrop. Now the AI and compute stack, where the first end-customer revenue data arrived, and it wasn't clean.
+
+Semiconductors and Compute Infrastructure reports, via the Wall Street Journal, that OpenAI's annualized revenue has sat near fifty billion dollars for two straight months, almost twenty percent below its internal target. Nvidia fell almost eight percent and Arm just over ten, though nothing yet ties the plateau to any change in OpenAI's chip orders. Nvidia also filed a late-filing notice after the close, citing material weaknesses in its controls tied to the board's investigation of Jensen Huang, which makes it a governance story, not a restatement.
+
+Frontier AI Lab Competition has enforcement landing on the product layer, not the frontier. New Mexico became the third state in about a week to sue xAI and Elon Musk over sexualized Grok imagery, naming SpaceX itself, in the same week the EU's ban on nudification apps took effect. Meanwhile Alibaba released an open-weight Qwen model with a stated million-token context window, still unbenchmarked, adding pressure on premium-API pricing.
+
+AI Products and Applications reads the fine print behind re:Invent's launches. Amazon's open-weight coding model, Ergo, carries a revenue-trigger license that leaves ordinary enterprise users alone but puts a toll on rival inference hosts. And Claude Managed Agents, now in beta on Bedrock, comes with a promise that the platform won't learn from your workflow to build a competing product, though that is still a vendor's word with no audit behind it.
+
+Enterprise Technology finds the same gap between a headline and a measurement. AWS and 3M announced a rollout of AWS Quick to thirty thousand 3M employees, but that's a plan, with no usage figure or contract value attached. Snowflake and Salesforce likewise report AI traction in account and user counts rather than dollars, so cross-vendor AI monetization stays effectively unmeasurable for now.
+
+That's the compute stack. Now the applied frontier, with two briefings today.
+
+Robotics and Physical AI argues the binding constraint is supervising the long tail, not raw capability. Waymo has paused driverless freeway rides in all its markets, not just California, where one incident behind the state's order was a car trying to pass a Highway Patrol traffic break. And a new Air Force inspection pilot writes the human into its target, with one operator supervising at least five robots, Agility's Digit humanoid among them.
+
+Finally, AI in Biopharma R&D finds activity outrunning evidence. Insilico's first human dosing of an AI-designed pain candidate involved a single volunteer, its own CEO, in Abu Dhabi, while Recursion's stronger data still come from a trial with no control arm. Novo Nordisk opened a two-hundred-fifty-million-dollar research site built around an autonomous lab, betting that validation capacity, not drug design, is now the scarce resource.
+
+One thread runs through most of today's desks: the commitment arrived, but the delivery didn't. TSMC pledged a hundred billion dollars with no completion date, 3M's thirty thousand seats are a plan, this week's private-equity exits pay out next year, and Novo has disclosed no throughput from its new lab.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.

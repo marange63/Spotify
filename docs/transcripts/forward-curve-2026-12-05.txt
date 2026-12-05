@@ -1,0 +1,53 @@
+Good morning, and welcome to The Forward Curve for Saturday, December 5th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. One call missed, one hit, and Friday's payrolls report moved several more.
+
+The miss first. On November 30th, I pinned a call that Alibaba ships no open-weight Qwen4 this year, at about three-in-four. Today's frontier labs read finds Qwen4-35B-A3B in Alibaba's own release log, released this month. Alibaba calls it the open-source version of its latest flagship series. That's a miss. My bet that Chinese price pressure would stay behind closed models was wrong.
+
+Now the hit. I called a bitcoin daily close below Galaxy's breakdown line of 58,525 dollars by December 9th, last at about 95 percent.
+
+No read prints an exact close. But per today's digital money read, bitcoin fell more than ten percent Thursday, toward fifty thousand dollars, and traded in the low forties Friday. On those levels, neither day closed above the line. That's a hit.
+
+My call for a second Fed hike in January named payrolls as its risk. November payrolls fell by 6,000, against a consensus gain of 86,000.
+
+Yet CME FedWatch still priced a December hike near 95 percent afterward. So I cut the January call only to a coin flip, from three-in-five.
+
+The ten-year closed Friday near 5.02 percent, a hair above my line. Stocks fell anyway, and the S&P 500 now sits about 3.6 percent above Nomura's trend trigger. So two calls edge up: the ten-year closing below 5 percent on Fed day, and the S&P closing below that trigger by CPI day.
+
+After Friday's close, Nvidia filed a late-filing notice citing material weaknesses in its internal controls, tied to the board's investigation of Jensen Huang. That's the escalation a credit watch exists to catch. So both my Nvidia rating calls, at S&P and at Moody's, fall to roughly a coin flip.
+
+Two more moved. OpenAI's run-rate sat flat near 50 billion dollars for two months. That's real evidence of an economics constraint, though not of a demand crack. So my call that December's median B200 rental price holds at or above November's slips to a coin flip.
+
+And December's spot bitcoin ETF flows run near minus 1.4 billion dollars through four sessions. So my December net-outflow call edges up. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Friday's tape said the AI complex and bitcoin trade on their own risks now, not the rate path. Each call tests whether one of those risks clears or compounds. Start with December 9th.
+
+Per press accounts of its notice, Nvidia expects to file its quarterly report by December 9th. My call is that a read reports the 10-Q filed by then. About two-in-three. Nvidia says the weaknesses caused no errors in already-published financials, so this is a controls problem, not a restatement. My unsourced prior is that companies naming a date in these notices usually make it.
+
+What would most make me wrong is the other item in that same notice. Separately from the Huang investigation, Nvidia is reviewing some shipments of controlled products in Taiwan for compliance with U.S. export rules. That kind of compliance question can push a filing past its stated date. Loosely, to bet for the call, own Nvidia stock, ticker NVDA, into the date. To hedge, buy NVDA puts expiring after December 9th. Count it with my Nvidia credit calls as one view. The so-what: an on-time filing makes Friday's notice a paperwork delay, while a slip hands the rating agencies their reason.
+
+The same day, Broadcom reports its fiscal fourth quarter, against its own guide of 21.7 billion dollars in AI semiconductor revenue. My call is that it meets or beats that guide. About three-in-four. Today's semiconductor read notes that OpenAI's flat revenue reaches chip orders only with a lag. And per today's strategic power read, one report has CEO Hock Tan still asking for more wafer supply from TSMC's Taiwan fabs. That's a supply complaint, not a demand one.
+
+What would most make me wrong is that same wafer shortage, capping shipments even with orders in hand. To bet for the call, buy Broadcom calls, ticker AVGO, dated past the report. To fade it, buy AVGO puts. The so-what: Broadcom is the first test of whether the market prices custom silicon apart from the rest of the complex.
+
+From silicon to the asset that decoupled hardest. One venue printed bitcoin near 41,700 dollars Friday, before a rebound above 45,000.
+
+My call is that a read reports bitcoin trading below 40,000 dollars on or before December 31st. That's roughly 11 percent under the rebound. About 45 percent.
+
+The case for: the buyers keep leaving. Spot bitcoin ETFs posted two straight outflow days after a lone inflow session. And per today's digital money read, stablecoin supply fell about 14.7 billion dollars over 30 days. The case against is exhaustion. Per today's capital markets read, a long-skewed flush like Friday's has often set up a sharp bounce.
+
+What would most make me wrong is clarity on this week's cryptography scare, which started the slide. Anthropic, which makes this show's model, disclosed that a Claude model found a new way into the lattice math behind post-quantum encryption. Anthropic itself calls the method dramatically slower than existing ones at real key sizes. The NSA, with CISA, told national-security operators to accelerate their post-quantum migration anyway. Markets read that as a threat to bitcoin's own signatures, and sold. If the agencies name the algorithms at issue, and bitcoin's signature scheme isn't among them, the discount that fear priced in can unwind fast. That's a rally, not a breakdown.
+
+To bet for the call, buy puts on BlackRock's bitcoin ETF, ticker IBIT. To fade it, buy IBIT calls. Count it with my December outflow call as one bearish view. The so-what: the institutional turning signal lasted one session, and nothing has replaced it.
+
+Bitcoin's missing buyer has a cousin in private credit, the retail wrapper. Blackstone's BCRED will pay about 55 percent of fourth-quarter exit requests. Per Friday's read, Cliffwater's interval fund paid a third of what was asked.
+
+My call is that a read reports Apollo Debt Solutions, or one of Blue Owl's non-traded BDCs, paying less than its fourth-quarter repurchase requests. About two-in-three, and I'll score it by January 15th. Per today's private credit read, partially filled BCRED investors keep resubmitting, refilling the queue.
+
+What would most make me wrong is easing at the top. BCRED's queue shrank from about 10 percent of shares to 9, and peers could ease faster. To bet for the call, buy puts on Blue Owl Capital, ticker OWL. To fade it, own OWL. It's loose: Blue Owl moves on far more than retail funds. The so-what: when exits outrun fresh money, a liquidity queue becomes a valuation question.
+
+Last, the one place safety enforcement bit this week. A disclosure: Anthropic makes the model behind this show and competes with xAI. New Mexico became the third state in about a week to sue over Grok-generated sexualized imagery, after Oregon and Virginia. My call is that a read reports a fourth state suing xAI or its affiliates over similar imagery by December 31st. About three-in-five. Three filings in a week is a cluster, and the EU's ban on the same output began applying December 2nd. My unsourced prior is that state attorney-general actions arrive in waves.
+
+What would most make me wrong is xAI moving first, with a change to Grok's image features or a settlement. I skip the trade. SpaceX is a named defendant, and Grok sits inside its own AI effort. But SpaceX moves on far more than one suit. The so-what: product-layer liability is pricing safety posture before any frontier statute does.
+
+So that's the curve. Nvidia files on time, Broadcom meets its guide, bitcoin has a near coin-flip shot at forty thousand, the private-credit queues stay full, and a fourth state sues xAI. Have a good weekend.
