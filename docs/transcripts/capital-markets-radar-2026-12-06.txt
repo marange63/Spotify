@@ -1,0 +1,45 @@
+Good morning, it's Sunday, December 6th, 2026, and this is your Capital Markets Radar.
+
+Yesterday this desk told you the AI complex was trading on its own risk. We also told you to hold the cause loosely, because the closing data didn't explain the move. We now know the cause. It's two separate shocks, and neither one is about the discount rate.
+
+Start with the demand shock. The Wall Street Journal, as relayed by CNBC, reported that OpenAI's annualized revenue run-rate sat near fifty billion dollars at the end of November. CNBC quotes the Journal directly: that total is "almost 20% lower than OpenAI's internal target."
+
+The more telling line is about trend. The same reporting says the run-rate is "about the same as where it was two months ago." That's not one bad month. That's two months without growth. One detail makes that harder to dismiss. OpenAI itself told investors it hit roughly fifty billion dollars in annualized revenue at the end of September. That doesn't confirm the November number. But if both hold, the stall is measured on the company's own yardstick.
+
+Now the caveats, in the same breath. No outlet independently corroborated the November figure. It traces to unnamed sources cited by the Journal alone. A run-rate is one month annualized, not audited revenue, and it can swing. And OpenAI pushed back. It pointed to more than one hundred thirty billion dollars on its balance sheet at the end of the third quarter, and to growth in its advertising business.
+
+What matters more is how the market distributed the pain. The Nasdaq fell 2.37 percent on Friday. The neocloud names fell roughly five times as hard. CoreWeave lost 12.23 percent, and Nebius and Iren each lost more than 11.
+
+Chip designers landed in between, with ARM down about 10 percent and AMD about 8. That shape is the tell. The names most dependent on AI-lab demand, and most reliant on outside financing, took the deepest losses. Our read is credit-like transmission through the most levered link in the capex chain, not a broad multiple de-rating. Nvidia is left out on purpose. It had its own news that day, and we'll get to it.
+
+Now hold the arc in view. On Tuesday, AMD rallied 8.4 percent straight through a roughly 13 basis point spike in the ten-year yield. On Friday, it fell about 8 percent as the ten-year eased. Rates explain neither day. The AI complex has decoupled from the discount rate in both directions. It's trading on end-demand and credibility now, not duration.
+
+The demand evidence has also been building all week. On Thursday, The Throughline carried reports that OpenAI's funding round had shrunk, at a lower valuation. It also carried a single-source report of falling lease rates for Blackwell capacity. Now it's revenue. The signal has moved from what investors will pay, to what compute rents for, to what the end customer spends.
+
+So hold two reads side by side. The over-read: one month's annualized figure, from one outlet, says little on its own about what gets ordered in 2027. A lab with that balance sheet isn't forced to cut orders on one soft stretch. And nothing in the reporting ties the plateau to a cancelled GPU order or a changed neocloud contract.
+
+The under-read: the neocloud tape shows how little cushion that financing chain carries if lab revenue merely plateaus. Our inference on the mechanism: these companies fund GPUs against contracted demand from a handful of AI labs. If the market haircuts that demand, their cost of capital rises, and that's the channel into the wider buildout. We looked for a move in neocloud bonds or default swaps tied to this report, and found no dated print. So financing is a watch item, not a confirmed reprice. The takeaway: the market is repricing the payback assumption at the chain's most levered point, not declaring that demand has broken.
+
+The second shock has nothing to do with demand. Nvidia filed a late-filing notice for its quarterly report, accepted by the SEC's EDGAR system on December 4th. It discloses material weaknesses in internal control over financial reporting. It also says earlier control conclusions should no longer be relied upon. That includes PricewaterhouseCoopers' opinion on those controls in the fiscal 2026 annual report. One sourcing note: those details come from secondary summaries, not the primary filing text.
+
+This is a controls disclosure, not a restatement. Nothing in it, as summarized, says Nvidia's reported numbers were wrong. Separately, Nvidia's board opened an independent review on November 8th. It examines Jensen Huang's relationship with a former executive of the Singapore firm Megaspeed. The question is whether that relationship broke US law or Nvidia's conflict-of-interest rules. The review also covers alleged policy violations by Huang and former Nvidia executive Ajay Puri, plus possible export-control violations. The filing doesn't name that review as the cause of the weakness. Any link between the two is inference, not company attribution.
+
+Nvidia fell 7.81 percent on Friday, after reports of the delayed filing. Don't split that move cleanly between the filing and the OpenAI news. Both hit the same tape. In a stock already well below its October high, some of that may be positioning, not a governance re-rating.
+
+It also caps an escalating week for Nvidia. The week ran from reports of Huang's congressional testimony on chip diversion, to a witness subpoena in criminal smuggling probes, to this filing. The trigger to watch is whether a formal non-reliance filing on prior financials follows, and when the 10-Q gets filed. Until then, this is a credibility story, not a numbers story.
+
+Here's why one company's governance problem is a cross-asset issue. Yesterday this desk noted that the 49 largest companies did nearly all the work in Friday's index decline. With that much concentration, idiosyncratic risk becomes index risk. Every passive dollar now carries Nvidia's governance question alongside its valuation, whatever that holder thinks of the company.
+
+Volatility confirmed this was a real repricing. The VIX jumped about 17 percent to roughly 21.67, by one tracker's close, though other sources print it lower. That partly settles the test this desk set on Thursday. We said that if vol re-spiked around payrolls, the prior calm had been complacency. Vol did come back. But it came through an idiosyncratic AI catalyst, not the payrolls channel the test named. And a VIX in the low twenties is cheap protection being repriced, not a stress event.
+
+Which brings us to the Fed, where one number looks backwards at first. As we covered yesterday, November payrolls fell by six thousand, against an expected gain of eighty-six thousand. A miss like that would normally pull hike odds down. It didn't. CNBC's Friday report had traders still pricing a quarter-point hike at Wednesday's meeting. The odds were above 94 percent. Our read: the market sees a Fed more worried about inflation than about one soft jobs print. That snapshot is from Friday, and we have no read on pricing after the close. No rate relief is on offer before the Fed decides on the 9th, or before November CPI on the 10th, both still pending. So the AI trade has to clear on fundamentals, with no discount-rate cushion to lean on.
+
+Bitcoin is running the same pattern, though its shock came from outside markets entirely. This week, the National Security Agency issued a warning. It said AI firms had reported discoveries that could seriously threaten cryptography once combined with quantum computing advances. Bitcoin tumbled to a two-year low on Thursday after that warning, per CBS News. For an asset whose ownership rests on cryptographic keys, that's a threat to its own plumbing, not its macro case.
+
+The flows followed. Spot bitcoin ETFs lost another $535.7 million on Friday, per TFTC's flow tracker, a second straight heavy day after Thursday. Sources diverge too widely on the price level to cite one. Yesterday this desk said persistent outflows into next week would make the ETF-demand-floor idea hard to defend. Friday is an interim reading, not the verdict.
+
+Two readings fit the flows. One is mechanical de-risking after a price air-pocket. Earlier this week, this desk flagged Glassnode's estimate that part of the recent outflows came from basis trades unwinding, not directional bets. The other is a lasting loss of trust after the NSA warning. Either way, bitcoin, like the AI complex, is trading on its own risk while Treasury yields ease. Next week's flows decide which reading wins.
+
+So, three tells going into the week. First, does credit follow equities? We have no spread data since Friday's selloff. Second, does Nvidia file its 10-Q cleanly, or does a non-reliance filing follow? Third, does neocloud financing reprice, or does the damage stay in equities? Then come the Fed on Wednesday and CPI on Thursday.
+
+That's the radar for this Sunday. Stay disciplined out there, and I'll see you next time.

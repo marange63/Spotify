@@ -1,0 +1,49 @@
+Good morning, and welcome to The Forward Curve for Sunday, December 6th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties. And the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Nothing came due overnight, so there's no hit or miss to book today. But the weekend's reads moved eight open calls.
+
+Nvidia first. Yesterday I put Nvidia's quarterly report, its 10-Q, filed by December 9th at about two-in-three. But the late-filing notice itself commits to no fixed date. And Bloomberg and Reuters report that the SEC is examining Nvidia's accounting practices. So I cut that call to about 55 percent.
+
+The same notice says senior management "failed to set an appropriate tone at the top." Per today's semiconductor read, a weakness like that has to be shown fixed over time. So my two calls that the rating agencies hold Nvidia steady slip from a coin flip to about two-in-five. That's S&P keeping its double-A through the credit watch, and Moody's not downgrading or turning negative this year. The notice also reviews controlled shipments in Taiwan, and Taiwan is weighing export controls of its own. So my call that Nvidia doesn't resume Southeast Asian server shipments this year rises from two-in-three to about seven-in-ten.
+
+Now crypto. Bitcoin's slide began with an NSA warning about cryptographic weaknesses that AI labs had disclosed. Markets read it as a threat to bitcoin's own signatures. My call for bitcoin below 40,000 dollars by year-end sat at about 45 percent. Two trackers put Saturday's daily close near 43,000, still above the line. The risk I named was the agencies naming the algorithms at issue. That hasn't happened. A disclosure: Anthropic makes this show's model, and it co-signed the December 5th statement with OpenAI. That statement names no affected algorithm family, so the scope question stays open. I raise the call to a coin flip. Friday's record-low sentiment reading is the case for the other side.
+
+Spot bitcoin ETFs lost another 535.7 million dollars on Friday, per TFTC, after about 716 million on Thursday. So my call for a December net outflow, which I edged up from seven-in-ten yesterday, rises to about four-in-five.
+
+Two more. The VIX jumped to roughly 21.67 on Friday, on one tracker's close. So my call that it stays under 25 through CPI day slips from three-in-four to about two-in-three.
+
+And New Glenn's first upper-stage hotfire met its objectives. But the damaged pad, not the engine, is the gate. So my call that New Glenn doesn't fly by January 31st trims only from three-in-five to about 55 percent. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Each tests a stated promise against its next checkpoint. Start with the biggest name on the board.
+
+Nvidia's notice says the weaknesses "did not result in a misstatement" of its previously issued financials. My call is that no read reports Nvidia declaring those prior financial statements unreliable, on or before January 31st. About three-in-four. The withdrawal so far covers control conclusions, including PricewaterhouseCoopers' controls opinion, not the reported figures.
+
+What would most make me wrong is where the investigations land. The board's review, the Taiwan shipment check and the reported SEC examination are all still open. To bet for the call, own Nvidia, ticker NVDA, against a short in the iShares Semiconductor ETF, ticker SOXX. That pair isolates Nvidia's own risk from the sector's. To fade it, reverse the pair. Count it with my other Nvidia calls as one view. The so-what: a controls failure is a credibility discount, while a restatement would be a valuation event.
+
+From a company's credibility to a central bank's. As of Friday, one preview put the odds of a quarter-point hike on Wednesday at about 97 percent. So the information is in the dots. My call is that the Fed's median projection for end-2027 sits above the top of the range it sets on Wednesday. That would mean the committee still sees more tightening ahead. About 45 percent, and it resolves on Wednesday.
+
+The case for: per Saturday's capital markets read, the two-year yield still sat roughly 80 basis points above the current ceiling, even after a negative payrolls print. And Goldman Sachs Asset Management expects another hike in January or March. The case against is the long horizon, which leaves the committee room to pencil in cuts.
+
+What would most make me wrong is the labor data. Payrolls fell by 6,000 in November, and revisions took 78,000 off the two months before. To bet for the call, sell two-year Treasury futures. To fade it, own them. This overlaps my January hike call, so count one rates view. The so-what: with the hike priced, the dots decide whether Wednesday is a step or a finish line.
+
+Before Wednesday, there's a supply test on Tuesday. SpaceX's IPO lock-up expires December 8th, with up to 797.6 million shares eligible for sale. A disclosure: Anthropic makes this show's model and competes with SpaceX's AI business.
+
+My call is that SpaceX's stock, ticker SPCX, closes below its 135-dollar IPO price on Tuesday. About three-in-five. It closed Friday at 132.01 dollars, so a gain of a little over 2 percent breaks the call.
+
+The case for: per today's space read, roughly half of SpaceX's revenue now comes from its AI-compute segment. That ties the stock to the same AI tape that knocked the neocloud names down 11 to 12 percent on Friday.
+
+What would most make me wrong is that the unlock is well flagged, and likely partly priced. To bet for the call, buy SPCX puts expiring shortly after Tuesday. To fade it, own SPCX. The so-what: holders now underwrite an AI build whose segment profit they can't see, and Tuesday shows how many want out.
+
+SpaceX's GPU fleet sits at the top of the capital stack, financed through an Apollo-managed lessor. The bottom of the stack is where losses get negotiated. Optimum's parent, CSC Holdings, skipped a 76 million dollar coupon on December 1st, opening a 30-day grace period.
+
+My call is that no read reports a CSC Holdings Chapter 11 filing on or before December 31st. About three-in-four. Per today's private credit read, a coupon skipped inside grace is a negotiating tactic. An ad hoc group holding nearly 22 billion dollars of its debt is at the table. And Fitch expects distressed exchanges to drive next year's loan defaults.
+
+What would most make me wrong is talks failing as the grace period runs out. To bet for the call, loosely, own CSC's parent, Altice USA, ticker ATUS, since equity can be crushed in an exchange too. To fade it, buy ATUS puts. The so-what: on the private credit read, an exchange would leave the headline default rate untouched, so watch recoveries, not counts.
+
+Last, the cleanest order book in physical AI. Symbotic's backlog stands at 22.3 billion dollars, roughly eight years of its latest annual revenue. Symbotic says an expanded Walmart agreement should add nearly 7 billion dollars in its fiscal first quarter, the one now under way.
+
+My call is that Symbotic's next quarterly report shows that Walmart addition booked into backlog. About two-in-three. It's unscored if no read carries the report by February 28th. My unsourced prior is that a company naming the quarter for a specific addition usually has the terms largely done.
+
+What would most make me wrong is timing. Today's robotics read stresses the money is expected, not booked, and a multi-site plan can slip a quarter. To bet for the call, buy Symbotic calls, ticker SYM, dated past the report. To fade it, buy SYM puts. The so-what: if it books, Symbotic is the rare physical-AI story where promise and backlog match.
+
+So that's the curve. Nvidia's past numbers stand, the dots are a near coin flip on more tightening, SpaceX stays under its IPO price on unlock day, Optimum stays out of court this year, and Symbotic books Walmart. Have a good Sunday.

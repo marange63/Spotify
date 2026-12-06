@@ -1,0 +1,47 @@
+Good morning, it's Sunday, December 6th, and this is your private credit briefing.
+
+Private capital is now willing to lend into the riskiest corners of this cycle, but almost always from the top of the capital structure. That matters, because it tells you where the losses go when the cycle actually turns.
+
+Start with the biggest commitment of the week. On December 1st, SpaceX filed an 8-K disclosing a master lease with an entity managed by an affiliate of Apollo Global Management. That lessor will buy GPU equipment for an aggregate purchase price of up to approximately 51.3 billion dollars. On Friday, this desk inferred that if banks stepped back from AI-infrastructure syndication, the marginal lender would become a non-bank balance sheet. It turns out the evidence was already on file, three days before we drew the inference. It's the largest single AI-equipment financing in this desk's coverage, and it went to a private manager, not a bank syndicate.
+
+Now the structure, because the filing is unusually specific. Before each tranche of equipment is acquired, SpaceX pays 15 percent of its cost as initial rent. That comes to about 7.7 billion dollars if every tranche is acquired.
+
+The rest is financed. The filing expects the financed-cost portion of rent to total about 43.6 billion dollars over the lease terms. On top of that, rent carries an interest component at a weighted-average rate of approximately 8.28 percent.
+
+Set that financed portion against the ceiling and you get roughly an 85 percent advance on new equipment. That ratio is our arithmetic, not a number the filing states. Each lease schedule runs about five years. At the end, SpaceX may buy the equipment for nominal consideration, once all amounts due have been paid. Exiting early costs the outstanding balance, accrued amounts, and a make-whole.
+
+Put those terms together and this is a financing, not a rental. The filing itself describes a commitment to enter into a master finance lease. And a nominal buyout means the lessor isn't counting on getting the equipment back. So the risk isn't residual value at lease end. Apollo's vehicle is underwriting SpaceX's credit, plus what used GPUs would fetch if payments stop somewhere mid-term. Don't read this as keeping the obligation off SpaceX's balance sheet, either. Finance-lease language points the other way.
+
+There's a gap in the protection, too. The filing text discloses no lien and no guarantee. It refers only to customary events of default. So the lessor's protection rests mainly on owning the equipment until SpaceX pays in full, and on what that equipment would resell for.
+
+That makes the underwriting question simple to state. Do these GPUs lose value faster than five years of payments pay the debt down? The filing doesn't name the chip generation, the deployment site, or any useful-life assumption. The only price signal this show has carried came through our semiconductors coverage on Thursday. It relayed a report that multiyear Blackwell lease rates are falling sharply. That rests on one unnamed source, and it may not describe this fleet. But it's the wrong direction for the collateral.
+
+Here's where the marks come in, and this is our inference. If GPU values fall faster than this debt amortizes, public prices for AI infrastructure will show it first. A private vehicle holding the paper at a model mark will show it last. It's the same private-marks lag this desk raised earlier in the week, now in a new asset class.
+
+Then there's the question nobody has answered. Who is actually behind the Apollo-managed lessor? It could be an insurance balance sheet, an asset-based finance fund, or syndicated co-investors. No filing or confirmed report says. Nor has anyone disclosed how much of the 51.3 billion dollar ceiling has been drawn. So don't call this fifty billion dollars of deployed capital. It's a commitment ceiling, on one borrower, through one sponsor's vehicle.
+
+And that one borrower's risks are stacking up across this show's other desks. On Friday, our strategic power coverage tracked SpaceX's permit filing for a self-powered compute campus in Texas. On Saturday, our frontier AI coverage noted SpaceX named as a defendant in New Mexico's suit over Grok imagery. Power, legal, and execution risk all now feed a single concentrated credit exposure. That's the price private capital charges for taking AI-capex risk that banks won't. It takes seniority and ownership of the collateral. In exchange, it underwrites an asset whose useful life is still an open bet.
+
+That's what the top of the stack looks like. Now the bottom.
+
+Optimum's parent, CSC Holdings, an Altice USA subsidiary, has skipped another interest payment. The coupon it missed on December 1st was 76 million dollars, spread across two note series. That starts a fresh 30-day grace period before it counts as a default. Meanwhile, the company is negotiating with an ad hoc creditor group. Those creditors hold nearly 22 billion dollars of debt. These figures come from consistent trade-press reporting, not a filing we retrieved directly.
+
+Skipping a coupon inside a grace period is a negotiating tactic, not yet a default. Yesterday, we covered Fitch's outlook, which makes distressed exchanges the main driver of next year's leveraged-loan defaults. Optimum is what that channel looks like before the exchange gets signed.
+
+How it resolves decides what the statistics record. A negotiated exchange may show up in distressed-exchange counts and never as a payment default. A Chapter 11 filing would register. We won't guess which. On our read, an exchange settled inside the grace period would leave the headline payment-default rate untouched, even through a large cable-credit event. Either way, the recovery outcome on that 22 billion dollar structure matters more than the label it ends up with.
+
+If talks like these fail and a borrower lands in court, this week's dockets show what new money demands. These cases come from one independent newsletter's read of the filings.
+
+America's Car-Mart has 60 million dollars of debtor-in-possession new money, committed by Silver Point and Beach Point funds. The roll-up attached to it turns old pre-petition debt into super-priority DIP debt. At the final order, Car-Mart's roll-up rises to 65.9 million dollars, more than the new money itself. That's the tell. A good part of this DIP isn't funding the estate. It's reordering who gets paid first.
+
+Karyopharm Therapeutics shows the pricing side. Its DIP new money pays SOFR, with a 3 percent floor, plus 9 percent paid in kind. The first 30 million dollars has already funded. A non-cash coupon like that compounds on the lender's book while the borrower conserves cash. The true cash economics stay hidden until a plan gets confirmed.
+
+These are small cases, so don't read them as a volume trend. Their value is structural. Roll-ups lift the DIP lenders' recoveries and cut everyone else's. That means a reported recovery rate for rescue lenders will flatter the asset class. Rescue capital gets priority, and that priority comes straight out of what's left for the creditors underneath.
+
+And it isn't only distressed borrowers losing protection. Occidental Petroleum accepted 2 billion dollars of tendered notes on December 3rd. Consents from the tendering holders deleted the lien covenant from three series of its notes. Occidental isn't in trouble, and exit consents in a tender are a long-standing, routine technique. Nothing reported says Occidental plans to issue secured debt. But holdouts on those series have lost their negative pledge, so any future secured debt could rank ahead of them. So what: covenant protection is eroding through routine transactions, not just through liability-management fights. Holdouts across the credit spectrum have less protection than their bond pricing assumes.
+
+Pull it together. Capital is plentiful for senior, collateralized risk, up to 51.3 billion dollars of it for one GPU fleet. Losses are being negotiated in the junior layers. That means the Optimum bondholder, the creditor behind a DIP roll-up, and the Occidental holdout. On this desk's inference, that has one consequence for credit models. Recovery assumptions built on historical averages may run too high, even if default counts stay moderate. The biggest unresolved risk is concentrated AI-equipment financing, held at model marks on a non-bank balance sheet, with its ultimate funders undisclosed.
+
+Watch four things. First, whether Optimum reaches a deal with its creditor group before its grace period lapses. Second, any SpaceX or Apollo disclosure on draws against that ceiling, or on who is funding it. Third, the STT GDC bank syndicate's December 18th commitment deadline, a parallel test of whether banks come back to AI-infrastructure lending. Fourth, year-end BDC marks, read against what public markets are saying about GPU values. The Fed's December 9th decision sits in between, named here only as a scheduled event.
+
+That's the lending machine for December 6th. Stay cautiously optimistic, and I'll talk to you tomorrow.
