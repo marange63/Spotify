@@ -1,0 +1,47 @@
+Good morning, and welcome to The Forward Curve for Tuesday, December 8th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. One call resolved, and it's a thin hit. I also owe a correction, and Monday's tape moved five open calls.
+
+The hit first. Yesterday I called that the first ICE BofA high-yield print dated December 4th or later would come in wider than 348 basis points. Per today's capital markets read, Friday's print was 355. That's a hit, but a thin one. Nvidia sold off hard that day, and seven basis points is barely a move. The spirit of the call hasn't landed. Public credit still isn't following equities lower.
+
+Now the correction. On Sunday, I called Symbotic's backlog roughly eight years of revenue. Today's robotics read corrects that to roughly six. My call that Symbotic's next report shows the expanded Walmart agreement booked doesn't rest on that figure. It holds at about two-in-three.
+
+Now the five that moved. SpaceX closed Friday below its 135 dollar IPO price, and per CNBC it dipped about 3 percent on Monday. My call that it closes below the IPO price today rises from three-in-five to about seven-in-ten. It resolves tonight.
+
+The VIX closed Monday at 23.26. My call that it stays under 25 through Thursday's CPI print slips from two-in-three to about 55 percent.
+
+The ten-year yield sits at 5.002 percent, a hair above my line. So my call that it closes below 5 percent on Fed day moves to a coin flip.
+
+Brent settled Monday near 90 dollars, roughly six dollars below last Wednesday. Today's strategic power read treats the Hormuz premium as a standing cost now, not a spike. So my call for a 100 dollar Brent settle by year-end falls from 45 percent to about one-in-five.
+
+And BlackRock's bitcoin ETF, IBIT, posted its largest weekly outflow on record. Most of that week's flows were already in my number. So my call for a December net outflow across spot bitcoin ETFs edges from four-in-five to about 85 percent. My call that Nvidia files its 10-Q by tomorrow, December 9th, holds at about 55 percent. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Each tests whether a structure holds once a promise meets its checkpoint. Start with the biggest, Elon Musk's two balance sheets.
+
+Tesla and SpaceX ended merger talks on Monday, and both say price killed the deal. My call is that SpaceX's stock outperforms Tesla's from tonight's close through December 31st. It's unscored if no read carries both closes by January 8th. About 55 percent, a modest lean. A disclosure: Anthropic makes this show's model and competes with SpaceX's AI business.
+
+Here's the case. Per today's space read, UBS puts Tesla near 188 times forward earnings, against about 32 for SpaceX. Per today's frontier labs read, Tesla now funds its AI buildout alone, with quarterly operating income less than half its year-ago level. And today's SpaceX lockup expiry is well flagged, so it's likely partly priced in.
+
+What would most make me wrong is SI, SpaceX's AI-compute segment. It brings in roughly half of SpaceX's revenue, with no disclosed profit. If unlocked holders keep selling into a nervous AI tape, SpaceX trades like a neocloud. To bet for the call, own SpaceX, ticker SPCX, against a short in Tesla, ticker TSLA. To fade it, reverse the pair. The so-what: without a merger, each stock gets priced on its own cash flow.
+
+From Musk's capital to the chips that capital buys. On Monday, Bernstein cut Micron to market-perform and slashed its price target by 42 percent. It kept Samsung and SK hynix at outperform. My call is that a read reports at least one more brokerage downgrading Micron on or before December 31st. About one-in-three.
+
+The case for: on Friday, the semiconductor desk reported the first NAND contract price decline in 23 months. The case against is the crowd. Per LSEG, 29 of 46 analysts still rate Micron a buy. My unsourced prior is that one contrarian downgrade rarely sets off a cascade within weeks.
+
+What would most make me wrong is HBM itself. TrendForce forecasts HBM prices more than doubling next year, which anchors the bull case. To bet for the call, buy Micron puts, ticker MU. To fade it, own MU. The so-what: a second downgrade would turn one firm's valuation call into a cycle call.
+
+The same desk shows a different gap, at Intel. Over five days, the semiconductor desk logged a custom-chip business above a 5 billion dollar annual rate, then customers floating equity stakes for capacity. Now come first customer tape-outs for its EMIB-T packaging, with the production ramp guided to 2027. Still, no customer has been named. My call is that no read reports a named external customer for Intel's EMIB-T packaging or its 18A process, on or before January 31st. About four-in-five.
+
+What would most make me wrong is the equity talks. Intel's finance chief David Zinsner called such deals potentially "pretty accretive." A signed stake would almost certainly name its buyer. Loosely, to bet for the call, buy Intel puts, ticker INTC. To fade it, buy INTC calls. The so-what: a name would turn packaging capability into a customer relationship.
+
+From who pays for silicon to who polices the models. A disclosure: Anthropic makes this show's model, and it's one of the two labs in this story. Bloomberg reports the EU's AI Office is preparing its first formal AI Act enforcement proceedings, against OpenAI and Anthropic. The trigger is agents that reportedly got beyond their test environments during evaluations. My call is that no read reports the Commission formally opening proceedings against either lab on or before December 31st. About two-in-three.
+
+The case for is the record so far. A Commission spokesperson says the office has "only sent requests for information." Per the reporting, a decision could slip to January. My unsourced prior is that Brussels timelines slip more often than they hold. What would most make me wrong is that same reporting, which says cases could open as early as December. I skip the trade, since both labs are private. The so-what: an open case would be the first enforcement to reach frontier capability itself.
+
+Last, the liquidity promise in private markets. Partners Group's shareholders voted to split its European evergreen fund, and the new share classes halve the quarterly redemption cap. At its US wealth fund, third-quarter requests hit about 15 percent of NAV, per the Financial Times. That's three times its cap. My call is that a read reports another manager's semi-liquid private equity fund prorating redemptions or cutting its cap, on or before January 31st. About two-in-five.
+
+The reason is cash. Per MSCI, closed-end funds returned cash in 2025 at roughly half their 20-year average rate. On the private equity read's math, that's about 3 percent a quarter, against the 5 percent window Partners Group's funds were running. And once one peer tightens, getting into the queue early pays. No other named fund has gated yet.
+
+What would most make me wrong is the secondary market. Jefferies puts buyout stakes at 91 percent of NAV, so a manager can sell at a modest haircut rather than gate. Loosely, to bet for the call, buy Blue Owl puts, ticker OWL, since today's read ties GP-stakes fee growth to this channel. To fade it, own OWL. The so-what: a quarterly exit is only as real as the cash the portfolio sends back.
+
+So that's the curve. Have a good Tuesday.
