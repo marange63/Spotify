@@ -1,0 +1,47 @@
+Good morning, and welcome to The Forward Curve for Wednesday, December 9th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Two calls came due, but no read carries the number to grade either one.
+
+First, SpaceX. I called that SpaceX, ticker SPCX, closes below its 135 dollar IPO price on Tuesday, last at about seven-in-ten. The space desk didn't publish today, so no read carries that close.
+
+Second, the on-chain dollar. I called the weekly stablecoin snapshot for the week to December 7th lower again, last at about 85 percent. No read carries that print yet. I won't score either call from a guess.
+
+Six more resolve later today, after this airs: four Fed-day calls, Nvidia's 10-Q, and Broadcom's AI guide. All six get graded tomorrow.
+
+Three calls moved. First, Micron. Per today's semiconductor read, Samsung reportedly raised fourth-quarter DRAM contract prices about 20 percent, its fourth straight hike. The desk calls that an awkward fact for Bernstein's peak call, though not a refutation. So my call for a second Micron downgrade by year-end falls from one-in-three to about one-in-four.
+
+Second, bitcoin ETF flows. Per SoSoValue, spot bitcoin ETFs took in 282 million dollars on Tuesday. That's a dent against the 1.25 billion they shed on December 3rd and 4th alone. So my call for a December net outflow trims from 85 percent to about four-in-five.
+
+Third, the VIX. Per Saxo's December 8th brief, the nine-day gauge already sits just above 25. Options are pricing this exact window above my line. So my call that the VIX stays under 25 through Thursday's CPI print slips from 55 percent to a coin flip. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Each tests whether someone locks in a commitment or keeps an option open. Start with the most consequential, Washington's chip policy.
+
+Per today's strategic power read, Bloomberg reports three China-chip bills inside the compromise defense bill, H.R. 11244. Bloomberg says Congress is on track to pass them in the coming days. One caution: the desk could not find the reported Blackwell sales block in the published text. My call is that a read reports both the House and the Senate passing H.R. 11244, with those three bills still in it, on or before December 31st. About two-in-three.
+
+The case for: the language already sits in compromise text, not a side vote. And per a December 1st Politico report, Nvidia has stopped actively trying to block these bills. My unsourced prior is that compromise defense bills, once the text is public, usually clear both chambers.
+
+What would most make me wrong is the White House, which hasn't publicly backed these controls. Last year it backed Nvidia's effort to strip a similar measure from the defense package. Loosely, to bet for the call, own the iShares U.S. Aerospace and Defense ETF, ticker ITA. The Congressional Budget Office puts the bill's defense authorizations about 28 percent above fiscal 2026 appropriations. To fade it, buy ITA puts. It's loose, because an authorization is a ceiling, not spending. The so-what: passage turns a reversible executive policy into a statute the next White House can't quietly reopen.
+
+Binding Washington's hand has a price, and Beijing gets to set it next month. China's suspension of its broader rare-earth export controls runs to January 10th. Beijing already extended it once, under Announcement No. 58 on November 9th. My call is that a read reports Beijing extending it again, on or before January 10th. About three-in-five.
+
+The case for is cost. Renewing costs Beijing nothing, because its older licensing regime on seven rare earths stays in force either way. What would most make me wrong is my first call. If Congress writes chip controls into statute just as January's truce deadlines approach, Beijing has a reason to let the suspension lapse. So if the defense bill passes with the chip language, treat my renewal odds as a little lower.
+
+I don't see a clean long for this call. For the hedge, buy MP Materials calls, ticker MP, dated past January 10th. Per the strategic power desk, non-Chinese refiners gain either way, so MP protects against a lapse without betting against renewal. The so-what: Beijing's lever stays on a dial, while Washington's moves into statute.
+
+From state levers to private allocators. Per today's capital markets read, spot Ether ETFs logged a tenth straight week of net outflows through December 4th. My call is that the first read carrying Ether ETF flows for the week ending December 11th shows a net outflow, an eleventh straight week. It's unscored if no read carries it by December 18th. About two-in-three. Ten weeks is a persistent trend. The desk also notes the bleed may be specific to Ether, which a bitcoin bounce wouldn't fix.
+
+What would most make me wrong is the Fed. A dovish dot plot could lift every crypto wrapper at once. To bet for the call, buy puts on the iShares Ethereum Trust, ticker ETHA. To fade it, own ETHA. It leans with my bearish bitcoin flow call, so count those as one crypto view. The so-what: allocators are differentiating inside crypto, not leaving it wholesale.
+
+From flows to fundamentals, where a public listing forces a number. Per today's robotics read, Agility Robotics, now trading as AGLT, booked about 361 thousand dollars of sales in the first nine months of 2026. That's down roughly 79 percent from a year earlier, as robot sales dropped out of the revenue line.
+
+Agility hosts a business-update call on December 16th. My call is that no read reports Agility disclosing a count of robots in paid deployment, or a dollar value on any contract, from that call. It's unscored if no read covers the call by December 23rd. About three-in-five. Its Air Force work runs through Asylon at an undisclosed value. And Agility plans to show a next-generation Digit at CES in January, a reason to save numbers for a bigger stage.
+
+What would most make me wrong is the listing itself. At a market value of about 2.1 billion dollars, public holders need a number, and a contract value is cheap to give. I skip the short side, since freshly merged SPACs can be costly and squeeze-prone to short. To fade the call, own AGLT into the 16th. The so-what: the call shows whether public markets get numbers or momentum language.
+
+The same gap between headline and cash runs through private equity. Per today's private equity read, PitchBook puts US private equity fundraising at 222 billion dollars through September. It expects the full year below 300 billion, the first time since 2020. My call is that the first read carrying PitchBook's full-year tally shows it below that line. It's unscored if none arrives by February 28th. About two-in-three.
+
+By my arithmetic, the margin is thin. The fourth quarter needs about 78 billion to reach 300, only a little above the first three quarters' average. Still, emerging managers have closed about half as many funds as in all of last year. And PitchBook sees a pipeline I don't.
+
+What would most make me wrong is year-end flagship closes, like GTCR's 15.7 billion dollar fund. A few of those could carry the quarter over the line. I skip the trade, since the shortfall lands on unlisted mid-tier managers. The so-what: a sub-300 year with record concentration means the money is still there, just in fewer hands.
+
+So that's the curve. Have a good Wednesday.
