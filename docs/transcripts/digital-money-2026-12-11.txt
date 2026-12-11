@@ -1,0 +1,47 @@
+Good morning. It's Friday, December 11th, and this is your digital money briefing.
+
+This week the quantum scare around Bitcoin moved from price to plumbing. The talk turned into coins actually moving, and for the first time that gives us something to measure.
+
+Start with what moved. On Sunday, Binance shifted 340,525 bitcoin into eight fresh SegWit addresses, per CNBC. That's roughly 15 billion dollars of coins. The exchange also pledged at least 10 million dollars toward post-quantum security research and migration. Hold on to that pledge, because it's the only stated motive in this week's data.
+
+Older coins moved too. Kairos Research counts 43,079 bitcoin, dormant for at least seven years, that have moved since December 3rd. That's about 2 billion dollars of long-sleeping supply waking up in a matter of days. Separately, Galaxy Research traced 15,400 bitcoin, about 714 million dollars, to a single early miner. Those coins came from 308 block rewards mined in December 2009 and January 2010.
+
+In Sunday's briefing, we told you to watch for more dormant coins moving. This week they moved, in size. For price context, Bitcoin hit its lowest level since January 2024 last Saturday, then briefly topped 48,000 dollars on Monday. Treat that as last weekend's tape, not this morning's price.
+
+Now what that migration actually measures. Galaxy says the pool of quantum-exposed bitcoin fell 3.7 percent over the week, to just under 7 million coins. Treat that level as one firm's definition. Exposed-supply estimates vary by source and method, and the bank estimate we cited on Sunday was lower.
+
+Here's the arithmetic worth sitting with. On our own rough math, a 3.7 percent drop to that level is roughly a quarter-million coins. That's smaller than Binance's single move of 340,525. Perhaps not all of Binance's old addresses were counted as exposed to begin with. Either way, the network-wide number can't yet be read as broad holder self-remediation. It looks more like one exchange's housekeeping showing up in an aggregate statistic. Coverage attributes the decline jointly to, quote, "address transfers by Binance and early holders," with no split between them.
+
+One more distinction matters. Moving coins to a fresh SegWit address is key hygiene, not post-quantum cryptography. It hides the public key only until those coins are next spent. The real fix still runs through Bitcoin's protocol process. That's where nine Core developers have pledged draft post-quantum proposals by the end of January.
+
+On where the dormant coins went, we now have a partial answer. Per an analysis from Bitcoin.com, only about 9.7 percent of those 43,079 coins landed on exchange addresses. That's roughly 4,181 bitcoin. Another 681 went to custodians. The rest, about 88 percent, sits in unlabeled wallets that can't yet be confirmed as fresh self-custody.
+
+To be plain, a wallet movement does not prove motive. Binance tied its move to its pledge, but the dormant coins carry no stated reason at all. Still, an exchange share that small leans the reading toward migration rather than liquidation.
+
+On the early miner's 15,400 coins, Galaxy stops short of a flat denial on Satoshi. It judged it, quote, "difficult to view the coins as held by Satoshi Nakamoto." The reason is that the mining record doesn't match the so-called Patoshi pattern linked to Bitcoin's creator. That's a hedge, not a ruling-out, and we'll treat it as nothing stronger.
+
+Here's the non-consensus point. Analysts read long-term holder conviction from on-chain "old coins moving" signals. Those signals are now contaminated by security migrations layered on top of ordinary distribution. On Tuesday, we flagged that long-term-holder exchange deposits might partly reflect custody plumbing rather than conviction breaking. Binance's reshuffle is a large, concrete example of that kind of plumbing. A falling exposed-supply count and a rising dormant-coins count are two faces of the same events. So models keyed to old coins waking up may throw false distribution signals while migrations continue. The takeaway: the scare is driving real migration, but in a few hands, and it's muddying the signals the market uses to read holders. Discount those metrics at least through the January developer drafts.
+
+Every coin a live owner moves shrinks the exposed pool toward the coins nobody can move. Those are lost keys and early-era wallets. That turns the residual risk into a governance problem rather than a technical one, and that's exactly where Washington just stepped in. Senator Cynthia Lummis introduced the HOLD Act. It would force single-asset crypto ETFs to keep any coins created by a network fork for 180 days. It would also require SEC sign-off before they dispose of a significant one. The bill is introduced, not passed, and its co-sponsors and odds are unknown. Nor is any fork planned. But Washington is pre-writing operating rules for a contentious fork before one exists. That makes the scenario a live operating question for issuers like BlackRock's IBIT, not a thought experiment.
+
+If custodians are where migration happens fastest, the listed custodian is where the market prices it. On Sunday we argued that custodians may migrate faster than scattered self-custody. This week's largest single move came from an exchange, in one weekend, which is the first hard data point for that view. If it holds, quantum readiness becomes an allocator diligence item that favors the big custodians.
+
+Now the equity itself. Jefferies now rates Coinbase a Buy. Analyst Andrew Moss points to Coinbase's November spot volume, up 19 percent month over month against a 3 percent gain for the global market. That's share gain, not just market beta. But it's last month's data, from before December's crash. Jefferies values the stock at 19 times 2027 adjusted EBITDA, roughly in line with its three-year average of 21 times. So this is a call on volume share, not on a cheap multiple.
+
+Then came Fed day. Coinbase stock rose 8.8 percent on December 9th while the S&P 500 ended flat. It did that on a day bitcoin sold off after the hike. Two readings compete. One is a re-rating on custody and volume share. The other is a high-beta rebound off a deep drawdown. One session can't settle it, and we won't pretend otherwise.
+
+Coinbase's volume rebound sits beside a leverage market that has drained, and you can see that in on-chain rates. On Monday, we left the open-interest question unresolved, because trackers disagreed by an order of magnitude. Now Glassnode, as relayed by BeInCrypto, says long liquidations over the past 30 days erased more than 9 percent of open interest. That's the largest flush since 2023. It's one source, but it's a partial answer.
+
+The result shows up in rates. The Block's December 10th tokenization briefing found tokenized Treasuries yielding 3.66 percent, against 3.39 percent for USDC deposited on Aave. Treat that as a snapshot, since Aave rates move with utilization. Still, crypto's own dollar lending rate sits about 27 basis points below a tokenized T-bill. And that's the day after a Fed hike lifted the risk-free floor.
+
+Separately, Circle's USYC has passed Ondo's USDY as the largest tokenized Treasury product, at roughly 2.37 billion dollars. Here's our inference on what that means. Circle issues USDC and now also runs the largest tokenized Treasury wrapper. If DeFi dollar yields stay below tokenized T-bills, on-chain cash has a reason to rotate out of lending protocols. Circle is positioned to keep that money inside its own stack, and lending-protocol revenue is what gives. The gap can persist, though, because tokenized funds carry access and eligibility frictions.
+
+So there are two ways to read the spread. The bear read is that there's no leverage demand left to bid Aave rates up. The bull read is that on-chain dollar rates are finally being arbitraged against the Treasury curve, a sign of a maturing collateral market. Either way, on-chain cash is now priced against the Treasury curve, and right now the curve wins.
+
+Put the bull and skeptic cases side by side. The bull case: migration is running ahead of the protocol fix, led by custodians. Leverage has been flushed, and on-chain rates are converging on Treasuries. The skeptic's case: the measured migration is concentrated in one exchange. Motive and destination for the dormant coins are still mostly unproven. The coins nobody can move could set up a fork fight. And the leverage reset also removed the marginal buying power a rally would need.
+
+What to watch from here. First, Galaxy's next weekly exposed-supply reading, and whether holders beyond Binance show up in it. Second, whether those unlabeled dormant coins land on exchanges or in confirmed self-custody. Third, the developers' end-of-January drafts, and whether they address exposed early coins. Fourth, who signs on to the HOLD Act. And fifth, whether the gap between Aave and tokenized Treasuries holds or closes.
+
+Bottom line: the quantum story stopped being a narrative this week and started being a balance sheet. The fix so far is real, concentrated, and incomplete, and it changes how custody risk and on-chain conviction signals should be read into the new year.
+
+That's your briefing. Stay cautiously optimistic, and have a good Friday.

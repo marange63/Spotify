@@ -1,0 +1,57 @@
+Good morning. It's Friday, December 11th, and this is your frontier AI labs briefing.
+
+Two disclosures up front. Anthropic makes the model behind this show, and today's lead is Anthropic's own risk disclosure. The second item is about Anthropic's compute bill. Weigh both accordingly.
+
+The frontier's scarce inputs have come apart this week. Anthropic has capability but not confidence in it. SpaceX has compute but not a competitive model. Google has distribution but isn't claiming the leaderboard. Let's take them in that order.
+
+Start with Anthropic. On December 10th, it updated its August Risk Report, and two assessments moved. Catastrophic risk from misalignment is still rated "low." But in Anthropic's words, it "has increased since August." Risk from automated AI research and development moved from "low" to "uncertain." Anthropic says that means it "can no longer confidently say that the risk is low." Both updates center on its current best internal model, which it calls "Model 7."
+
+Anthropic is already holding its next frontier pretraining run until January. We covered that on December 3rd. What's new is the reasoning now on the record, and it differs by category.
+
+On misalignment, Anthropic says Model 7 is "substantially more capable than the models covered by our August Risk Report." That, it says, "makes it inherently harder than before to be confident in our assessments." And it stresses the update is "not based on any internal incident or specific observation about alignment-related behavior." So the risk rose because the model outgrew the evidence, not because the model misbehaved.
+
+The August baseline was also softer than it looked. Anthropic now says the evidence back then suggested "very low" misalignment risk. The "low" label was a precaution. So the label hasn't changed, but the judgment underneath it has moved up.
+
+On automated AI R&D, the stated driver is narrower. Anthropic writes that "a central reason for the change in our risk assessment is security." That matches the delay's stated condition. Pretraining waits until January while Anthropic improves "the security guarding its model weights and the quality of its alignment." And Anthropic says it will "delay it further if we aren't satisfied with our progress."
+
+Scope matters here. Anthropic says it has not paused smaller-scale R&D, experimental pretraining runs, or post-training of existing base models. Model 7 itself has already been deployed internally. Anthropic's Responsible Scaling Officer must currently approve these risk assessments. That's an internal sign-off. The post names no outside reviewer.
+
+Here's why the R&D rating matters beyond the disclosure. Earlier this month, Dario Amodei asked Congress to mandate a wait before a new frontier model can be used to improve its successors. That's the self-improvement loop. The category Anthropic now calls "uncertain" is exactly that loop. So Anthropic's own gauge now supplies the rationale for the rule it wants imposed on every rival.
+
+Three readings compete, and none cancels the others.
+
+The first is sincere and costly. A newly public company is airing rising risk. And disclosure invites scrutiny from regulators, the EU AI Office among them.
+
+The second is capability signaling. Saying a model is too capable to call a risk low is also a claim that the model is very capable. Nobody outside can check that claim about Model 7.
+
+The best independent evidence covers Anthropic's public models instead. On Berkeley's FrontierCS 2 benchmark, Claude finished within noise of Google's Gemini. That's not evidence of a leap.
+
+The third reading is policy positioning. Anthropic grades its own homework. And the grade backs a mandate that White House AI advisor David Sacks has already called regulatory capture.
+
+The primary source doesn't settle which reading dominates. What it does settle is this: Anthropic's own gauge now argues for a longer pause, and only Anthropic can read the gauge.
+
+The practical effect, and this is our inference: the odds that January passes without a restarted pretraining run just went up. The gauge that gates the restart moved the wrong way.
+
+So who uses the window if the run slips? Our read is Google. Google sits at parity with Claude on FrontierCS 2, and it isn't pausing. OpenAI could press too, but it showed no fresh, verifiable move this week.
+
+But a pause on pretraining is not a pause on compute. That brings us to SpaceX. Per TechRadar's account of New York Times reporting from late November, Anthropic pays SpaceX roughly 3.1 billion dollars a month for computing capacity. By our arithmetic, that's about 37 billion dollars a year. SpaceX has a second tenant. Google reportedly rents about 800 million dollars a month of SpaceX capacity. None of the three companies, Anthropic, SpaceX or Google, has confirmed those numbers. Musk adds his own account. He says Anthropic told him its "highest probability outcome" is an incremental 10 gigawatts. That's his description of a customer's ask, not Anthropic's commitment.
+
+So why would a lab that has paused its next big run want that much capacity? The sources don't say, so here are the candidates, all inference. One is serving demand for models already in market. Another is post-training and the smaller runs Anthropic says continue. A third is forward-buying for the run it hopes to start after January. Whichever it is, demand for chips and data centers keeps flowing to the landlord, pause or no pause.
+
+The landlord side is the more revealing half. Musk told SpaceX staff that "anyone wasting GPUs on bullshit while we are failing to compete will be asked to leave immediately." An engineering group chat was renamed "sell compute because we can't compete." The fresh peg came on December 5th. Musk said publicly that SpaceX wants to rent more outside compute to run Grok, freeing its Colossus 2 cluster for training.
+
+This completes an arc. Earlier this week, we reported that Tesla and SpaceX had ended their merger talks, leaving Musk's AI bet concentrated inside SpaceX. Capital access, not model quality, decided where that bet lives. Now we see what the capital bought. It bought one of the largest GPU clusters outside the hyperscalers. It didn't buy a model that Musk himself thinks can compete. So the capacity goes to two labs that have one. Our inference is that SpaceX's AI segment looks, for now, more like a merchant compute business than a frontier-lab bet.
+
+Hold the counter-reading too. A landlord earning premium rent from two frontier labs may simply be allocating capital well, not capitulating. And Musk says Grok training continues.
+
+Either way, the dependency stands. Anthropic now relies on meaningful capacity from a landlord that owns a rival model. The takeaway: at SpaceX, compute has become a business, not a moat.
+
+Google, SpaceX's second tenant, made its own move this week, and it was a product, not a disclosure. On December 8th it launched Nano Banana 3, an image model rolling out across the Gemini app, Search, the Gemini API, AI Studio, and Workspace and Ads products. Adobe and Figma are partners. The pitch is precision editing rather than raw generation. Google says it can "identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description." It also splits a flat image into layers, and fills in what was hidden behind each piece. There's no independent ranking and no confirmed pricing, so these are Google's own claims.
+
+The strategic read is distribution, not leaderboard. Google is placing itself inside professional creative workflows. There's a caveat to the lock-in story, though. Inside Adobe and Figma, Google is a supplier in someone else's product, and suppliers can be swapped. Still, the point stands. Google is competing where a leaderboard doesn't pick the winner.
+
+So, by dimension. Capability: claims on all sides remain unverified by independent benchmarks, Model 7 included. Safety posture: Anthropic is escalating its disclosures, while Google published no comparable assessment. Compute access: SpaceX is now a landlord, and Anthropic its largest reported tenant. Distribution: Google is embedding in other companies' workflows rather than chasing scores. OpenAI had no fresh, verifiable move in this window beyond stories we've already covered.
+
+Three things to watch. First, whether Anthropic restarts pretraining in January or extends the delay. Second, any external evaluation or product name attached to Model 7. Third, whether Anthropic's reliance on SpaceX, or the profitability of SpaceX's compute business, shows up in a coming filing.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.

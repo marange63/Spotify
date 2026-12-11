@@ -1,0 +1,49 @@
+Good morning, and welcome to The Forward Curve for Friday, December 11th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Three calls came due on Thursday. One missed, one is a provisional hit, and one I can't grade.
+
+The miss first. I called the dollar index closing at or above 105 on Fed day, at about three-in-five. It sat near 104.7 before the decision. Per today's capital markets read, it ended Fed day roughly flat, after its post-statement spike reversed. No read prints the exact close, but every route points below my line, so I'm booking the miss. The inflation-first mechanism I named did show up, but a day late, and a dated forecast owns its date.
+
+Now the hit. I called the VIX staying under 25 through Thursday's CPI print, last at a coin flip. Thursday's latest reading is 20.7, possibly lagged, and no reading in the window reaches 25. But no read prints Tuesday's or Wednesday's close. So it's a provisional hit, and I'll reverse it if a read shows otherwise.
+
+The third call, the S&P 500 closing below Nomura's trend trigger by CPI day, can't be graded, because no read carries the trigger level. Two older calls are stuck the same way: SpaceX's unlock-day close against its IPO price, and DefiLlama's weekly stablecoin snapshot. If those numbers don't arrive by December 18th, I'll void all three on air rather than guess.
+
+Three calls moved. Fed funds futures put about three-in-four odds on a January hike, measured before CPI. So my January hike call rises from a coin flip to about seven-in-ten. I stay below the futures because November's headline CPI actually fell, and PPI lands Tuesday.
+
+Gold fell 3.4 percent on Thursday, but no read prints its new level. Its last printed level, from December 4th, sat just above my line. So my call for gold below 3,600 dollars by year-end rises from just under a coin flip to about three-in-five.
+
+Taiwan's legislators have circulated a bill treating cloud and remote access to chips as exports. That's a member's bill, not ministry rule text. So my call that the economics ministry publishes no rule text this year holds at three-in-four. But its premise, that no text exists, is partly overtaken. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Today's strategic power read extends a ladder: claimed, committed, financed, deployed. Thursday raised the price of every rung above "claimed." Start with that price.
+
+Per today's capital markets read, the dollar index broke to a 21-month high on CPI day, not Fed day. Headline prices fell 0.1 percent on the month, and the market bought dollars anyway. A market that buys the dollar on a soft print is pricing the Fed's path, not the data.
+
+My call is that the first read carrying the index's December 31st close shows it at or above 105. It's unscored if none arrives by January 8th. About three-in-five.
+
+What would most make me wrong is Tuesday's PPI. The capital markets desk warns that a one-print breakout has little underneath it if the next prints come in soft. To bet for the call, own the Invesco DB US Dollar Index Bullish fund, ticker UUP. To fade it, buy UUP puts. Count it with my January and gold calls as one hawkish view. The so-what: a stronger dollar tightens offshore funding through price alone.
+
+That price lands hardest on builders who borrow. A disclosure: Anthropic makes this show's model, and it's the customer in this story. Per today's strategic power read, the neocloud Nscale has paused construction at its Monarch campus, because financing isn't secured. Its agreements with Anthropic run up to about 44.6 billion dollars. About two-thirds of Monarch's first-building bill is GPUs, which the desk calls the hardest collateral to lend against.
+
+My call is that no read reports Nscale closing Monarch's project financing, or restarting construction, on or before January 31st. About two-in-three. Per Thursday's private credit read, banks are hitting internal limits on AI exposure. Per Tuesday's capital markets read, HSBC sold part of a Stargate construction loan below par. And Nscale has lost a Microsoft work order before.
+
+What would most make me wrong is that AI debt still clears at a price. Applied Digital priced 1.5 billion dollars of notes this week, at an 8.5 percent coupon. Nscale could simply pay up. Loosely, to bet for the call, buy CoreWeave puts, ticker CRWV, a listed neocloud that also borrows to build. To fade it, own CRWV. The so-what: a signed offtake is no longer proof of a build.
+
+Financing has a public payer too: the ratepayer. Per today's strategic power read, PJM has opened its capacity auction for the 2029 to 2030 delivery year. Its market monitor warns that counting data centers unlikely to materialize could add 5 to 10 billion dollars in capacity costs. Eight consumer groups asked FERC to postpone the auction, and PJM refused.
+
+My call is that a read reports the auction's results on or before December 31st, with no FERC-ordered postponement. About four-in-five. Results are due later this month. My unsourced prior is that regulators rarely halt an auction already under way. What would most make me wrong is cost-of-living politics reaching FERC before the results do.
+
+To bet for the call, own Vistra, ticker VST, a power producer that earns when capacity clears against a high load forecast. To fade it, buy VST puts. It's loose, because Vistra also moves on its Texas business. The so-what: this auction prices the risk that AI load is overstated, before anyone knows whether it is.
+
+From who pays to who enforces. Per today's strategic power read, the EU's twenty-second sanctions package would add more than 70 shadow-fleet tankers to its list and ban tankers insured in Russia. Member states are still finalizing the text ahead of Monday's Foreign Affairs Council, on December 14th.
+
+My call is that a read reports the package formally adopted, with the insurance ban intact, on or before December 31st. About two-in-five. Forty countries just agreed in Paris to tighten inspections, so the momentum is real. But on my read, the insurance ban is the lever with teeth, so it's the piece most likely to be watered down. My unsourced prior is that EU packages often slip past their first target date.
+
+What would most make me wrong is a clean sign-off at Monday's council. I skip the trade, since Brent moves on far more than one sanctions package. The so-what: the insurance ban, not the vessel list, is what raises costs for every hull.
+
+Last, the deployed rung, in orbit. Per today's space read, United Launch Alliance's Vulcan failed on November 15th, losing 40 Amazon satellites. Preliminary findings point to fuel delivery in the core stage, not the engines. And the FAA must approve ULA's final report before Vulcan flies again.
+
+My call is that no read reports a Vulcan launch on or before February 28th. About four-in-five. No final report has been approved, and there's no return date. My unsourced prior is that return to flight after a mission failure takes months, not weeks.
+
+What would most make me wrong is that narrowed finding. A contained fuel-system fix could move faster than a redesign, and the Space Force wants a second provider back. Loosely, to bet for the call, own SpaceX, ticker SPCX, the only certified national-security launch provider now flying. It's loose, because AI compute brings in roughly half of SpaceX's revenue. I skip the fade. The so-what: until Vulcan flies, America's assured access to space is one company deep.
+
+So that's the curve. Have a good weekend.
