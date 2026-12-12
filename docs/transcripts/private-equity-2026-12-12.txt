@@ -1,0 +1,47 @@
+Good morning, it's Saturday, December 12th, 2026, and this is your private equity briefing.
+
+Here's the thesis in one line. The exit door is still stuck, but the entry door is wide open. In little more than a week, three listed companies started down the road to private ownership. One drew a bid, one signed a deal, and one closed. And not one dollar of it has gone to a private equity limited partner.
+
+Start with the freshest and the biggest. On December 9th, Melrose Industries, the FTSE 100 aerospace manufacturer and successor to GKN, disclosed a conditional proposal from a consortium controlled by Advent International and Bain Capital. Melrose's own announcement puts the implied equity value at about 8.79 billion pounds. The price works out to about 705 pence a share, mostly cash.
+
+Now notice the hedges. Melrose's board says it would be minded to recommend a firm offer unanimously, but only subject to final terms. Minded to recommend is not a recommendation, and a proposal is not a firm offer. The consortium has not disclosed a financing structure. It has named no members beyond Advent and Bain. Under the UK takeover code, it now has until five p.m. on January 6th, 2027, to announce a firm intention to bid or walk away.
+
+The market's own pricing tells you how to read it. Melrose closed at 537.4 pence on December 8th, the day before the approach became public. Financial press reports put the proposal at a premium of about 31 percent to that undisturbed close. That's a sizable premium on paper. But the deal isn't done, and the share price says so.
+
+On the day of the announcement, Melrose shares jumped 22.8 percent, to 660.2 pence. By our arithmetic, that left the stock trading about six percent below the proposed price. Read that gap as a probability. The market is still pricing a real chance that no firm bid arrives, or that the terms change before one does.
+
+One caution on that premium. Nothing disclosed shows what earnings multiple this price implies. So 31 percent tells you what holders are being offered, not whether the price is rich. What it does tell you is that a sponsor is paying public holders a real premium today, on the presumption of a richer exit years from now.
+
+That presumption is the whole problem, because the exit side is where this cycle's stress sits. Start with the largest manager. Blackstone's third-quarter release, from October, reported 33.1 billion dollars of realizations in the quarter. Over the trailing twelve months, its realizations averaged roughly 37 billion a quarter, by our arithmetic. So the latest quarter ran about ten percent below Blackstone's own recent pace. Even at the top of the industry, realizations weren't accelerating.
+
+The industry-wide picture is thinner still. Yesterday we cited MSCI data putting closed-end private-equity distributions at about 12 percent of asset value in 2025. The twenty-year average is about 20 percent. So cash back to limited partners ran well below its long-run norm last year.
+
+Why, then, are sponsors still buying? The same Blackstone release reported 228.9 billion dollars of dry powder. That's about a year and a half of realizations at the trailing pace. Two caveats apply. Those figures are firm-wide, not buyout-only, and they're seven weeks old. But the ratio is the point. Capital waiting to go in still outruns capital coming out.
+
+And new money keeps arriving through new channels. In that same quarter, Blackstone raised 2.9 billion dollars for BXPE, its wealth-channel private equity vehicle. All of that capital needs somewhere to land. Listed companies trading below what a sponsor thinks they're worth are one of the few places where size can still be found.
+
+The same logic showed up twice in North American power, on back-to-back days. On December 3rd, Capital Power, the Edmonton-based generator, agreed to be acquired by Apollo Funds, CPP Investments, and certain institutional investors. The price is 85 Canadian dollars a share, in cash. The company puts the equity value at about 14 billion Canadian dollars, and the enterprise value at about 21 billion. By our arithmetic, roughly seven billion Canadian dollars of that gap is debt and other claims that come with the company. So the equity check, not the headline enterprise value, is the dry powder actually being committed.
+
+But Capital Power is signed, not closed. The company expects the deal to close in the second half of 2027. Shareholder and regulatory approvals still stand in between. That puts the gap from signing to close anywhere from seven months to just over a year. So this capital is spoken for, not spent. And the asset it buys will need its own exit, years beyond that.
+
+The one deal in this set that's actually done is AES, the US power company. Its take-private closed on December 2nd. The buyers were a consortium led by Global Infrastructure Partners, part of BlackRock, and the EQT Infrastructure VI fund. The total equity value is 10.7 billion dollars, at 15 dollars a share. Shareholders approved the deal back on June 26th, so five months passed between the vote and the cash.
+
+Now look at who sat beside those sponsors. The AES consortium included CalPERS, the California pension giant, and the Qatar Investment Authority. Pair that with CPP Investments in the Capital Power buyer group. That's three of the world's largest allocators writing their own equity checks next to sponsors. They're acting as direct co-owners, not only as limited partners in blind-pool funds.
+
+Here's our inference, since none of these deals discloses fee terms. Direct co-ownership likely lowers those allocators' blended fee load. For the sponsors, that means more deployed equity earning little or no management fee. If the pattern spreads, headline deployment could run ahead of fee-related earnings. The flip side lands on the allocators. CalPERS, the Qatar fund, and CPP are concentrating their own future exit exposure in the same assets the sponsors will one day need to sell.
+
+Here's the thread that ties all three deals together, and it deserves some skepticism. None of this is distribution. The AES cash went to AES's public shareholders, not to any private equity limited partner. The Melrose and Capital Power cash hasn't moved at all. Writing the check gets dry powder off the shelf, but it adds to the future exit queue. This week shows that at multi-billion-dollar scale. Today's take-privates are the exit inventory of the next decade.
+
+These deals also carry a return burden. Take Melrose again. A sponsor paying a premium of about 31 percent needs either a higher exit multiple or real operating improvement to earn its return. With multiple expansion no longer a tailwind anyone can count on, more of that burden falls on operations and leverage. Paying up and waiting for a re-rating is a hope, not a strategy.
+
+There's also a useful contrast with yesterday's briefing. There we described continuation vehicles and GP-stakes sales as private capital transacting with itself, with no outside price to check the GP's math. A take-private runs the other way. Its price has to clear outside public shareholders, who can accept or reject it. So these deals are genuine third-party price checks, but only on the way in. On the way out, those checks are still scarce.
+
+So where does the cycle stand? The entry engine is running, with real capital chasing real public targets at real premiums. The exit engine is not. Realizations at Blackstone aren't accelerating, and distributions across the industry sit well below their long-run norm. The gap between those two engines is the binding risk.
+
+One concession on the entry side. Two of these three deals are power companies, and the AES buyers are explicitly infrastructure funds. That capital typically leans on long-duration, contracted cash flows, not the multiple expansion a classic buyout hopes for. Melrose is the only conventional buyout in the set, and it's still just a proposal. So read the entry door as wide open for infrastructure-style capital, but not yet proven for buyouts until Melrose turns firm.
+
+The complacent read treats rising deal volume as cycle health. None of it is cash back to limited partners yet. The overdone fear is that capital has frozen. It plainly hasn't. Sponsors and their largest allocators just lined up multi-billion-dollar equity checks for three listed companies in little more than a week.
+
+Watch three things from here. First, whether Advent and Bain convert their Melrose proposal into a firm offer before the January 6th deadline, or whether a rival bidder appears. Second, Capital Power's shareholder vote and its regulatory path. Third, the big managers' fourth-quarter results in late January. Those will show whether realizations are catching up with all this freshly committed dry powder.
+
+That's the briefing for December 12th. Thanks for listening, and I'll see you next time.
