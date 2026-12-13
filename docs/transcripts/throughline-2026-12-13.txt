@@ -1,0 +1,29 @@
+Good morning, this is The Throughline for Sunday, December 13th, 2026.
+
+Today's headline: the AI financing scare behind Thursday's selloff is fading in stocks, the dollar, and volatility, but the credit market that actually funds the AI buildout hasn't confirmed the relief. A standing disclosure: Anthropic makes the model behind this show, and it's a party to several of today's stories.
+
+Start with the macro backdrop, where Strategic Power finds Texas admitting AI load strictly on the grid's terms. Regulators approved Amazon's deal for roughly half of the Comanche Peak nuclear plant's output, but Amazon must cut that load within 30 minutes whenever ERCOT, the grid operator, says so. ERCOT also postponed about 11 gigawatts of data-center projects that failed eligibility checks, while roughly sixteen times that capacity passed, so the scarce asset in Texas is now grid admission, not generation.
+
+From the grid to the tape, Capital Markets Radar finds the fast gauges unwinding Thursday's scare, with the dollar off its 21-month high and the VIX back near Monday's level. But high-yield spreads jumped 11 basis points on Thursday, the first real post-shock widening, and Friday's reading isn't due until Monday. So stocks and volatility have priced relief that the credit market funding the AI buildout hasn't yet signed off on.
+
+Crypto has its own gap between headline and breadth. Digital Money reports the bitcoin ETF outflow streak just broke, with 570.9 million dollars of net inflows on the week. But Fidelity's fund alone took in about 606 million, so the rest of the complex was slightly negative, and the desk's read is that this market has shed sellers faster than it has found buyers.
+
+That's the macro backdrop. Now the AI and compute stack, where this week's control points sit with companies more than with lawmakers.
+
+Semiconductors and Compute Infrastructure has Nvidia's Jensen Huang acknowledging chip diversion to China in writing. With it came a safeguards package that tracks each GPU's identity and location, and keeps legal title on some overseas shipments. The desk calls that announced intent, not audited policy, but with a House procedural vote on the export bills reportedly failing, enforcement is being privatized faster than it's being legislated.
+
+From the chips to the labs, Frontier AI Lab Competition scores OpenAI's new GPT-6.3 Astra as a statistical tie with Anthropic's best, on OpenAI's own unreproduced benchmarks. The real claim is cost, at roughly a third the price per task of a same-scoring Anthropic model, while a second-hand, unconfirmed report has OpenAI's business product running 42 percent behind its revenue target. The desk's read: OpenAI is using its cost edge to buy share, and nobody yet knows whether that share turns into revenue.
+
+If the top models are that close, the fight moves to who owns the surface they run on. AI Products and Applications leads with Google's new Gemini agent, whose team minis get a verified corporate identity and an email address on the customer's own domain. They're still in preview with no published price, and administrators can already opt in to Anthropic's Claude models underneath, with OpenAI's due this week. The desk's read: the agent is becoming a team member, and the model under it is becoming a swappable part.
+
+Enterprise Technology reads that same Google launch as a badge issued with the switch off, since enterprise customers have team-mini creation turned off by default. The meter is another story, because Atlassian's usage-based billing started December 3rd, with overage on by default for meters that include AI credits and agent resolutions. So identity is shipping cautiously, but billing for agent activity isn't waiting for proof of adoption.
+
+Now the applied frontier, where a signed deal and booked revenue keep turning out to be different things.
+
+Space and the Orbital Economy has Planet Labs signing the largest contract in its history, a 450 million euro European defense and intelligence deal. The stock still fell 14 percent by the next morning, because the contract sits outside this quarter's numbers and next quarter's revenue guide misses the Street even at the top of its range. The desk's synthesis: the contract raised the floor, the guide lowered the slope, and the market priced the slope.
+
+AI in Biopharma R&D closes the tour with a Nature commentary arguing that the success rate of AI-designed drug candidates is largely unreported. That's a gap this desk has flagged deal by deal, and the newest case, AbbVie's exclusive design deal with Latent Labs, disclosed scope and exclusivity but no financial terms and no yields. The desk's caveat is that unreported doesn't mean bad, since hit rates are often confidential and hard to compare across targets.
+
+One thread runs through most of today's tour. Nvidia's safeguards are unaudited, Astra's cost edge is unreproduced, Planet's contract isn't yet in the numbers, and AbbVie's yields are undisclosed. Capability and commitments are shipping ahead of the numbers that would prove them, and Enterprise Technology calls that a month-long pattern on its desk.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.

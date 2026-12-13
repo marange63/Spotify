@@ -1,0 +1,45 @@
+Good morning. It's Sunday, December 13th, and this is your digital money briefing.
+
+Here's the thesis up front. The bitcoin ETF exodus just ended, but it ended on one fund's buying, and that buying was already fading by Friday. Underneath, this market has shed sellers faster than it has found buyers. Hold that tension, because it runs through everything today.
+
+Start with the ETF tape. US spot bitcoin ETFs took in $570.9 million of net inflows for the week ended Friday, per The Block's read of SoSoValue data. That snaps a six-week outflow streak. But look at who did the buying. Fidelity's FBTC alone took in about $606.1 million over the week. BlackRock's IBIT finished only about $42.2 million positive.
+
+Do the subtraction. Strip out Fidelity's fund, and the rest of the complex was net negative on the week, by roughly $35 million. That's our arithmetic from The Block's two numbers, not a reported figure. One fund carried this market.
+
+And Fidelity's buying was front-loaded. The week closed with two straight outflow days: $41.1 million out Thursday, then $197.2 million out Friday. FBTC itself gave back $121.4 million on Friday alone. The bid arrived early and leaked away late.
+
+So who bought? Nobody has said. We found no issuer statement, filing, or tracker commentary identifying the buyer behind Fidelity's inflow. A burst that size, in one fund, partly reversed within days, fits a single large allocator or a platform rebalance better than broad re-accumulation. But flow data can't tell those apart, so treat it as an open question. And the fund doing the heavy lifting keeps rotating. IBIT drove most of the selling in the outflow week that ended December 4th. This week, Fidelity carried everything. Flows are being set by a few large hands in both directions, which makes any single week's print a poor gauge of breadth.
+
+That undercuts yesterday's bull case, which leaned on IBIT as Thursday's lone buyer. On the full week, BlackRock's fund was barely a participant. And this is the second inflow run this month to fold within days, after December 2nd's single green session.
+
+Zoom out and the month is still red. December stands at negative $804.5 million to date. The year shows about $6.64 billion of net outflows, per The Block. And November alone lost a record $6.2 billion, the worst month since these funds launched. So one green week barely dents a historically bad stretch.
+
+Price tells the same unresolved story. Bitcoin traded around $47,800 yesterday afternoon, per The Block. That's essentially on top of the long-term holders' cost basis, near $47,700 per Glassnode. Yesterday we called that floor broken, after Thursday's drop took price below it. Price is back on the line, so score that call as unresolved, not confirmed.
+
+If buyers are this thin and this concentrated, the next question is whether leverage or old coins are still pushing the other way. Mostly they're not, and that's new. Bitcoin's futures market has gone quiet, and it now leans short. Open-interest-weighted funding was negative on December 10th, at minus 0.0023 percent, per CoinPerps. Shorts are paying longs to hold their positions.
+
+Liquidations say the same thing. CoinGlass tracked about $73 million of bitcoin futures liquidations in the latest 24 hours. Roughly $66 million of that was shorts. That's a reversal from the forced long selling of the crash week, which drained open interest. Read it two ways. Bulls will call this a crowded short, fuel for a squeeze higher. Skeptics will say negative funding means nobody will pay up for upside exposure. That removes the marginal lever a rally needs.
+
+The funding picture also bears on the lead. We couldn't find a CME basis reading for this week. But Wednesday's Fed hike lifted the policy range to 4 to 4.25 percent. A cash-and-carry desk funds its long spot leg near that rate. And with perpetual funding negative, the short leg pays rather than earns. So the trade looks unattractive on its face. On our inference, that argues against reading Fidelity's inflow as hedged basis demand, a possibility we raised yesterday. Either way, leverage is no longer the marginal seller.
+
+Neither is the long-term-holder overhang, and this is the week's cleanest split between narrative and evidence. On Tuesday we covered record exchange deposits from long-term holders during the scare. We said part of that might be custody plumbing, and that we'd found no source either way. Now Glassnode has quantified the aged-coin side of the question. Of the 401,000 bitcoin older than five years that moved during the scare, 345,000 were reshuffled by their existing owners, not sold.
+
+That reframes a headline statistic too. Glassnode reports long-term-holder supply fell by 344,000 bitcoin in five days, faster than ever. On our reading, a good part of that drop is mechanical. Moving coins between wallets resets their age, which knocks them out of the long-term cohort. This next point is our inference, not Glassnode's. The reshuffled total sits close to the roughly 340,000 coins Binance moved into fresh addresses of its own last weekend. One actor may be doing much of the work behind both numbers.
+
+Some of the selling was real. Long-term holders did realize about $2.12 billion of losses on December 5th alone. And coins parked on exchanges still add float that can cap a rally. Meanwhile, the network-wide realized price sits near $51,700, above spot. So the average coin is underwater, even as the long-term cohort sits at breakeven. The takeaway: the diamond-hands selling story is overstated. Sellers have been removed faster than buyers have shown up, which makes next week's ETF tape the real test.
+
+The same question, who actually supplies demand and on what terms, runs through the dollar side of the stack. There, Washington just set the terms. On December 10th, the FDIC's board approved its final rule implementing the GENIUS Act for the state banks it supervises. As reported by crypto.news, issuers must hold reserves covering the entire value of coins in circulation. Redemptions must generally be completed within two business days. And issuers remain barred from paying interest or yield to holders. That ban comes from the statute itself, not from FDIC policy. The rule takes effect January 18th, 2027.
+
+That yield ban draws a hard line through on-chain dollars. A bank-issued token will pay zero. Tokenized Treasury funds, by contrast, paid 3.66 percent on a seven-day average as of December 7th. That's a trailing figure from before Wednesday's hike, so it lags the new policy range. It still beat the 3.39 percent paid on dollars lent through Aave. So bank stablecoins can compete for transactional, cash-like balances. They can't compete for yield-seeking dollars. On our read, that also limits the near-term threat to bank deposits. A zero-yield token competes with a checking balance, not with a money fund.
+
+There's a hint of where that yield-seeking money goes. Tokenized Treasury products drew about $164 million of net inflows in the week to December 3rd, per The Block. That's one week, now ten days old, in a pool we've called small next to the stablecoin float. But directionally, it points to where money goes when banks can't pay for it.
+
+Now the skeptic's point. This rule is scaffolding, not issuance. It creates no stablecoin supply, and it doesn't touch Tether's or Circle's float. What it does is start the clock. For the banks the FDIC supervises, the missing-rulebook excuse for sitting on the sidelines is gone. Regulated bank dollars are being built to behave like cash, not like yield.
+
+Put the bull and skeptic cases side by side. The bull case: the outflow streak broke, leverage has been flushed into a short lean, the long-term-holder selling turns out to be mostly plumbing, and a regulated dollar rulebook is landing on schedule. The skeptic's case: the inflow was one fund, and it was already reversing by Friday. December is still negative on the month. Price sits on its cost-basis line rather than through it. And negative funding means nobody is paying up for more upside.
+
+What to watch from here. First, whether any ETF besides Fidelity's turns net positive next week. Second, whether price holds the high-$47,000s or revisits the sub-$41,000 low from the crash. Third, whether futures funding flips positive. And fourth, the January 18th effective date for the FDIC rule.
+
+Bottom line: this market has gone quiet on every front that was forcing it lower, from leverage to long-term-holder supply to panic selling. It has not yet proven anyone new wants to buy. That's a market that has stopped falling for mechanical reasons, not necessarily one that's starting to rise for fundamental ones.
+
+That's today's briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.
