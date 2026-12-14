@@ -1,0 +1,49 @@
+Good morning. It's December 14th, and this is your enterprise technology briefing.
+
+Since early this month, this desk has made one recurring complaint about enterprise AI disclosure. Vendors report AI in accounts, users, work units and growth multiples. They report it in anything but dollars. This week that pattern broke. One incumbent put a dollar figure on AI revenue in its own primary release. That figure is the story, because of what it reveals next to the rest of the business.
+
+The vendor is Adobe. Reporting fiscal fourth-quarter and full-year results on December 9th, Adobe said its AI-first revenue more than tripled year over year, to over 450 million dollars. Credit where it's due. That's a dollar-denominated product line with paying customers, not a usage count. The day before, this desk called Adobe's print the next test of whether AI revenue disclosure holds up. On disclosure, at least, Adobe passed.
+
+Now grade it on net. Adobe's full-year revenue was 26.64 billion dollars. Against that base, 450 million is under two percent of the company. That's this desk's arithmetic from Adobe's reported figures, not a number Adobe stated.
+
+The core franchise tells a softer story. Adobe's annual recurring revenue ended the year at 28.1 billion dollars, growing 9.5 percent. Adobe's prepared remarks on the call added that this came in, quote, "below our target of 10.2%." So the subscription franchise missed management's own bar in the same year the AI line tripled.
+
+The forward guide sharpens that. Adobe guided next year's revenue to between 27.9 and 28.1 billion dollars. By our arithmetic, that's roughly five percent growth.
+
+Management's recurring revenue guidance is more telling still. On the call, Adobe said it expects ending ARR growth of, quote, "approximately 3% year-over-year." That's about a third of this year's pace. It's also a sharper slowdown than the revenue range alone suggests.
+
+And the AI line itself? Adobe's prepared remarks set next year's target for AI-first revenue to, quote, "exceed $850 million." That's nearly double this year's figure. Yet even if Adobe hits it, AI-first revenue would still be only about three percent of a roughly 28 billion dollar revenue base.
+
+So the tripling didn't stop the deceleration. AI is the fastest-growing line in the company, and the company still guided down. That's the test every incumbent AI story now has to pass. The question isn't whether the AI line grows. It's whether it grows fast enough, at scale, to move the total. Adobe's doesn't, yet.
+
+Two consequences follow, and both are our inference. The first is valuation. While AI lines sit in the low single digits of revenue, investors will price incumbents on net growth. The fastest-growing line barely touches the multiple until it reaches material scale. The second is disclosure. Peers that still report AI as usage counts now face pressure to print a dollar figure. And once they do, the comparison may not flatter them.
+
+Two caveats before moving on. First, "AI-first revenue" is a bucket Adobe defines itself, and our sources don't show what's inside it. Some of that tripling could reflect relabeled existing products rather than new demand. Second, the headwind question. Adobe's president and CEO, Anil Chakravarthy, did say on the call, quote, "In some areas, AI is a headwind for us, and we're making sure that we are responding to that." But he said it in answer to a question about the Creativity segment's flat guidance. In the same answer, he called AI's overall impact a net positive. So don't generalize it further than Adobe did. Our sources also can't apportion the slowdown between AI substitution and other causes, such as pricing.
+
+Adobe's recurring revenue grew about nine and a half percent. Salesforce's core apps business is growing at almost exactly that rate. These are different metrics, total ARR against a single subscription segment, so the parallel is directional. And Salesforce's new quarterly filing says what the AI side costs.
+
+Salesforce filed its third-quarter 10-Q after its December 2nd earnings print. This desk put that filing on its watch list early this month. One secondary analyst has now recalculated the segment split directly from it.
+
+By that math, Salesforce's core Apps subscription revenue, the classic per-seat CRM business, rose 9.1 percent, to 7.4 billion dollars. The Data 360, Platform and Other segment, about half that size, rose 25.3 percent. Attribute that split to the analyst, not to Salesforce's own framing.
+
+Discount it, too. Earlier this month, this desk noted that Salesforce's year-ago quarter predates its Informatica acquisition. That acquired business sits in the faster-growing segment. So part of that 25 percent is an acquisition artifact, not organic data-and-agent adoption. Salesforce gives no organic figure. The real shift from seats toward data and agents is smaller than the raw gap suggests.
+
+What's genuinely new is the cost language. The 10-Q's risk factors now state that developing and deploying AI "may also increase the cost profile of our offerings due to the computing costs required." A second passage flags that AI agents and "multi-organization and multi-agent interoperability considerations may require additional investment."
+
+Here's why that matters. On December 5th, this desk inferred from Salesforce's guidance that its AI "isn't visibly paying yet, but it isn't visibly costing either." On December 9th, this desk reported Snowflake's finance chief saying its AI workload "carries a lower contribution margin." Now Salesforce has put the cost side into an SEC filing. That's an escalation, from desk inference, to management commentary, to formal risk disclosure, across two vendors in two weeks.
+
+Keep it in proportion. A risk factor isn't a realized cost. It's defensive lawyering, and that language spreads across filers as boilerplate. Salesforce's reported numbers may still show no AI cost drag. But the direction is consistent. On our read, AI consumption costs more to serve per dollar of revenue than a seat license does. If AI revenue simply replaced seat revenue dollar for dollar, gross margin would still compress. The mix shift toward AI is not margin-neutral.
+
+Salesforce called interoperability a cost. ServiceNow is trying to turn it into a standard.
+
+On December 9th, ServiceNow released an open specification called the Craft Sharing Protocol, under an Apache 2.0 license. It's designed to sit alongside the Model Context Protocol and Agent2Agent. The idea is that know-how an agent or employee discovers gets packaged, versioned and reused, rather than relearned from scratch. One sourcing note: we couldn't read ServiceNow's own release, so these details come from secondary coverage. Pilot partners reportedly include Accenture and Google Cloud.
+
+Yesterday, this desk said the agent fight is over the console. ServiceNow is betting it's also over the standard. Treat this as positioning, not adoption. It's a pre-1.0 spec with pilots, and systems integrators sign onto almost everything. A single application vendor setting a cross-vendor standard also faces a harder path than MCP did, with Anthropic and the major model labs behind it.
+
+The same governance friction shows up concretely at Microsoft. Microsoft's own Defender documentation, which we saw only in summary, gives Copilot Studio customers until December 23rd to rebuild their agent-blocking rules by hand. The rules don't migrate automatically off an older onboarding path. Miss the deadline, and agents quietly fall back to audit-only mode. They log risky actions instead of blocking them. That's one product's migration chore, not proof of an industry-wide stall. But it's a dated example of the admin overhead agents create for security teams. On our read, that's work buyers have to fund and integrators get to bill.
+
+So put it together. Adobe showed AI revenue can finally be counted in dollars. The first count is real, but still too small to offset a seat franchise decelerating into single digits. Salesforce showed AI's cost side moving onto the legal record. And ServiceNow and Microsoft show that running agents safely carries overhead enterprises are paying today.
+
+Here's what to watch. First, whether other vendors follow Adobe with dollar figures of their own. Second, whether Microsoft's December 23rd deadline leaves visible numbers of agents in audit-only mode. Third, whether ServiceNow's protocol picks up usage beyond its launch pilots. And Oracle reports fiscal results after the close today. That's scheduled only, with no figures yet to report.
+
+That's your briefing for December 14th. Stay cautiously optimistic.
