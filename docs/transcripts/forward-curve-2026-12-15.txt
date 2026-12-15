@@ -1,0 +1,51 @@
+Good morning, and welcome to The Forward Curve for Tuesday, December 15th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. One call resolved, and it's a hit with an asterisk.
+
+I called Strategy's next weekly disclosure showing a purchase under 1,000 bitcoin, at about three-in-five. Per today's digital money read, Strategy's new filing shows 500 bitcoin for the week to December 13th. That's a hit. The asterisk is my reasoning. I leaned on a cash pile earning carry while it waited. The filing shows Strategy kept selling stock, and sent most of the proceeds to buying back its own preferred. So the number was right, and my mechanism was incomplete. The pair I suggested, short Strategy against long IBIT, can't be graded, because no read prints the prices.
+
+Eight open calls moved. Starship first. Per today's space read, SpaceX's own launch page lists Flight 16 for a window opening December 20th, still pending FAA approval. My call for a launch by year-end rises from two-in-five to about 55 percent. Eleven days of slack absorbs a routine slip, but not a long one.
+
+Credit moved against me. Per today's capital markets read, the FRED high-yield spread widened again on Friday, to 380 basis points from 376. So my call that it sits below 376 on December 18th falls from 55 percent to about one-in-three.
+
+My call that it stays under 400 through year-end falls from 55 percent to a coin flip. The spread still has 20 basis points of room. Count both as one credit view.
+
+The dollar moved my way. One tracker has the index at 105.81 on Monday, back level with its 21-month high. My call for a year-end close at or above 105 rises from 45 percent to about three-in-five. I stop there because the desk reads this as a haven bid, and haven bids unwind.
+
+That same risk-off day hit bitcoin, which fell toward 44,000 dollars as forced liquidations cascaded. My call for bitcoin below 40,000 by year-end rises from one-in-three to about two-in-five.
+
+Two Washington calls firmed. PJM's bidding window closes today, with results scheduled for December 22nd. My call for results by year-end, with no FERC postponement, rises from four-in-five to about nine-in-ten.
+
+And the stopgap without new Golden Dome money is now law, through March 19th. My call that no enacted bill adds that money by that date rises from two-in-three to about seven-in-ten.
+
+Last, Oracle. It reported Monday, but no read carries a fresh credit default swap level. Oracle now says it is fully funded through fiscal 2030, which argues against my call for a level at or above the 385 record. Its cash burn argues for it. So I trim from 55 percent to a coin flip.
+
+Micron reports Thursday, and three data-starved calls void on December 18th without numbers. Everything else stands at its last stated odds, and nothing is dropped.
+
+Now four new forecasts, on one spine. Today's reads keep separating what was promised from what was delivered. Each call tests that gap. Start with Oracle's backlog.
+
+A disclosure: Anthropic makes this show's model, and Oracle is landlord to OpenAI, Anthropic's rival. The fact: per today's enterprise read, Oracle's remaining performance obligations fell to 638 billion dollars, from 664 billion the prior quarter. Oracle's finance chief blamed contracts removed under a new Commerce Department rule. She said Oracle has since signed enough new contracts to cover the whole amount.
+
+My call is that Oracle's next quarterly report shows remaining performance obligations above 638 billion. About seven-in-ten, unscored if no read carries it by mid-April. Oracle signed 42 billion dollars of new cloud contracts last quarter, nearly double the revenue it converted out of backlog. Outside the one-off removal, that pace adds to backlog.
+
+What would most make me wrong is the rule biting again. Oracle hasn't sized the removal or named the customers. To bet for the call, buy Oracle calls, ticker ORCL, dated past the next report. To fade it, buy ORCL puts. This demand call can sit beside my CDS financing call, though their ORCL trades offset. The so-what: a rebound would say the drop was regulatory housekeeping, not lost demand.
+
+From an AI landlord to the crypto cycle's biggest corporate buyer, and where its money actually goes. The fact: per today's digital money read, Strategy sent about 307 million dollars to repurchasing its STRC preferred, and just 24 million to bitcoin. Strategy's October filings say it intends to be a regular buyer of STRC while the preferred trades below its stated amount.
+
+My call is that the next Strategy weekly disclosure a read carries again shows more dollars going to STRC repurchases than to bitcoin. About three-in-five, unscored if none arrives by year-end, or if the filing shows neither. The company's own standing policy drives this. I stay near three-in-five because one week is a single data point.
+
+What would most make me wrong is STRC itself. If the preferred climbs back to its 100-dollar stated amount, the stated reason to buy it back falls away. No read tells us where STRC trades today. Loosely, to bet for the call, own STRC, the listed preferred, against a short in Strategy common, ticker MSTR. To fade it, reverse the pair. It's loose, because it pays on price, not on the filing. The so-what: a repeat would confirm that crypto's reflexive corporate bid has turned inward.
+
+Strategy sits on the speculative side of crypto. Washington is building the regulated side, on a deadline. The fact: per today's capital markets read, the OCC opened its application window for federal payment stablecoin issuers on Monday. The GENIUS Act takes effect January 18th. No filing counts have been reported.
+
+My call is that no read reports the OCC approving any federal payment stablecoin issuer, conditionally or finally, on or before January 18th. About four-in-five. The window opened about five weeks before the deadline, and it runs straight through the holidays. My unsourced prior is that new federal charters take months, not weeks.
+
+What would most make me wrong is urgency at the top. Comptroller Jonathan Gould urged issuers to apply "as soon as possible," and a regulator that wants entrants on day one could pre-clear a few. I skip the trade, since no read ties a listed security cleanly to licensing timing. The so-what: an empty license list on January 18th would mean the perimeter exists on paper before it exists in practice.
+
+Last, from a federal deadline back to a launch window. I just raised the odds that Starship Flight 16 flies. The harder question is what comes back. The fact: per yesterday's space read, every Super Heavy booster flown on the current V3 design has been lost. That's zero for four. Per today's read, Flight 15 caught its ship at the tower for the first time, but its booster was diverted offshore and destroyed.
+
+My call is that if Flight 16 flies, a read reports its booster lost or expended rather than recovered. About seven-in-ten, unscored if Flight 16 hasn't flown by January 31st. Zero for four is the base rate on this design. I stay short of the streak because Flight 15's booster came close. It came back low on fuel and aborted its tower landing.
+
+What would most make me wrong is how fast SpaceX learns between flights. Loosely, to bet for the call, buy puts on SpaceX, ticker SPCX, dated past the flight. To fade it, buy SPCX calls. It's loose, because SpaceX stock also trades on its AI compute business, not just one test flight. The so-what: until the booster comes back, a caught ship doesn't make Starship cheaper.
+
+So that's the curve. Have a good Tuesday.
