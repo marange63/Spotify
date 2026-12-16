@@ -1,0 +1,27 @@
+Good morning, this is The Throughline for Wednesday, December 16th, 2026.
+
+Today's headline: Nvidia has reportedly paused China shipments of chips Washington still lets it sell, including parts of its RTX Pro line, so export control is now being enforced by the company, ahead of any new rule. A standing disclosure: Anthropic makes the model behind this show, and Anthropic figures in two of today's stories.
+
+Start with the macro backdrop, where Strategic Power's sharpest detail is a 256-card Nvidia rack, cancelled because its combined computing power reportedly crossed the export line even though each card passed. Alberta's grid shows the same unit-versus-aggregate problem: its operator cut the large data-center threshold from 75 megawatts to 20 after developers kept sizing projects just under it. And a survey by Texas's grid operator finds two-thirds of the projects in its data-center and crypto-mining queue have no contracted customer, so the demand these rules police is still mostly options.
+
+From the grid to the tape, Capital Markets Radar finds November's core producer prices running hot, at 4.9 percent a year, and markets split on what that means. Two-year Treasury yields fell like a haven bid, yet futures lifted the odds of a January hike to about 85 percent on the same print. And Oracle, rated one notch above junk and burning cash on data centers, is the desk's tell on AI credit stress: watch its spreads, not its backlog.
+
+Crypto got no haven treatment, and Digital Money has bitcoin breaking below 45,000 dollars. The desk also corrects itself: one source shows futures open interest measured in coins edging up, not down, so its calls on Sunday and Tuesday that leverage had been flushed were premature. Meanwhile the stablecoin float, the dollar collateral that would fund a rebound, has barely refilled.
+
+From crypto leverage to corporate credit, Private Credit and the Corporate Credit Cycle finds the stress concentrated at the bottom of the book. KBRA's headline default rate held flat in November, but defaults among the smallest borrowers jumped to 6.6 percent from 5.8. More than half of those new defaults involved forbearance agreements, so the desk's verdict is that extension bought time, not a cure.
+
+Private Equity and the Deal Economy closes the macro tour with price discovery gone lopsided. On the way in, a top-20 Melrose Industries holder says Advent and Bain's 705-pence proposal needs to reach at least 900 pence, ahead of the consortium's January 6th deadline. On the way out, Silver Lake has a new year-end continuation vehicle and Carlyle is reportedly exploring one, with no outsider checking either price.
+
+That's the macro backdrop. Now the AI and compute stack, where the Nvidia story picks back up.
+
+Semiconductors and Compute Infrastructure notes that Nvidia's licensed Hopper data-center sales to China were already at zero, so pausing the RTX Pro parts signals risk appetite, not a new hit to earnings. Nvidia can afford to walk away because everywhere else supply, not buyers, is the constraint, and AMD says its own demand is gated by supply. In memory, KB Securities reports Samsung closed its 2027 HBM4 pricing roughly 150 percent above prior levels, a brokerage estimate Samsung hasn't confirmed.
+
+From the chips to the labs, Frontier AI Lab Competition covers a Meta-led benchmark testing whether agents can run an AI lab's own research pipeline. The best of eight frontier models hit the expert bar just 3.4 percent of the time, which undercuts any lab's pitch built on imminent self-improvement. And on compute, Anthropic turns out to hold an exit right if Nscale's paused campus delivers late, which protects its balance sheet but not its planned January pretraining restart.
+
+AI Products and Applications finds three labs shipping agents that act for you within two days, but splitting on where the work runs. OpenAI's Skydive drives your own screen while you watch, Google's new Gemini Agent tab works out of sight in an isolated cloud machine, and Anthropic has Claude build custom widgets that live on your phone. Beyond OpenAI's claim of matching its older agent's accuracy, none of the three has published a task-success rate.
+
+Now the applied frontier, where Robotics and Physical AI finally has audited humanoid numbers. Newly public Agility Robotics posted 1.8 million dollars of 2025 sales against a 138 million dollar net loss. In the first half of this year its loss already topped double that full-year figure while product sales shrank, so its milestone-contingent order book is running far ahead of revenue.
+
+AI in Biopharma R&D closes the tour with a NeurIPS paper reporting a 61.5 percent wet-lab hit rate for compounds designed with no structural input, assayed blind at an outside lab. The desk's caution is that the comparison is random screening, not other design methods, and the validation comes from the model's own builder. And none of today's AI-biopharma stories, including Isomorphic Labs' five-billion-dollar raise, yet touches the number that matters: a clinical trial that succeeds.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.
