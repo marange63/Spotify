@@ -1,0 +1,43 @@
+Good morning. It's Friday, December 18th, 2026.
+
+Here's today's thesis. The migration of lending from banks to private credit is less of a clean risk transfer than it looks. And the exits for whatever risk does land in private credit are narrowing at the same time.
+
+Start with a callback. On December 10th we told you the banks are full of AI construction risk, and that some of them are selling slices of it to non-banks. A new Atlanta Fed study shows the flip side. A growing share of bank lending now goes to the non-banks themselves.
+
+The study is a Federal Reserve Bank of Atlanta Policy Hub post, published December 16th. It's staff research, not a supervisory action, so treat it as a finding, not a rule change. The authors use the March 2023 Silicon Valley Bank deposit shock as a natural experiment. They track supervisory data on loans from stress-tested banks to roughly twelve hundred private credit funds.
+
+Here's what they found. Banks more exposed to that 2023 shock strengthened their capital ratios. In the authors' words, they did it by cutting risk-weighted assets. Now the mechanism. The post says capital regulation offers more favorable treatment to the asset-backed credit lines that banks extend to private credit funds. So the more-exposed banks significantly increased their committed lending to those funds, and they cut the spreads they charged on it. At the same time, they cut unsecured term loans to nonfinancial companies. Total commercial and industrial lending stayed roughly unchanged.
+
+Sit with that result for a second. The bank didn't lend less to the corporate economy overall. It swapped direct, unsecured exposure to a company for senior, secured exposure to the fund that lends to companies. One layer got inserted between the bank and the borrower.
+
+Two more details make this sharper. First, the authors explicitly rule out the obvious alternative. They find no evidence that fund drawdowns moved in step with banks' exposure to the shock. So this was a bank supply decision, not funds pulling harder on their credit lines. Second, the shift concentrated at lower-capital banks. Those are the banks with the strongest incentive to shrink risk-weighted assets.
+
+Now the scale. Bank credit lines to private credit funds reached about 350 billion dollars in 2025, according to the same post. That's the number that matters for private credit. More broadly, close to 40 percent of bank loans in 2025 went to nonbanks of all kinds, up from 22 percent in 2012. The paper doesn't tie that broader rise to capital rules. And its causal evidence comes from the 2023 shock, not from today's growth.
+
+Now steelman the benign reading, because it deserves one. A senior, secured facility sits above the fund's own equity, which takes the first loss. That may genuinely be safer for the bank than the unsecured term loan it replaced. If so, the capital rules are pricing risk correctly, not getting gamed.
+
+Here's where that reading strains, and this part is our inference. The borrowing base on those facilities rests on how the fund values its own loan book. On Monday we showed that lenders holding pieces of the same credit don't even agree on when to stop accruing interest on it. So the bank's senior-secured cushion is only as good as private marks that have never been tested by a real downturn. The takeaway is about measurement. Bank exposure to private credit is better read through these fund-finance lines than through direct corporate lending books. Those direct books can look clean while a shock to fund collateral still reaches the bank.
+
+One conditional implication follows. If capital treatment drives part of this lending, a change in capital rules could slow the migration. That's a sensitivity to watch, not a forecast.
+
+All of this matters more when the underlying risk can't be sold on to someone else. So turn to the exits.
+
+Two securitization channels that take private and leveraged credit risk off balance sheets are under pressure right now. Start with data-center asset-backed securities, the structure meant to fund the AI buildout. As reported, no data-center ABS has priced in six straight weeks. And QTS, the Blackstone-backed data-center operator, cut a planned private debt sale to 300 million dollars from 800 million in November, after demand fell short. Both figures come through secondary market coverage, not a named primary source. So hold them as reported rather than confirmed. But they point the same direction.
+
+Here's why a downsized deal matters more than a spread print. A spread tells you the price of the risk. A deal cut by more than half tells you the quantity the market will absorb at today's terms. That refines what we said here on December 10th. Our line then was that AI capital is getting more expensive, not disappearing. The update is that at the margin, some channels are now taking less of it, not just charging more for it.
+
+The fair counter-read is year-end seasonality. Issuers may simply be waiting out a soft market, rather than buyers refusing the risk. And QTS still raised 300 million dollars, which is price discovery, not a closed door. The way to tell the two readings apart is simple. Watch whether data-center ABS prices in January, and at what spread.
+
+The syndicated loan market's main exit tells a related but different story. A 2027 CLO outlook puts US new-issue volume at roughly 164 billion dollars as of December 3rd. The full year is projected to finish well below 2025's record of 209 billion. That's mostly a supply story. Fewer new buyouts and refinancings need CLO financing. It isn't evidence that CLO buyers have gone on strike. The outlook's own headline is demand intact, supply constrained. Other data providers count CLO volume differently, so lean on the direction, not the decimal.
+
+So on its own, the CLO number isn't stranded risk. But it means the biggest securitized take-out isn't growing, while the data-center channel looks like it's actually stalling. Where the exit does narrow, the risk stays where it was originated. For data-center debt, that points to direct-lending funds and insurance-backed balance sheets. And per the Atlanta Fed finding, those funds are partly bank-financed.
+
+So where does that leave the cycle? Start with what hasn't changed. On Wednesday we walked through KBRA's November default data for middle-market direct lending. The headline rate held flat, while stress kept building among the smallest borrowers. No new default or non-accrual data has printed since. So today's verdict rests on structure, not on fresh losses. And on structure, today's evidence isn't a turn. It's a redistribution. The risk that supposedly left the banking system for private credit hasn't fully left. Banks are financing the funds that hold it, one layer removed and on more favorable capital terms. The binding risk right now isn't the spread level. It's where the risk physically sits, and what it's marked at.
+
+That makes the biggest unresolved risk a valuation question. Fund-level marks set the borrowing base on those bank lines. They also set the apparent size of the equity cushion meant to protect the bank. The question is whether those marks would hold if the data-center exit forces a real price-discovery event.
+
+Here's what would confirm or refute this read. First, whether data-center ABS prices in January, and at what spread. Second, KBRA's December default report and the year-end BDC filings due in February and March, for marks and non-accruals after a quarter of this pressure. Third, fourth-quarter earnings from the big alternative managers, for any color on fund-finance lines and deployment.
+
+And one date for the calendar. The Labor Department's 401(k) safe harbor for alternative assets takes effect February 16th, 2027, according to legal summaries of the rule. Those summaries expect target-date funds to be the first vehicle. That's a permission slip, not a flow, and we've seen no plan sponsor adopt it yet. One nuance. Target-date default money should be stickier than the evergreen wealth money that ran into gates this year. So it may suit illiquid credit better, provided the marks hold. That's the same condition everything today turns on.
+
+That's the lending machine for Friday, December 18th. Have a good weekend, and stay cautiously optimistic.

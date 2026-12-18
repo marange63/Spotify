@@ -1,0 +1,33 @@
+Good morning, this is The Throughline for Friday, December 18th, 2026.
+
+Today's headline: Anthropic is in early talks to borrow roughly seventeen billion dollars against the Nvidia chips it would buy, in what would be the first deal under Nvidia's financing program. A standing disclosure: Anthropic makes the model behind this show, and it figures in that headline and in two of today's briefings.
+
+Start with the macro backdrop. Strategic Power finds the EU extending its Russia sanctions to the end of 2029, a move toward a longer confrontation rather than a settlement. And with the ten-year Treasury yield nearing five percent, the desk argues that the costliest input in nuclear for AI is no longer the reactor design but the wait for first power. The desk's conclusion is that in both cases the clock itself has become the strategic variable.
+
+From the grid to the tape, Capital Markets Radar has high-yield spreads drifting wider through Wednesday, with the better-rated end leading the latest leg. Stocks then rallied hard on Thursday, and credit hasn't printed a reading on that rally yet, so the equity relief has no confirmation from the market that usually leads. And Micron beat on revenue yet slid more than seven percent after hours, which the desk reads as either a higher bar for AI chips or a crowded trade.
+
+Crypto has its own disconnect, and Digital Money names it: what's arriving on crypto rails is traditional finance, not crypto demand. Coinbase launched tokens tracking eleven BlackRock iShares funds, but they're Coinbase's products, sold only outside the US, with no disclosed economics. Underneath, crypto's own trading revenue, stablecoin float, and leverage hygiene keep deteriorating.
+
+From crypto to lending, Private Credit and the Corporate Credit Cycle has an Atlanta Fed study showing banks swapping unsecured loans to companies for credit lines to private-credit funds, which get friendlier capital treatment. So the risk hasn't left the banks so much as moved one layer away, onto fund marks that no real downturn has tested. And the exits are narrowing, with secondary market coverage showing no data-center asset-backed deal priced in six straight weeks.
+
+Private Equity and the Deal Economy closes the macro tour with KKR's Joe Bae projecting a record of more than forty billion dollars returned to clients this year. The catch is that it's firm-wide and not yet booked, with no split between real exits and continuation vehicles. And eighty-six percent of KKR's new fundraising came from outside its flagship funds, so the platform is thriving, but that's no proof the typical limited partner's exit drought is ending.
+
+That's the macro backdrop. Now the AI and compute stack, starting with the full Micron print.
+
+Semiconductors and Compute Infrastructure looks past Micron's beat to its gross margin, which hit eighty-seven percent, up from about fifty-seven a year earlier, and is now guided flat. Micron also says its 2027 high-bandwidth memory is sold out at set prices, so that business is now a capacity question, not a pricing one. The bigger tell is that CEO Sanjay Mehrotra named financing and export licensing among the factors weighing on demand, which puts the next constraint on buyers' balance sheets, not on supply.
+
+From the chips to the labs, Frontier AI Lab Competition finds Nvidia's backstop on that Anthropic deal capped at about four billion dollars, and it pays only after lenders sell the chips. So the lenders would carry most of the risk, on collateral that loses value as each new chip generation ships. The desk reads Anthropic as more compute-constrained than OpenAI, but asset-backed debt may simply be cheaper than equity, and nothing has been signed.
+
+From the labs to the apps, AI Products and Applications sees the fight moving one level above the model, to the harness and the file. Perplexity's new coding product lets an engineer swap models mid-task, which turns the model into a part you plug in and out. On files, OpenAI now lets you edit spreadsheets inside ChatGPT, while Anthropic goes the other way and puts Claude inside Microsoft's Outlook.
+
+Behind all that agent activity, Enterprise Technology has the first real usage curve: seventy-six percent of OpenAI's enterprise output tokens by late November came from agentic products, up from three percent a year earlier. But that's OpenAI measuring its own customers, in tokens, not dollars. And Accenture's management admitted AI is eating into its Trust and Safety line, a business of just over a billion dollars that held back its Operations segment, yet it disclosed no AI bookings figure.
+
+Now the applied frontier, where capital is running ahead of the hardware.
+
+Robotics and Physical AI has Physical Intelligence, a robot-brain startup with no disclosed revenue, now valued at twenty point six billion dollars by its own account. The bodies are another story, with Chinese vendors shipping about three-quarters of the world's humanoid robots. And Beijing's new license requirement on legged-robot hardware takes effect December 29th, turning that manufacturing lead into a lever.
+
+From the ground to orbit, Space and the Orbital Economy has Rocket Lab closing its Iridium deal on Thursday, buying a licensed, cash-generating satellite network instead of building one. The price is shareholder dilution, plus nearly one point eight billion dollars of Iridium term loans that stay on the books. And Rocket Lab now owns a constellation it can't yet launch itself, because its Neutron rocket has slipped into 2027.
+
+One thread runs through three of today's desks: risk is being handed one layer down. Micron locked its 2027 memory prices, so a financing squeeze lands on its customers first, and Nvidia's capped backstop leaves Anthropic's lenders holding the chip risk. Meanwhile banks lend to private-credit funds rather than to companies, so their cushion is only as good as those funds' marks.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.

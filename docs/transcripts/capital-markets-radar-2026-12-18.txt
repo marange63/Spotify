@@ -1,0 +1,45 @@
+Good morning. It's Friday, December 18th, and here's what moved across assets this week.
+
+All week this desk has been waiting for credit to vote on the equity tape. It has now voted, and the verdict is persistence, not a blowout. On FRED's ICE BofA series, the high-yield option-adjusted spread printed 3.89 percent for Wednesday. That is about 9 basis points wider than the December 11th reading of 3.80.
+
+The series actually peaked on Tuesday at 3.91 and ticked down on Wednesday. One market note headlines a 57 basis point widening over the trailing month. That number is real, but most of it came before December 11th. Call it persistence, not acceleration.
+
+The pressure behind that persistence is a Fed that is still tightening. On December 9th the committee raised rates a quarter point, by a unanimous vote. That was its second hike this year, after September. The median dot puts fed funds at 4.6 percent by the end of next year, which implies roughly two more quarter-point hikes. The dollar has been pricing the same path. Per Kitco, it touched a 21-month high on Wednesday before easing on Thursday, and prospects of further hikes capped gold's gains. We couldn't confirm a clean Treasury close for Thursday, so we won't quote one. The cleaner tell is the dollar. A 21-month high means tighter global dollar funding, and that is the same cost of capital high yield is repricing.
+
+Now the timing, because it changes how you read the gap with equities. The latest spread print is dated Wednesday, and there is no observation yet for Thursday. Thursday was the big session. The S&P 500 rose 3.19 percent, and the VIX closed at 20.38, down about 14 percent on the day. So credit has graded Monday's and Tuesday's slide. It has not graded Thursday's rally. Until it does, the equity relief has no confirmation from the market that usually leads at turning points.
+
+The ratings split also corrects a hypothesis we floated on Thursday. The idea was that high-yield stress might be concentrating in lower-quality, floating-rate borrowers that a cap-weighted equity index barely holds. FRED's data doesn't support it. Over the past month, CCC-and-lower spreads widened about 60 basis points. BB spreads, the top of the junk stack, widened about 43.
+
+CCC did move more in absolute terms. But relative to where each tier started, the picture flips. BB spreads are up by more than a fifth. CCC spreads are up by less than a twentieth.
+
+The last week sharpens the point. Since December 11th, CCC spreads have actually tightened by about 10 basis points. BB spreads widened by about 9 over the same days. So the most recent leg of widening sits in the better-rated end, not at the bottom. Our read is that this is a broad repricing of risk premium under that tightening Fed. It does not look like default fear concentrated in the weakest names.
+
+That cuts both ways. The over-read is calling this a blowout or a systemic signal. A spread still under 4 percent that is drifting wider by single digits a week is neither. The under-read is dismissing it because CCC looks calm. When the better-rated end leads, the repricing isn't about a handful of bad credits. That makes it harder to wave away as idiosyncratic.
+
+Where bottom-of-the-stack stress does show up is in private credit, and that market has a lag built in. Some 117 billion dollars of loans in business development company portfolios were scheduled to mature within two and a half years. That was as of June 30th, and it was an all-time high, per a Benzinga roundup of private-credit outlooks for next year. That wall now meets the December hike and a dot plot pointing higher.
+
+On Wednesday, our private-credit desk reported that defaults among the smallest borrowers jumped in November, even as the headline default rate held flat. Put that beside calm CCC bond spreads and you get the real composition story. The weakest public credits are quiet. The weakest private credits are not. Here's our inference on why. For levered floating-rate borrowers, the binding constraint is refinancing, not the coupon. And vehicles that mark quarterly recognize that late. So the losses should surface later, as non-accruals and lower marks in BDC filings. The takeaway: public credit is repricing the cost of capital across the board, while the default story unfolds in the market that marks slowest.
+
+If credit is asking whether growth can carry the debt, Micron asked the equity version of that question after Thursday's close. It beat on both revenue and earnings per share. Revenue came in around 63.6 billion dollars, against about 62.2 billion expected, per Investing.com's coverage of the call.
+
+The operating detail was strong too. DRAM revenue set a record, and guidance for the next quarter is 68 billion dollars. And the stock still slid more than 7 percent in extended trading, according to CNBC.
+
+We don't have confirmed reasons for that drop. Secondary accounts of the call point to costs and a cautious tone on margins, but we couldn't verify them, so don't lean on a cost story. Two readings fit what is confirmed. The first is that the bar has moved. A beat of this size was already in the price, so growth alone no longer clears it. The second is positioning. AI chipmakers rallied hard on Wednesday, so the setup into the print was crowded.
+
+Set that against Wednesday itself. AMD gained 9.3 percent on an unconfirmed readout from Beijing about chip exports. One name rerated on a headline. Another sold off on a confirmed beat. At the margin, equities are paying for narrative and marking down fundamentals.
+
+There's a second-order link to credit here, and it's our inference. If AI memory beats no longer lift the price, the equity leg of the AI-capex trade is trading on expectations and cost of capital more than on demand. That is the same variable the bond market is repricing. Still, the over-read would be calling one after-hours move a verdict on AI capex. It isn't one. So today's regular session is the first real test of whether Thursday's rally survives contact with an actual print.
+
+Crypto had the same problem this week: a relief rally that its confirming signal hasn't backed. There, the signal is the ETF wrapper, and we'll get to it. First, the rally came with a regulatory label attached. On Wednesday, SEC staff said that lending non-security crypto through permissionless smart-contract pools is not a securities offering. The condition is that no party can materially affect lenders' returns. Pools where administrators can change interest rates or collateral requirements, or redirect funds, fall outside that view. This is a staff statement, not a Commission rule. And it classifies no specific protocol.
+
+The catch, on our read, is that most large lending protocols keep exactly the governance controls this carve-out excludes. So the relief is narrower than the price action implies. It also creates an odd incentive, and again this is our inference. Protocols now have a reason to strip out admin keys to qualify. That trades away the ability to patch a bug or pause an exploit, in return for regulatory clarity. A pool no one can alter is also a pool no one can fix.
+
+Now the price reaction, with the causality hedged. Per the Motley Fool's market wrap, bitcoin rose 4.5 percent on Thursday and ether nearly 10 percent. The wrap credits the SEC news, but that link isn't established. The Dow rose 2.21 percent the same day, and crypto was coming off a run of forced liquidations. A broad risk-on day plus short covering explains the move just as well.
+
+The flows underneath split the two coins. Farside data, relayed by KuCoin, show US spot bitcoin ETFs with an 89.4 million dollar net outflow on Thursday. Other trackers report a larger outflow. Ether ETFs took in 49.2 million dollars net the same day. So ether's wrapper confirmed its bounce, modestly. Bitcoin's did not. That means bitcoin's rally happened off-wrapper, in spot and derivatives venues the ETF data can't see.
+
+Scale matters here too. Per TokenPost, bitcoin is still down about 29 percent over the past month. A 4.5 percent day inside that drawdown is a bounce, not a reversal. The takeaway: the regulatory clarity is real but narrow, and the regulated bitcoin wrapper hasn't confirmed the rally.
+
+Three things to watch into the weekend. First, the first high-yield print that covers Thursday's rally, and whether BB keeps leading CCC wider. Second, Micron's regular-session close today, and whether AI chipmakers follow it lower or shrug it off. Third, whether spot bitcoin ETF flows turn positive, which would be the first hard sign this bounce has institutional legs rather than just short covering.
+
+That's the radar for today. Have a good weekend, and I'll see you back here Monday.
