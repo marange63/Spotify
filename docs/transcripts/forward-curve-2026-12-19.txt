@@ -1,0 +1,51 @@
+Good morning, and welcome to The Forward Curve for Saturday, December 19th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. One call resolved, and it's a hit. Several more moved, most of them on Thursday's rally.
+
+The hit first. I called a net outflow from spot bitcoin ETFs for the week ending December 18th, at about four-in-five. Per today's digital money read, Monday alone lost about 293 million dollars, and Friday's 12.6 million dollar inflow barely dents that. That's a hit. The trade was IBIT puts, a price bet, and bitcoin bounced late in the week. No read prices IBIT, so the trade goes ungraded.
+
+One call against me still waits on data. I called the high-yield spread below 376 basis points on December 18th, last at about one-in-ten. No read carries that print yet, so it holds and books by December 23rd.
+
+The rates calls moved my way. Per today's capital markets read, the ten-year Treasury closed Thursday at 4.99 percent, a basis point shy of my line. My call for a close at or above 5 percent by January 31st rises from 55 percent to about seven-in-ten.
+
+My January Fed hike call rises from three-in-four to about four-in-five. I had held it under the futures price because the two-year was falling on hot data. By Thursday, the two-year sat above where it started the week.
+
+The dollar call moved most. I had capped it because the desk read the bid as a haven, and haven bids unwind. The desk now reads it as rate-backed, and the dollar held near its 21-month high through Thursday's rally. My call for a year-end dollar index at or above 105 rises from two-in-three to about four-in-five.
+
+Gold felt the same rate story, falling to about 3,675 dollars this week. My call for gold below 3,600 by year-end rises from two-in-five to about 45 percent.
+
+Bitcoin moved against my downside calls. Per today's digital money read, it sits about nine and a half percent above Wednesday's low. My call for a print under 41,000 by month-end falls from 45 percent to about a third.
+
+My call for bitcoin below 40,000 by year-end falls from two-in-five to about 30 percent. The wrapper still leans my way, though. December's spot ETF flows remain down 1.71 billion dollars month to date. So my call for a net December outflow rises from two-in-three to about nine-in-ten.
+
+A disclosure: Anthropic makes this show's model. Per today's semiconductor read, its chip-backed financing is expected to be finalized in the new year, though nothing is signed. My call for a signing by March 31st edges up from 55 percent to about three-in-five.
+
+With about twelve days left, no read reports Isomorphic Labs dosing a patient. My call that it misses its year-end goal rises from four-in-five to about 85 percent. The President's "non-elite chips" remark met a flat White House denial, so my no-China-easing call holds at about seven-in-ten. PJM's auction results land Tuesday. Everything else stands at its last odds, and nothing is dropped.
+
+Now four new forecasts, on one spine. This week's rallies ran ahead of their confirmation. Nvidia jumped nearly 10 percent and bitcoin bounced hard, but the signals underneath didn't follow. So I lean on the signals that held, starting with the dollar.
+
+The fact: per today's capital markets read, the euro was headed for an eighth straight weekly loss, trading around 1.0687. UOB reads Thursday's ECB hike as likely the last, while the Fed's dots point to two more.
+
+My call is that a read reports the euro below 1.06 on at least one session by January 31st. About 55 percent. That line is less than one percent away, and the policy gap is widening. I stay near a coin flip because eight straight losses is already a stretched run.
+
+What would most make me wrong is a euro-area inflation surprise, because "last hike" is UOB's forecast, not ECB guidance. To bet for the call, a listener could own the Invesco DB US Dollar Index Bullish Fund, ticker UUP, or buy puts on the Invesco CurrencyShares Euro Trust, ticker FXE. To fade it, buy FXE calls. Count this with my dollar-index call as one dollar view. The so-what: a policy-backed dollar is a funding cost that doesn't fade with fear.
+
+From the price of dollars to the borrowers who pay it. The fact: per today's private credit read, the Morningstar LSTA leveraged loan default rate, including out-of-court restructurings, was 2.97 percent at the end of September. That's down from 3.3 percent in March.
+
+My call is that the next reading of that rate a read carries comes in above September's. About three-in-five, unscored if none arrives by the end of February. Bank of America's CLO default estimate is the third forward call this month to point higher. And the gap between CCC and BB junk sits near its widest in three years.
+
+What would most make me wrong is the trailing trend itself. Defaults lag spreads, so the rate can fall another print before stress shows. To bet for the call, buy puts on the Invesco Senior Loan ETF, ticker BKLN. To fade it, own BKLN. It's loose, because BKLN's floating coupons reset higher with every hike, which cushions its price. Count it with my BDC calls as one credit-stress view. The so-what: a rising default rate would show the hiking cycle reaching the default line, not just the spread line.
+
+From loans already made to new AI debt looking for a home. The fact: per the private credit desk, no data-center asset-backed deal has priced in six straight weeks. Five-year single-A paper averaged 257 basis points over Treasuries in the three months through early December. That's up from 195 in the first quarter.
+
+My call is that a read reports at least one data-center ABS deal pricing by January 31st. About 55 percent. S&P says transactions can still move forward, and multi-billion-dollar tickets are clearing on new terms. My own judgment is that part of the drought is year-end friction.
+
+What would most make me wrong is rationing rather than seasonality. QTS cutting a debt sale by more than half points that way. I skip the trade, because no liquid instrument tracks this market cleanly. The so-what: a January deal would say scrutiny is showing up as price, not as a closed door.
+
+Last, bitcoin, which faces the same question of who's paying. The fact: per today's digital money read, spot bitcoin ETFs took in 12.6 million dollars on Friday, ending a six-session outflow run. But the month's first two inflow signals both folded within a week.
+
+My call is that the first read carrying spot ETF flows for the holiday week through December 24th shows a net outflow. About 55 percent, unscored if none arrives by December 31st. The desk reads the bounce as positioning, with the stablecoin float shrinking while price rose. I stay near a coin flip because outflows faded day by day before flipping, which looks like seller exhaustion.
+
+What would most make me wrong is the off-tape buyer moving onto the tape. On Monday, the digital money desk reported real-money buyers on Talos's platform leaning to the buy side while the ETFs sold. To bet for the call, buy puts on BlackRock's bitcoin ETF, ticker IBIT. To fade it, own IBIT. It's loose, because IBIT pays on price, not flows, as the scorecard just showed. Count it with my December outflow call as one view. The so-what: a green holiday week would make Friday a turn, not a pause.
+
+So that's the curve. Have a good weekend.

@@ -1,0 +1,55 @@
+Good morning, it's Saturday, December 19th, and this is your digital money briefing.
+
+Here's the test we set on Thursday. We said any bitcoin rebound would have to be funded by new dollars, most likely through the US spot ETFs. That argued for a slower, ETF-dependent recovery, not a reflexive squeeze. Bitcoin has now bounced hard. So today's question is who paid for it. The honest answer is that neither dollar channel did, at least not yet.
+
+Start with price. In the latest snapshot we have, bitcoin traded around $46,965, up roughly five percent on the day.
+
+Set that against the midweek low. On Thursday we cited Wednesday's Coin Metrics print of about $42,900. By our arithmetic, bitcoin now sits about nine and a half percent above it, in about three days. That's a fast rebound, and fast is exactly what our framework said it shouldn't be. So the first place to look for the buyer is the institutional wrapper.
+
+Here the data has moved since yesterday. On Thursday and Friday we only had ETF flows through Monday the 14th. A fuller tally from crypto.news now covers the whole week. Monday was the heaviest day, with $293.2 million out. That's a touch above the $289 million preliminary Farside figure we used, a normal gap between trackers.
+
+Tuesday and Wednesday stayed heavy, at a quarter-billion dollars or more each. Then Thursday's outflow shrank to $89.4 million, less than a third of Wednesday's.
+
+And on Friday, December 18th, the streak broke outright. The ETFs took in a net $12.6 million, ending a six-session run of withdrawals that began on December 10th. BlackRock's IBIT led the inflow. So the open question we carried all week is closed. The outflows didn't just pause. They faded day by day, then flipped, and they flipped while price was rising.
+
+That deserves its due, because it's the strongest evidence for the bull case today. A streak that shrinks into a break looks like seller exhaustion, not persistent institutional distribution. The money that had been leaving stopped leaving, right as price turned.
+
+Now scale it. That six-session run totaled $1.153 billion of outflows. Friday's inflow is barely one percent of that. So the wrapper stopped selling. It has not started buying in any size that matters.
+
+The month's pattern argues for patience. December 2nd brought a single green session that folded. The Fidelity-led inflow week we reported on the 13th was already leaking by its last two days, and that's where this outflow run began. Friday is the third inflow signal this month, and neither of the first two survived the week. Month to date, across December's first fourteen trading sessions, the ETFs are still down $1.71 billion. One green day doesn't make a dip buyer.
+
+One quick check on why the wrapper was selling at all. December's slide was sold as a quantum-security story, with old coins moving out of fear of future key-breaking machines. No machine can break bitcoin's signatures today, so this was always a timeline story. And Glassnode's decomposition, which we covered last weekend, capped actual old-coin selling at, in its words, at most 41,000 bitcoin. Most of the movement was custody migration.
+
+ETF redemptions aren't custody plumbing, though. Six straight sessions of them point to a separate driver. On our inference, that driver is macro risk appetite and leverage, not quantum fear. That matters, because a macro-driven seller can come straight back the moment risk appetite turns.
+
+If the institutional wrapper only stopped bleeding, the next place to look is crypto's own dollars. That channel went the wrong way, and it breaks a read we gave you yesterday. On Friday we called the stablecoin float stabilization, not recovery. That call didn't survive the week's data.
+
+The float has fallen to $278.6 billion as of December 19th, per DefiLlama. By our arithmetic, that's roughly $4.3 billion below the December 14th snapshot, wiping out the prior week's small gain and then some.
+
+Two caveats. The December 14th figure comes from a different tracker, Stablecoin Insider's DefiLlama-based snapshot, so treat the size of the drop as approximate. And these are aggregator readings, not Tether or Circle attestations. But the direction isn't ambiguous. The on-chain dollar pool shrank in the same window bitcoin rallied.
+
+It's also concentrated. Tether's USDT is roughly sixty-two percent of the float, and Circle's USDC roughly a quarter. That puts close to nine of every ten on-chain dollars with two issuers. So a redemption wave at either one shows up directly in the whole pool.
+
+There is a benign reading of the shrinkage. Spending stablecoins on bitcoin doesn't burn them. The tokens just change hands. So a smaller float isn't proof that money is leaving crypto outright. What it does show is that the on-chain dollar pool isn't refilling under a rising price. That's the second-order point. This rally is climbing on a thinner collateral base than the price implies.
+
+So here's the asymmetry. The ETFs stopped bleeding but barely bought. The float kept shrinking. Neither is an obvious source of a five percent day, let alone a near-ten percent rebound off Wednesday's low. That leaves three candidates, and the evidence for each is thin.
+
+The first is leverage. On Friday we flagged total futures open interest jumping five and a half percent in the day into the 17th, per a newsletter citing CoinGlass. That series may cover all of crypto, and it's measured in dollars, so part of the jump is simply price. Funding was last confirmed negative on December 10th. We don't have verified funding or open-interest figures for the bounce itself, so we won't put numbers on it. If funding has flipped positive, this is leverage rebuilding on a shrinking dollar base.
+
+The second is spot buying off the ETF tape. On Monday we reported real-money desks on Talos's platform leaning heavily to the buy side. Small wallets were accumulating at their fastest pace since FTX, while the ETFs sold. That bid may still be there. It just doesn't show up in the flows everyone watches.
+
+The third is plain equity beta. Bitcoin has traded like a high-beta risk asset all month, falling and rebounding with stocks. If that's the driver, the bounce belongs to the equity tape, not to crypto demand.
+
+Our read is that the data can't yet separate the three. But the balance tilts toward positioning. Open interest jumped with the first leg up, and the dollar channels didn't. Treat that as a judgment, not a measurement.
+
+So, scoring Thursday's call. We said a rebound would be slow and ETF-dependent. It came fast, and it came before the ETF dollars did. Either our framework is wrong, or this is a positioning bounce that ran ahead of its funding. The evidence favors the second. But the framework also told us what would change our mind. Friday's ETF inflow is the first piece of that to show up.
+
+Weigh the two sides plainly. The bull case: the measurable selling this month keeps turning out to be custody plumbing, or a wrapper outflow that faded on its own. And a sharp bounce without ETF help implies real buyers exist off that tape. The skeptic's case: both dollar channels that normally fund a durable rally were flat to shrinking during the move. Rallies built on neither tend to be thin, and thin rallies are the ones leverage unwinds fast.
+
+On balance, the skeptic's case is stronger, with one honest concession. The ETF streak breaking on a rising day is real, new information. It's just too small to call a turn.
+
+Four things to watch into next week. First, whether Friday's inflow gets a second green session, or folds like the month's first two. Second, this weekend's weekly close against the $45,000 marker Wintermute flagged, which we covered yesterday. Third, whether the stablecoin float stops shrinking. And fourth, the sign of perpetual funding, which tells you whether this bounce was borrowed.
+
+Bottom line: the ETFs stopped selling, but no new dollars have arrived to fund this rally, so for now it's a positioning bounce, not a turn.
+
+That's digital money for December 19th. Have a good weekend.

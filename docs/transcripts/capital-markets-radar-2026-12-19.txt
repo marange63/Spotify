@@ -1,0 +1,43 @@
+Good morning, it's Saturday, December 19th, and this is your capital markets radar.
+
+Start with a test this desk set on Tuesday. When the dollar sits near a multi-year high, is that a haven bid or a rate bid? A haven dollar comes with risk-off, with yields and stocks falling together, and it should fade once stocks rally. A rate-backed dollar comes with a rising front end, and it holds. Early in the week, the evidence said haven. The evidence since then leans rate.
+
+The new piece is Europe. The European Central Bank hiked 25 basis points on Thursday, taking its deposit rate to 2.75 percent. But economists at UOB Group read it as likely the last hike of the cycle. In their words, the ECB has "limited room, and diminishing need, to tighten policy further." Set that against the Federal Reserve. It hiked a quarter point on December 9th, and its dot plot points to two more quarter-point hikes in 2027. One central bank looks done. The other is telling you it isn't.
+
+That gap is showing up in the currency. The euro was on track Friday for an eighth straight weekly loss, trading around 1.0687. That's near levels last seen in March of last year. The dollar index is holding just under the 21-month high it set earlier this week. And it held there through Thursday's sharp equity rally. A haven dollar would have given that back. This one didn't. Our read is that the dollar's support has shifted from fear to policy. A policy-backed dollar is a sticky funding cost for the rest of the world. It is not a storm you wait out.
+
+One caution on that. "Last hike" is UOB's forecast, not ECB guidance. If euro-area inflation surprises higher, the divergence narrows, and the dollar loses part of its support.
+
+The bond market tells the same story. According to a market wrap from MF Analyser, the 10-year Treasury closed Thursday at 4.99 percent, and the 2-year at 4.81 percent. Early in the week, this desk reported the two-year falling alongside stocks. By Thursday's close, it sat above where it started the week. A rising front end is exactly the rate signature our test called for. The same wrap puts January hike odds at 86 percent, essentially where they stood on Wednesday. So the curve is pricing persistence, not relief.
+
+Now the puzzle. Stocks rallied hard into that. The S&P 500 rose more than 2 percent on Thursday, and Nvidia jumped nearly 10 percent, recovering from its year-to-date lows. Equities rallying while the 10-year sits near 5 percent is itself a rate signature, not a haven one. It also means the AI trade is now absorbing a higher discount rate, rather than escaping it.
+
+Nvidia's starting point shows how much doubt was priced in. Yahoo Finance, in the piece that carried David Rosenberg's comments, put Nvidia at 8.7 times forward earnings at its December 10th close. By that same report, that's about a quarter of its average multiple of 35. A multiple that compressed is not just a discount-rate story. Our read is that the market was questioning the earnings estimate itself.
+
+So why the rally? There are three readings. The bull case comes from NYSE strategist Michael Reinking. He says strong corporate earnings growth and AI-related capex demand "have been the two constants." The bear case comes from that same economist, David Rosenberg, speaking before the rebound. On AI capex, he said, "the stock market is telling you that that's being downgraded for next year." One session hasn't disproved him.
+
+The third reading is positioning. On Wednesday, this desk relayed Goldman's prime brokerage note on a short base in ETFs that was built unusually fast. A nearly 10 percent day in the AI bellwether fits short covering. But there's no fresh positioning data to confirm it. So what: the AI trade just rallied into a higher discount rate. Either earnings keep rising to justify that, or the bounce is positioning that fades. One session is not a verdict.
+
+If this really is a rates-and-dollar story, the assets that pay no yield should feel it first. They do. Per Sharetrader's weekly commodities wrap, gold fell 1.8 percent this week, to about 3,675 dollars an ounce. A hawkish Fed and a firm dollar are a double headwind for a metal with no coupon.
+
+Bitcoin sits deeper in the same hole. It traded around 44,400 dollars on Friday, per Rio Times. That's roughly 48.7 percent below its September high.
+
+The regulated wrapper isn't helping. Spot bitcoin ETFs logged six straight sessions of outflows through Thursday, about 1.15 billion dollars in all. Yesterday's watch item was whether those flows would turn positive. Through Thursday, they hadn't. The further an asset sits from a cash flow, the harder this tightening hits it, and gold and bitcoin are both behaving that way. Bitcoin does have its own drivers, from leverage unwinds to basis trades. So its move alongside gold fits the dollar story without proving it.
+
+One plumbing note. Earlier this month, TD Securities' Gennadiy Goldberg said current stablecoin demand isn't "sufficient to move the needle for Treasuries." So crypto stress has no obvious channel into the bill market.
+
+Now the other side of the commodity tape: the raw materials that usually respond to growth. Brent rose about 4.1 percent this week, and copper climbed 1.4 percent off a nine-month low. A growth scare would have hit copper. It didn't. So hedges with no yield falling while cyclical commodities rise fits a dollar-and-real-rates explanation better than a slowdown. Don't read oil as demand strength, though. Part of its bid rests on unconfirmed Iranian claims of tanker attacks in the Strait of Hormuz, which we flagged on Thursday.
+
+The oil move still matters for the Fed, and this part is our inference. Cheaper gasoline is what pulled November's headline producer prices negative. This week's rebound in Brent starts to remove that offset. That leaves a hiking Fed with less cover on headline inflation, with January odds already in the mid-80s. So what: the selling is targeting the hedges with no coupon and no cash flow, and that's a dollar story more than a risk-aversion one.
+
+Where that higher cost of capital finally lands is credit, and here this desk owes you a correction. Yesterday we called the weakest public credits quiet, because CCC spreads had tightened a little since December 11th. That was right on the direction and wrong on the level. Last Friday, December 11th, the gap between CCC-rated and BB-rated junk hit 1,150 basis points. That's per Reuters, citing St. Louis Fed data, and it's the widest in three years of that series. In the same Reuters report, published Wednesday, the gap was last at 1,138, slightly narrower. And the St. Louis Fed's own CCC series eased a little more into Thursday's rally. So the level is extreme, but it stopped getting worse this week.
+
+One caution on reading that level. A wide gap partly reflects how tight the BB leg still is, at about 230 basis points.
+
+The private-credit angle is the genuinely new part. Thornburg's Christian Hoffmann says CCC spreads "did not make sense relative to the price action we saw in BDCs and private credit." That supports the thesis this desk has run this week. Private credit marked the risk first, and public high yield is catching down to it. PIMCO's Lotfi Karoui gives the counterweight. He says the signal should "be taken seriously, but not extrapolated automatically." Meanwhile, investment-grade spreads have widened 15 basis points since late October, to 101. So the repricing is reaching up the quality ladder without breaking it.
+
+Breckinridge's Nick Elfner adds the conditional warning. "The longer these spreads last in triple-Cs," he says, "you can expect the default rate to tick up." Where would defaults land? Janus Henderson's research names pharmaceuticals, media, wirelines, cable and satellite, and software among the sectors that make up most of the CCC cohort. Our inference is that these are refinancing-dependent borrowers, which is where a higher-for-longer Fed bites first. And because private vehicles mark slowly, the private side of that stress should surface later, in BDC non-accruals and lower marks, as we argued yesterday. So what: the bottom of the credit stack is still priced for serious stress, even though it didn't worsen into Thursday's rally. A gap that wide doesn't need to widen further to do damage. It only needs to last.
+
+Three things to watch into next week. First, the next CCC and BB prints, to see whether that gap keeps narrowing or reopens if the rally fades. Second, whether the 10-year closes through 5 percent. Third, core PCE and final third-quarter GDP, both scheduled for December 23rd, as the next real inputs to the Fed path.
+
+That's your radar for Saturday, December 19th. Have a good weekend.

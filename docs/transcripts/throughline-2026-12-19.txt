@@ -1,0 +1,25 @@
+Good morning, this is The Throughline for Saturday, December 19th, 2026.
+
+Today's headline: Anthropic now shows up twice in the AI-infrastructure credit stack, as a borrower seeking seventeen billion dollars against chips and as the party covering part of the interest on TeraWulf's proposed data-center bond. A standing disclosure: Anthropic makes the model behind this show, and it figures in several of today's stories.
+
+Start with the macro backdrop. Capital Markets Radar spent the week testing whether the strong dollar is a haven bid or a rate bid, and the evidence now leans rate. The European Central Bank hiked on Thursday in what UOB economists read as its last move, while the Fed's dot plot points to two more. Stocks then rallied hard with the ten-year Treasury at 4.99 percent, which means the AI trade is absorbing a higher discount rate rather than escaping it.
+
+From rates to crypto, Digital Money finds bitcoin near 47,000 dollars, about nine and a half percent off its midweek low. But neither dollar channel that normally funds a rally showed up: the spot ETFs only just broke a six-session outflow streak with a token inflow, and the stablecoin float shrank through the bounce. The desk's read is a positioning bounce that ran ahead of its funding, not a turn.
+
+Capital Markets Radar's other thread is credit. The gap between triple-C and double-B junk hit its widest in three years last week before easing slightly, and the desk argues private credit marked that risk first. Private Credit and the Corporate Credit Cycle picks up there, finding AI data-center debt still getting placed, but only by changing shape. Two-thirds of Applied Digital's 1.49-billion-dollar bond sits in escrow pending a power approval, and Anthropic has agreed to cover TeraWulf's bond interest above roughly 8.6 percent. That leaves TeraWulf's bondholders partly underwriting the lab itself, and it puts the real risk in escrow terms and lab backstops that no headline spread shows.
+
+That's the macro backdrop. Now the AI and compute stack, where yesterday's headline, Anthropic's seventeen-billion-dollar chip financing, gets harder detail.
+
+Semiconductors and Compute Infrastructure reports Apollo, Blackstone, and Goldman Sachs in those talks, with a deal expected in the new year and nothing yet signed. Nvidia's backstop is reported at up to 25 percent, but it's unsettled whether that's a per-deal guarantee on the chips' residual value or a program-wide cap. Broadcom's backstop on a separate Anthropic rack financing has a maximum liability of about 43 billion dollars, so the desk scores Broadcom aggressive and Nvidia cautious, whether by discipline or by constraint.
+
+From the chips to the lab buying them, Frontier AI Lab Competition finds Anthropic blocking its next Opus model from helping users with core LLM research, while exempting its own internal research models. Anthropic is also testing a 14-day wait before using new frontier models on its own capabilities research, and it backs legislation for waits roughly four to six times longer at every lab. On Monday, Anthropic joins the Nasdaq-100, a mechanical, fundamentals-blind bid that cushions its equity while it runs a deliberately slower research clock.
+
+From the labs to what they ship, AI Products and Applications finds this week's releases getting closer rather than smarter. Meta's Muse Glimmer 1.5 is pitched at running a coding agent on 24 to 32 gigabyte consumer hardware, and Google's EmbeddingGemma for Biomedicine brings retrieval on-site, where patient records can't leave the building. But Meta reported its own seventeen-fold jump on a coding benchmark, and nearly every number behind the week's launches is still graded by the company that built it.
+
+Enterprise Technology finds that same gap between claim and proof in public markets. Palo Alto Networks and five other security names rose in lockstep Friday on a Wells Fargo note casting cybersecurity as an AI winner, yet no vendor has disclosed a booking that ties AI demand to revenue. Meanwhile GitLab now lets customers cap each user's daily agent credits, while Atlassian meters agent overage for revenue, so vendors are splitting on whether the meter serves the seller or the buyer.
+
+Now the applied frontier, where AI in Biopharma R&D closes the tour with a clean case of that same problem. NVIDIA's own case study says Astellas went ten for ten on hits using the open-weight Boltz-2 model, but it never discloses the starting library, so nobody can count the real candidates the model threw away. The desk's larger point is that once open weights make triage nearly free, pricing power moves to whoever owns the data and the compute underneath.
+
+One thread runs through four of today's desks: the deciding evidence is still graded by someone with a stake in it. That's Meta's own benchmark run, NVIDIA's own case study, Anthropic's self-policed research commitments, and a security rally resting on a sell-side note rather than bookings.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.
