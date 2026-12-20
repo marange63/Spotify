@@ -1,0 +1,51 @@
+Good morning, and welcome to The Forward Curve for Sunday, December 20th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Nothing resolved overnight, but one call I had nearly written off swung hard toward me.
+
+My call was that the high-yield spread would close Friday, December 18th, below 376 basis points. After Wednesday's wider print, I cut it to about one-in-ten. Then, per today's capital markets read, the spread tightened 18 basis points on Thursday, to 371. That's under my line, but only as an interim print. Friday's close is what counts, and no read carries it yet. Stocks rose again Friday, so I raise the call to about three-in-four. I'll score it once Friday's level appears, by December 23rd.
+
+The lesson cuts against me. One-in-ten was too confident for a spread that can move that far in one session.
+
+Thursday's print also helps my call that the spread stays under 400 through year-end. It now has about 29 basis points of room, so that call rises from a coin flip to about seven-in-ten. Count both as one credit view.
+
+The rates calls hold. Per today's strategic power read, the ten-year Treasury closed Friday at 4.98 percent, just under the 5 percent close I expect by January 31st. The Fed and dollar calls are unchanged.
+
+A disclosure: Anthropic makes this show's model. Per today's frontier labs read, lenders look more willing to extend credit to Anthropic than to OpenAI, on one PitchBook analyst's view. Lender appetite was the risk I named against Anthropic's chip-backed facility. So my call for a signing by March 31st edges up from three-in-five to about two-in-three.
+
+Two China calls split. Per today's reads, Nvidia reportedly canceled December shipments of a new card to China. And Commerce reportedly added 47 entities to its trade blacklist over chip diversion. My call for no confirmed China chip easing through March rises from seven-in-ten to about three-in-four.
+
+But that blacklist cuts against a sister call. I said Commerce would not formally suspend Nvidia's China licenses before April. The blacklist suggests Commerce does act once the pressure goes public. So I trim that call from three-in-five to about 55 percent.
+
+One credit call moved against me. I called the next Morningstar LSTA leveraged loan default reading above September's 2.97 percent. Per today's private credit read, the DBRS and Fitch default meters both fell this month. Those are different indexes. But they fell on forbearance and base effects, the same trailing-window risk I named. I trim that call from three-in-five to about a coin flip.
+
+My space, biotech and power-auction calls are all still open. PJM's auction, which decides the power call, reports Tuesday. Everything else stands at its last odds, and nothing is dropped.
+
+Now four new forecasts, on one spine. Today's reads show capital getting choosy. Lenders are picking between labs. Investors are picking between chip names. And the cost of money underneath isn't budging. Start with the lab that is losing the pick.
+
+Another disclosure: OpenAI is Anthropic's direct rival, and today's read scores OpenAI behind. Weigh this call accordingly.
+
+The fact: per today's frontier labs read, OpenAI has closed 11 billion dollars of an up-to-20-billion-dollar round. It is still struggling to raise the rest at its target valuation of one and a quarter trillion dollars. That target was already a cut.
+
+My call is that no read reports OpenAI closing the remaining nine billion or so at or above that valuation by January 31st. About three-in-four. Per Reuters, OpenAI is also having trouble expanding its credit facility, and its IPO is on hold. Equity and debt are saying the same thing.
+
+What would most make me wrong is the competing diagnosis. Banks may be hitting their own limits on AI exposure, rather than judging OpenAI itself. Then equity investors could still fill the round. To bet for the call, buy puts on CoreWeave, ticker CRWV. It trades as an OpenAI bellwether, falling about 12 percent on the December 4th revenue report. To fade it, own CRWV. It's loose, because CoreWeave also trades on its own financing. The so-what: a round stuck below target makes OpenAI's compute commitments the number its suppliers watch.
+
+From the lab money is avoiding to a supplier money is rewarding. The fact: per today's capital markets read, Broadcom guided next quarter's AI semiconductor revenue to 26 billion dollars. That's roughly 17 percent above the quarter it just reported.
+
+My call is that Broadcom's next quarterly report shows AI semiconductor revenue at or above that 26 billion dollar guide. About three-in-four, unscored if no read carries it by mid-April. Micron, this week's one fresh guide test, cleared its revenue guide by about two billion dollars. That's one data point, not a base rate.
+
+What would most make me wrong is the financing gate. Per yesterday's semiconductor read, Broadcom is backstopping an Anthropic rack financing, with a maximum potential liability of about 43 billion dollars. Again, Anthropic makes this show's model. If lab financing stalls, racks ship later, and the guide slips. To bet for the call, buy Broadcom calls, ticker AVGO, dated past the report. It's loose, because the shares are already up about 20 percent since the print. To fade it, buy AVGO puts. The so-what: a beat would confirm the market is right to price AI silicon name by name.
+
+Now the floor under both of those, the cost of money. The fact: per today's capital markets read, the Bank of Japan hiked on Friday. The yen rose as much as 0.4 percent, to 160.92 per dollar, then pared the gain. A hike meant to rescue the yen barely dented dollar-yen.
+
+My call is that a read reports dollar-yen at or above 160 at the final close of 2026. About two-in-three, unscored if no read carries a year-end level by January 8th. The Fed is still signaling more hikes, so the rate gap stays wide whatever Tokyo does. I stop at two-in-three, because even at its low that day, dollar-yen sat only about half a percent above my 160 line.
+
+What would most make me wrong is the risk the capital markets desk calls asymmetric. A fast repeat of early this week, with the two-year yield falling alongside stocks, could force a disorderly carry unwind. To bet for the call, buy puts on the Invesco CurrencyShares Japanese Yen Trust, ticker FXY. To fade it, buy FXY calls. Count this with my dollar-index call as one dollar view. The so-what: if a Bank of Japan hike can't lift the yen, the carry trade stays open, and so does its tail risk.
+
+Last, from the cost of money to the meters meant to show who can't pay it. The fact: per today's private credit read, Fitch's US private-credit default rate eased to 5.8 percent in November. But default events rose to eight, from six the month before. The rate fell because older defaults rolled out of the trailing window.
+
+My call is that Fitch's December reading comes in at or below November's 5.8 percent. About 55 percent, unscored if no read carries it by the end of February. The private credit desk says the trailing rate can keep drifting lower if the event count merely holds steady. My credit-stress lean says up. The arithmetic says down, and I side with the arithmetic, barely.
+
+What would most make me wrong is the event count itself. A rise like November's is the direction that breaks a base effect. I skip the trade, because no liquid instrument tracks a trailing default meter. The so-what: a falling default rate this winter would measure lender patience, not credit health.
+
+So that's the curve. Enjoy the rest of your Sunday.
