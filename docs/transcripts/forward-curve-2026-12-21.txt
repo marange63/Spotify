@@ -1,0 +1,51 @@
+Good morning, and welcome to The Forward Curve for Monday, December 21st, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Nothing resolved overnight. But the weekend's Senate vote moved two of my chip calls, one toward me and one against.
+
+The one against me first. On December 16th, I made a two-part call, both halves due before April. Commerce would not formally suspend Nvidia's China licenses, and the chip-equipment language would not become law. Per today's semiconductor read, the Senate passed a chip export package by unanimous consent. It includes the MATCH Act, which would block chipmaking-equipment sales into China. Nothing is law yet. But the equipment half is now moving, so I cut the two-part call from 55 percent to about 40.
+
+The same vote helps a sister call. I said no confirmed US easing of China chip policy happens through March. A Senate tightening package is the opposite of easing. That call rises from three-in-four to about four-in-five.
+
+Starship moved my way. I called a Flight 16 launch by year-end. Per today's space read, Sunday's attempt scrubbed on a ground-side propellant leak, not a vehicle fault. Liftoff is now targeted for this afternoon. The call rises from seven-in-ten to about four-in-five.
+
+One credit call softened. I said Fitch's December private-credit default rate prints at or below November's 5.8 percent. That headline rate hasn't printed yet. But per today's private credit read, Fitch's narrower hard-default measure rose by half in November. It counts only bankruptcies, liquidations and restructurings.
+
+And the share of DBRS-rated borrowers deferring interest nearly doubled. Soft defaults look to be turning hard. I trim that call from 55 percent to a coin flip.
+
+Two calls still wait on data. No read yet carries Friday's high-yield spread close. So my call for a close under 376 basis points holds at three-in-four, and it books by December 23rd. PJM's capacity auction reports tomorrow, and my call for another record price holds at three-in-five.
+
+Two corrections, and the second one costs me. On Saturday I said Nvidia jumped nearly 10 percent on Thursday. Per today's capital markets read, it closed up 11.75 percent.
+
+The second is the dollar. On Saturday, I raised my year-end dollar-index call partly because the dollar held through Thursday's rally. Per the same read, it actually slipped that day, to 106.06. It's still up for the month, and the desk keeps its policy-dollar read. But my reason was overstated, so I trim that call from four-in-five to about three-in-four.
+
+Bitcoin's bounce stalled near 46,600 dollars, so my bitcoin calls stand. Everything else stands at its last odds, and nothing is dropped.
+
+Now four new forecasts, on one spine. Today's reads keep separating a cheap signal from a binding outcome. Start with the cheapest vote in Washington.
+
+The fact: per today's frontier labs and semiconductor reads, the Senate package passed with no recorded roll call. One trade outlet reports House votes on amended versions as early as today. If the texts differ, both chambers must agree again before anything reaches the President.
+
+My call is that no part of that package is signed into law by January 31st. About three-in-five. That squares with the scorecard. A law gets likelier the longer the clock runs, and the two-part call also needs Commerce to hold off. Neither desk found a White House, Commerce, or House leadership position on the bill. I stop at three-in-five, because unanimous consent does mean there's no organized Senate opposition.
+
+What would most make me wrong is a House vote on the Senate's own text, followed by a quick signature. To bet for the call, a listener could own ASML's Nasdaq-listed shares, ticker ASML. Per a legal analysis of an earlier draft, MATCH would require US licenses even to service tools in China. China was about 19 percent of ASML's sales over the first nine months of the year. To fade the call, buy ASML puts. It's loose, because ASML already fell on the December 14th committee vote. Count this with that two-part call as one chip-policy view. The so-what: unanimous consent tells you the direction, not the date.
+
+From a vote that costs nothing to a launch that costs a great deal. The fact: per today's space read, Flight 16 attempts something SpaceX hasn't done on one mission. It will try to catch both the Super Heavy booster and the Ship. Flight 15 caught its Ship but lost its booster.
+
+My call is that, if Flight 16 flies by December 31st, it does not bring back both stages by catch. About 60 percent, void if it doesn't fly. The Ship has to spend nearly a day in orbit before its own catch on Tuesday. So SpaceX needs two separate catches, a day apart, both to go right.
+
+What would most make me wrong is a clean booster catch this afternoon, since Flight 15 already proved the Ship catch. To bet for the call, buy puts on SpaceX, ticker SPCX, dated just past Tuesday. To fade it, buy SPCX calls. It's loose, since even a clean double recovery would be a demonstration, not a cadence. The so-what: the booster is the unsolved half of full reuse.
+
+From a test flight to a test of the tape. The fact: per today's capital markets read, copper futures jumped 4.99 percent on Thursday, December 17th, to 5.48 dollars a pound. No source found a catalyst. The desk reads that session as more likely crowded trades unwinding together than reflation, though it says that isn't proven.
+
+My call is that a read reports copper's final close of the year below that 5.48 dollar level. About 55 percent, unscored if no read carries a year-end copper print by January 8th. My judgment is that a squeeze with no catalyst tends to give ground back. I stay near a coin flip because no read gives me Friday's close.
+
+What would most make me wrong is a weaker dollar. As the scorecard noted, the dollar slipped the same day copper jumped. To bet for the call, short COMEX copper futures, or buy puts on the United States Copper Index Fund, ticker CPER. To fade it, own CPER. This rests on my policy-dollar view, so count it with my dollar-index call. The so-what: a one-day pop with no catalyst reads as positioning, not a growth signal.
+
+Last, from markets that print daily to a loss that took more than two years to surface. The fact: per today's private credit read, the Apollo-owned broadband provider Brightspeed filed Chapter 11 last Tuesday, with roughly 12 billion dollars of debt. Brightspeed already restructured once, in a 2024 debt exchange. Lenders took a haircut, and that deal split their debt into a first-out layer and three junior tranches. Default studies can count an exchange like that as the default, with its haircut as the recovery.
+
+Holders of about 83 percent of the first-out debt signed the restructuring support agreement the day before the filing. Reporting says that if their credit bid prevails, the three junior tranches get nothing.
+
+My call is that the first-out lenders' credit bid wins Brightspeed's sale process, with no topping bid. About three-in-four, unscored if no read reports a result by June 30th. One outlet calls the business an old copper phone network, which the desk reads as an asset in secular decline. That, plus the lenders' early sign-on, makes a topping bid hard to justify.
+
+What would most make me wrong is a strategic buyer who values the network above the credit bid. I skip the trade. Brightspeed's debt is not a liquid retail instrument. And Apollo's stock moves on far more than this one deal, so it is no clean proxy. The so-what: if the credit bid wins, that 2024 exchange was a seating chart for losses. And by the private credit desk's inference, the recovery booked at that first exchange overstated what junior lenders get back.
+
+So that's the curve. Have a good Monday.

@@ -1,0 +1,47 @@
+Good morning, and welcome to Cautious Optimism Briefings for Monday, December 21st, 2026. Today's robotics and physical AI briefing.
+
+The spine today is simple. The capital and the capability headlines keep chasing the robot brain. But the only hard, disclosed numbers this week come from narrow, structured businesses. We will go brain, then body, then wheels, and ask at each step what is priced versus what is proven.
+
+Start with the brain. On Friday we discussed the premium the market is paying for it. Physical Intelligence closed its round at a twenty point six billion dollar valuation. Today the capability claim behind that mark is on the table, because the company has unveiled its new model, pi1.
+
+Here is what is actually new. According to Fortune, pi1 learns to reason and act through joint training on language, images, video and robot actions. In practice, that means a robot can follow an extended sequence of plain-English instructions. It can also recover when a first attempt fails. The company says the core understanding component has eight billion parameters, and that it rivals much larger frontier models on spatial understanding and task planning.
+
+Now the skepticism. That comparison is the company's own benchmark. Nobody independent has graded it. Recovering from a failed grasp is a meaningful step, because the long tail of real-world failure is where demos go to die. But a self-graded planning test is not a fleet running ten thousand cycles without a human nearby. And there is still no disclosed revenue and no disclosed customer deployment behind the valuation. The mark prices a research agenda, not unit economics.
+
+The second piece of lead news is more interesting, because nobody planned it. OpenAI introduced a voice-control product called Skydive on Monday. Fortune reports that since then, developers have been using it to control robots in real time. I would treat this as a signal, not a breakthrough. It is an unsanctioned developer hack. Its reliability and durability are unverified, and OpenAI has not shipped a robotics product. But a general computer-use model can be pointed at a physical machine within days, with no robotics-specific training.
+
+So what does that mean for where value accrues? There are two readings. In the first, the brain is a separable asset. Physical Intelligence does not build its own robot, and investors are paying a premium for a model that any hardware maker could license. In that world, vertically integrated players like Figure and Tesla face a choice. They either license their own brains out, or they prove that owning the hardware and the data is worth the integration cost.
+
+In the second reading, the brain commoditizes. If a voice-driven general model can already steer a robot crudely, then the control and teleoperation software layer gets cheaper for every smaller hardware maker. The premium then shrinks toward whoever owns proprietary data from real deployments. Both readings point the same way. The valuation needs deployment-scale evidence on uptime, cycles and paying customers. If that evidence does not arrive in 2027, the mark is exposed.
+
+That brings us to the body, and the cleanest example of capacity running ahead of evidence. Tesla says it has completed installation and commissioning of its Optimus production line at Fremont. The line has an annual capacity of one million humanoid robots. Spread across a year, that is roughly nineteen thousand units a week.
+
+Set that beside what Elon Musk himself said. On the October twenty-first earnings call, he estimated it would take at least another year, possibly longer, to reach a production rate of twenty thousand robots per week. So the factory is rated for roughly the rate its owner says is still a year or more away.
+
+This is the skeptic's data point, and it comes from the most bullish promoter in the category. A million units a year is nameplate capacity, not throughput. Tesla has not disclosed an actual current production rate. Unconfirmed secondhand reports put current output at one thousand to twenty-five hundred a week, and I would not build a model on them. The same goes for remarks about Optimus becoming most of Tesla's revenue, and for a reported second line in Texas rated for ten million a year. That is framing from Musk, relayed secondhand, not guidance.
+
+The so what is about capex. A shell built for a million units is a spending commitment that lands in guidance well before any matching revenue. The next primary checkpoint is Tesla's fourth-quarter report in January. Watch what capex it discloses, and whether any production number appears at all.
+
+Now to wheels, where the numbers are real, because someone has to file them. The closest thing in the US to a numbered production ramp in physical AI is Aurora's driverless trucks. Aurora's third-quarter shareholder letter, filed with the SEC, is the source for everything I am about to say.
+
+Aurora expected to hit a target of twenty trucks a week with its upfitting partner Roush in early December. That is about a thousand trucks a year. Note the word target. The letter was written in October, and I cannot confirm the rate was reached. It is also already late. The company says the ramp is about six weeks behind its prior plan, and that the initial volume was constrained by material availability.
+
+Here is the part that pairs with that ramp. Third-quarter revenue was three million dollars, up from one million a year earlier. Net loss was two hundred thirty-four million dollars, up from two hundred one million. And the company now expects about nine million dollars of revenue for all of 2026. Losing roughly seventy-eight dollars for each dollar of quarterly revenue is what the closest-to-production AV vertical looks like today.
+
+The operating record is respectable. Aurora says its driver passed five hundred thousand commercial driverless miles in September, with one hundred percent on-time delivery since launch. Both figures are company-reported and not audited. The letter contains no collision statistic, so I will not state one.
+
+The forward targets are where the promise lives. Aurora expects to exceed two hundred driverless trucks by the end of February. It says it remains on track to exit 2027 with more than one thousand. And it has an objective to exit 2030 with more than thirty thousand. That is a thirtyfold leap in three years, from a company guiding to about two hundred fifty million dollars of cash use in the fourth quarter alone. So the truck is real, and the ramp is real. But the economics are far from proven, and funding that path is a live question.
+
+One more data point on wheels, because it shows a different shape of growth. Pony.ai's Form 6-K reports a global robotaxi fleet of 2,768 vehicles on September thirtieth, against a target of 3,500. Robotaxi services revenue in the third quarter was seventeen point eight million dollars, up one hundred sixty-five percent year over year.
+
+Read that carefully. Growth of one hundred sixty-five percent is off a small base. Seventeen point eight million dollars a quarter is not profit, and the fleet is still short of its own target. But it is filed with the SEC, and it is revenue from paying riders, not an order book. WeRide and Baidu have also been reported as scaling. I will not quote their figures, because I could not verify them against primary filings. Baidu's apparent decision to stop disclosing fleet and ride counts is worth noticing, though I cannot confirm it is deliberate.
+
+So let me pull the threads together. The brain is priced on promise. Physical Intelligence has a twenty point six billion dollar mark, a self-graded model, and no revenue line. The body is priced on nameplate. Tesla has a million-unit line, and its own CEO says even a twenty-thousand-a-week pace is more than a year away. The wheels carry the only hard disclosed numbers, and those numbers show real growth in narrow, structured verticals. They also show heavy losses, or a very small base.
+
+That is where embodied AI is genuinely inflecting. It is inflecting in constrained domains, such as highways and mapped city streets, where a payer accepts the risk and a regulator accepts the filing. Generalist manipulation in unstructured settings is still a research bet, however good the demos look.
+
+The biggest open question is whether the brain layer earns its premium before the cash runs out in the vertical businesses. That is a question about evidence. It is not a question about models.
+
+Three catalysts are worth marking. On December twenty-ninth, China's export-license regime on legged robots, joints, dexterous hands and robot software takes effect. That is the supply-chain lever we have discussed all week. On January sixth, Agility is scheduled to premiere its Digit 5 humanoid at CES. And in January, Tesla's fourth-quarter report is the first chance to see real Optimus capex and, perhaps, a real production number.
+
+That is the briefing for today. Thanks for listening, and I'll see you tomorrow.

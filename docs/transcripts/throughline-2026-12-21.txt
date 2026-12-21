@@ -1,0 +1,31 @@
+Good morning, this is The Throughline for Monday, December 21st, 2026.
+
+Today's headline: the chip-export fight has moved from the agencies and Nvidia's own discretion to Congress, where the Senate passed a package of AI chip export-control bills by unanimous consent over the weekend. A standing disclosure: Anthropic makes the model behind this show, and it figures in several of today's stories.
+
+Start with the macro backdrop, where Strategic Power says the gap between AI-power promises and operating megawatts is starting to carry a price. Bankable nuclear for AI turns out to be Amazon carving up output from Vistra's existing Comanche Peak plant, while small-reactor developers NuScale and Oklo have each lost more than 70 percent of their value this year. And a new Senate bill would tax large AI data centers by the kilowatt-hour, a long shot that the Yale Budget Lab still scores at more than 440 billion dollars over ten years.
+
+From power to the tape, Capital Markets Radar finds the real AI credit risk sitting where prices don't print. A new Bank for International Settlements bulletin puts AI borrowers' funded debt at about 1.2 trillion dollars, much of it held by banks, private-credit funds and insurers that mark slowly rather than trade daily. Meanwhile, Thursday's squeeze, including Nvidia's nearly 12 percent jump, looks more like crowded trades unwinding than a reflation signal.
+
+Crypto's bounce stands on similar footing. Digital Money finds Bitcoin's rebound off its midweek low at least partly borrowed, with perpetual funding flipping positive while the spot ETFs were still net sellers for the week. And of the roughly 40 billion dollars in tokenized funds, only about a third sits in Treasury funds, so a big slice of the on-chain cash story is really credit risk.
+
+That credit thread runs straight into Private Credit and the Corporate Credit Cycle, where Apollo-owned broadband provider Brightspeed filed Chapter 11 last Tuesday, just 28 months after a liability-management deal meant to fund its whole business plan. The desk's read is that the 2024 deal didn't prevent losses; it sorted them in advance. Fitch's narrow count of hard private-credit defaults also rose even as its headline rate fell, so marks still anchored to that first, easier amendment may be too generous.
+
+Private Equity and the Deal Economy closes the macro tour with the same liquidity problem from the ownership side. So far this year, global buyout value is up 36 percent, while exit value is up only 17. The gap is increasingly filled by GPs selling to their own continuation vehicles, and Apollo's data has GP-led deals outpacing LP-led secondaries for the first time in four years.
+
+That's the macro backdrop. Now the AI and compute stack, where the Senate vote runs through every desk.
+
+Semiconductors and Compute Infrastructure says the genuinely new rung is the MATCH Act, which aims export control at allied governments themselves, in practice the Netherlands and Japan. On a legal analysis of an earlier draft, even servicing installed tools in China would need a US license, which leaves Tokyo Electron, with about 36 percent of its latest quarter's sales in China, most exposed. Memory is tightening on its own schedule, too, with Micron saying it's sold out of HBM for calendar 2027, at prices it calls significantly higher.
+
+From the chips to the labs, Frontier AI Lab Competition notes that no account defines which chips count as "most powerful," so the ban's reach is still unknown. Among the labs, the platform-backed Chinese players, ByteDance, Tencent and Alibaba's Qwen, lose the most, because their edge was cash to buy imported chips. But open-weight releases from DeepSeek and Qwen keep pressuring the cheaper US model tiers, whatever the House does.
+
+From the labs to the enterprise, Enterprise Technology finds money moving ahead of proof at two layers of the stack. Palo Alto Networks is reportedly paying 500 million dollars in cash for Clutch Security, an AI-agent-identity startup, or roughly 50 times its reported revenue. At the model layer, some enterprise AI consultants say they're moving work from OpenAI to Anthropic on trust in vendor conduct, though that rests on a handful of named anecdotes, not share data.
+
+Now the applied frontier, where Robotics and Physical AI finds the robot brain priced on promise. Physical Intelligence, valued at 20.6 billion dollars, unveiled its new pi1 model, but its benchmark is self-graded and there's still no disclosed revenue. The hard numbers come from narrow businesses like Aurora's driverless trucks, which, per its SEC filing, lose roughly 78 dollars for every dollar of quarterly revenue.
+
+From the ground to orbit, Space and the Orbital Economy finds SpaceX becoming a toll road through the broadband market where it's supposed to be under threat. Falcon 9 is launching the challengers, from Amazon's Leo constellation to Eutelsat's OneWeb replacements to AST SpaceMobile's next batch. And this afternoon, Starship tries to widen SpaceX's own lead, aiming to recover both booster and Ship on a single mission for the first time, with the Ship's catch due Tuesday.
+
+AI in Biopharma R&D closes the tour with Anthropic's own fine print undercutting its CEO's roadshow claim that major diseases would be relics within a decade. Its new Claude Conjectures program offers 100 million dollars in grants to test AI-generated biology hypotheses, and it admits none has yet been confirmed in a living organism. The desk reads that as a concession that validation, not idea generation, is the bottleneck, which is a tailwind for the wet labs and contract researchers that do the testing.
+
+One change versus the week. Last Wednesday this show had Nvidia enforcing export control on its own, and on Sunday a State Department cable charging that Commerce failed to act. Now the Senate has voted to put that lever in statute, though nothing becomes law until the House and the President act.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.

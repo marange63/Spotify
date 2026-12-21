@@ -1,0 +1,43 @@
+Good morning, it's Monday, December 21st, and this is your digital money briefing.
+
+On Saturday we set four things to watch in Bitcoin's bounce off its midweek low. That low was Wednesday's Coin Metrics print of about $42,900. By Sunday morning Bitcoin sat near $46,600, about eight and a half percent higher, by our arithmetic. The one that has now printed is perpetual funding, which we called the tell for whether the bounce was borrowed. The answer is yes, at least partly. And one same-day open-interest read hints that borrowing is already being handed back. Either way, the rally still has no funded buyer. Meanwhile, the money that is staying on crypto rails sits in tokenized funds, and more of it is credit risk than the tokenized-cash story implies.
+
+Start with funding. On December 20th, TokenPost reported Bitcoin's eight-hour perpetual funding rate at 0.0081 percent. That annualizes to about 8.9 percent. Funding was last confirmed negative on December 10th, so this is a flip in sign. At that rate, longs are paying to hold their positions. So at least part of this month's bounce was leveraged rather than spot buying. That partly vindicates Saturday's call that this was a positioning bounce, not a turn.
+
+Now the caveats. This is one outlet's snapshot of a narrow slice of the market. It puts open interest at just $5.10 billion, while Glassnode had Bitcoin perpetual open interest near $24.8 billion a week earlier. So treat the sign as the signal and the level as soft.
+
+Here's the catch in that same snapshot. Open interest fell 5.40 percent over 24 hours. Long accounts made up 69.5 percent of the account split. That ratio counts accounts, not position size. A heavy long majority by account count, against funding that is positive but not stretched, suggests many small accounts are long while fewer, larger accounts hold the short side. That's our inference, not a measurement. But it's the classic retail-long, size-short shape.
+
+Positive funding alongside shrinking open interest is ambiguous on its own. It fits longs banking gains into the bounce. It equally fits shorts covering. The price tape decides which, and the tape leaned soft. FinanceFeeds had Bitcoin at $46,596 on Sunday morning, down 0.9 percent on the day. TokenPost's own mark price that evening was a few hundred dollars lower again. Short covering tends to lift price, so open interest falling while price slips fits longs reducing better. The two 24-hour windows don't line up exactly. Call it a lean, not a verdict. But the lean says the borrowed leg is the one being handed back.
+
+That same price data answers the weekly-close test, against the $45,000 marker Wintermute flagged. Bitcoin held well above it through Sunday. But the week's candle opened at $47,601 on Binance, so Bitcoin needed a late rally into the midnight UTC close just to finish the week green. We don't have a verified settled close. So the downside marker held, while the bounce itself stalled below the week's open.
+
+Zoom out, and the leverage picture looks like cycling, not trending. These are separate trackers, not one series. Talos data cited by ForkLog had Bitcoin perpetual open interest falling from $33.3 billion to $25.4 billion between December 2nd and 6th. Glassnode then described the December 13th level as below its usual range. Into the 17th, a newsletter citing CoinGlass had total futures open interest up about five and a half percent in a day. That series may cover all of crypto, not Bitcoin alone. And on the 20th, TokenPost's slice was shrinking again. So no single day's open-interest print deserves to be read as the verdict on this market.
+
+If leverage just cycles, the durable money has to come through the wrapper. So look at who was selling it. Spot Bitcoin ETFs lost $902.4 million over the week of December 14th through 18th, per Cryptonomist. That more than reversed the prior week's $571.3 million inflow. These are tracker aggregates reported secondhand, not issuer disclosures. But the direction is clear. The pattern we've tracked all month, inflow signals that fold within days, now shows at weekly scale too.
+
+The attribution is the new part. BlackRock's IBIT alone shed $433.2 million that week. That's roughly half the total. And IBIT is the same fund that led Friday's small inflow, the one that broke the six-session outflow streak. So the largest wrapper was the swing seller, then the swing buyer, inside a single week.
+
+Scale that Friday print against the week. The $12.6 million inflow is under one and a half percent of the week's outflow. We asked Saturday whether that inflow gets a second green session. That's still open, because Monday's flows aren't in yet. Here's the second-order point. Aggregate ETF headlines are now effectively an IBIT reading. That makes single-fund prints more informative, and the broad story that institutions are accumulating noisier. For now, the ETF bid is an IBIT bid, and IBIT has not come back.
+
+The stablecoin float, the other dollar channel, has no newer reading than the one we gave you Saturday. That reading showed the float shrinking. So both dollar channels that would fund a durable rally were, at last read, flat to down.
+
+Which brings us to where the money staying on crypto rails is actually sitting. It's in funds, not coins, and the real question is what those funds hold. Token Terminal puts the combined market cap of tokenized funds at $40.1 billion. Only $14.9 billion of that is US Treasury funds. That's a little over a third.
+
+Credit funds hold another $10 billion, about two-thirds the size of the Treasury sleeve. The rest isn't broken out in the source, so we won't characterize it. That's one tracker's aggregate, so treat it as a level and a mix, not a trend. On Friday we told the on-chain cash story through WisdomTree's Treasury fund. In aggregate, though, the pitch of conservative Treasury paper parked on-chain describes a minority of this stack. A big slice of it is credit risk.
+
+There's a Treasury read-through as well. As we noted Friday, stablecoin issuers and tokenized money funds both hold bills. So a shrinking float means less issuer demand for front-end paper. And nothing in today's data shows the tokenized-fund side making up the difference. So at the margin, crypto rails are a fading bid for bills right now, not a growing one.
+
+Now connect the credit sleeve to what our Private Credit desk has reported this past week. It found defaults being contained by forbearance rather than fundamentals, and fund marks that no real downturn has tested. Tokenized credit funds put those same marks on rails built for continuous settlement and fast transfer. That sets up a mismatch. The wrapper can move faster than the underlying loans can be priced or sold. If credit stress surfaces, that test lands on the credit sleeve, not on the Treasury sleeve the marketing emphasizes.
+
+So weigh it plainly. The bull case first. A chunk of forced deleveraging has already happened, with open interest below its usual range by mid-month. Funding is positive but nowhere near euphoric. The weekly-close marker held. And credit funds on-chain mean real-world issuers are using these rails for more than parking cash. That's adoption beyond a yield wrapper.
+
+The skeptic's case. The bounce drew on leverage, not wrapper dollars. The largest ETF was the week's biggest seller. The float wasn't refilling at last read. And the credit sleeve of the tokenized stack is, on our read, its least liquid and least tested part.
+
+On balance, the skeptic's case is stronger. The institutional buyer that defined the ETF era has not shown up to confirm this bounce. And a meaningful share of the money settling on crypto rails is credit risk, marketed in tokenized-cash language. Put those together and you get the configuration we described last Wednesday. Longs are paying carry to hold price up, while the ETFs aren't net buyers and the float isn't refilling. In that setup, the next leg in either direction is more likely forced than chosen.
+
+Four things to watch this week. First, Monday's ETF print, and whether Friday's inflow finally gets its second green session. Second, whether funding stays positive while open interest keeps shrinking, ideally on a verified cross-exchange read. Third, a coin-denominated open-interest figure, which we still don't have for this window. And fourth, the next tokenized-fund composition update, to see which way the credit share moves.
+
+Bottom line: Bitcoin's bounce got leverage but no funding, from neither the ETF wrapper nor the float, and early, single-source data hints the borrowed part is already being handed back.
+
+That's today's briefing. Thanks for listening, and I'll catch you next time.
