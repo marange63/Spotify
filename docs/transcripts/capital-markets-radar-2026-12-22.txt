@@ -1,0 +1,53 @@
+Good morning. It's Tuesday, December 22nd, and this is your Capital Markets Radar.
+
+Over the weekend this desk asked whether the 10-year Treasury would finally break 5 percent. On Monday, it did. The 10-year closed at 5.02 percent, up 4 basis points, according to The Company Chronicle's market wrap. That's its first close above 5 percent since December 8th.
+
+The more useful number is the one next to it. The 2-year rose 5 basis points, to 4.86 percent. So the front end did at least as much of the work as the long end.
+
+That shape tells you what kind of move this probably is. A term-premium scare, the kind driven by worries about Fed independence or Treasury supply, would normally steepen the curve. The long end would sell off faster than the front. Monday went slightly the other way. That looks like the market repricing the Fed's path, not demanding a new risk premium. One caution, though. A single basis point on a single day is suggestive. It isn't proof.
+
+There's a second complication, and it cuts against the easy version of this story. Futures were already pricing an 85 percent chance of a January hike on Friday, per Admiral Markets. That was little changed from the day before, and we don't have a clean reading for Monday. So if this is policy repricing, it probably isn't about January, which was mostly in the price. Our inference is that it's about how far the Fed goes after that. We also can't tell you how Monday's move split between real yields and inflation expectations. No reliable figure for that session was available.
+
+The dollar at least fits the policy read. The dollar index stood at 106.45 on Friday, up nearly 2 percent for the month. If higher front-end yields keep it there, offshore dollar borrowers feel the squeeze as well. So what: if the Fed's path is driving yields, relief has to come from the inflation data, not from a better Treasury auction or a quieter White House.
+
+Now, how much weight should 5 percent itself carry? Less than the headlines will give it. The 10-year had already closed at 4.99 on Thursday. Monday's level is 3 basis points higher. That's a round number being crossed, not a new regime. Treating it as a magic threshold is the over-read.
+
+The under-read is what stocks did at the same time. The S&P 500 rose about two-thirds of a percent on Monday, to 7,349. That was its fourth straight gain. It's still about 6 percent below its October closing high, so this is a rebound, not a full recovery. But it's a rebound that has had no real help from the discount rate.
+
+Why would equities look through that? There are three candidates. The first is earnings. Investors may simply expect profits to grow faster than the discount rate bites. The second is short covering, and that's inference, because we have no fresh positioning data that shows it. The third is thin year-end liquidity, which can make ordinary buying look like conviction.
+
+January should help separate them. Short covering burns out once the shorts are closed, and thin-market moves tend to fade when volume returns. An earnings-led rally should survive both, and it should show up in rising estimates. Until then, the claim that stocks have made peace with 5 percent is a hypothesis.
+
+Whichever explanation wins, the arithmetic is the same. A higher 10-year raises the earnings growth needed to justify the same multiple. When stocks climb and yields don't fall, that hurdle goes up with the price. So what: this rally is using up its cushion, and an earnings disappointment would hurt more from here.
+
+Credit would normally be the check on that optimism, but it hasn't reported yet. The latest high-yield spread we have is 3.71 percent, and it's dated December 17th. We told you about that one on Sunday, when it looked like credit confirming the bounce in stocks. But it predates the close above 5 percent. So credit has endorsed the rally. It has not yet graded the rally at this level of yields.
+
+One market did grade it on Monday, and it failed. Bitcoin has no earnings to set against a higher rate, and it got no pass. It briefly fell below 45,000 dollars, according to the exchange Bitkub. The drop set off more than 270 million dollars of liquidations across crypto.
+
+What makes that notable is the contrast with last week. On Thursday, bitcoin and stocks rallied together. On Monday, stocks rose and bitcoin fell. The two had been trading as one risk-on bet, and for a day at least, they came apart.
+
+Part of the answer is who's buying. Yesterday we said bitcoin had failed its flow test, because the first ETF inflow in a week was tiny. Now step back to the full year, because the annual numbers hide something.
+
+Spot bitcoin ETFs have lost a net 7.67 billion dollars in 2026. That's a Farside-based total, reported by Finwire. The natural reading is a year-long institutional exit. The monthly figures say otherwise.
+
+November alone saw 6.2 billion dollars leave. December has added another 1.92 billion so far. Put those together and you get about 8.1 billion, which is more than the total for the whole year.
+
+That only works if the funds were still in positive territory before November. By our arithmetic on those secondary figures, they were up roughly 450 million dollars through the end of October. So the whole year's net outflow happened in about seven weeks.
+
+That changes the diagnosis. This wasn't a slow, considered retreat. It was a sudden break, and a sudden break has more than one possible cause.
+
+Capitulation is the bearish one. Institutions decided they no longer want the exposure, and they left together. But bitcoin is also on pace for its first back-to-back annual loss, which makes it an obvious candidate for year-end tax selling. And some of the outflow may be basis trades being unwound, as Glassnode's work has suggested. Those trades pair the ETF with a short futures position. Closing them produces an outflow without anyone changing their mind about bitcoin.
+
+January is the test here too. Tax selling has a deadline, and it's December 31st. If the outflows stop in the first weeks of the new year, much of this was technical. If they continue, tax selling is no longer an excuse, and capitulation becomes the stronger explanation.
+
+Until that's settled, any bitcoin rally has a weaker foundation. This is our inference, but without the ETF bid, a bounce has to lean on leverage and on spot buyers outside the funds. Leverage is the part that gets liquidated. So what: rallies built that way are more exposed to days like Monday.
+
+Put the two halves together. Stocks and bitcoin faced the same rise in yields on the same day, and they went in opposite directions. One day can't prove why, but our read comes down to two things. Equities have cash flows that can grow into a higher discount rate. Bitcoin doesn't. And bitcoin's ETF buyer, the one that might have absorbed the selling, has turned into a seller. If yields stay near 5 percent, that's the question to put to anything you own. Does it have earnings that can outrun the rate, or a buyer who will show up anyway?
+
+Three things to watch. First, tomorrow, December 23rd, brings core PCE inflation and the final reading of third-quarter GDP. Neither has been released yet. If the front end is driving this move, core PCE is the next real test for stocks as well as bonds. A hot number would push on the 2-year first. A soft one would give this rally the yield relief it has so far done without.
+
+Second, the first high-yield spread that covers Monday's session. If it holds near 3.71 percent, credit is siding with equities. If it widens, the stock rally loses its best witness.
+
+Third, bitcoin ETF flows in the first weeks of January, once the tax sellers are gone.
+
+That's the Capital Markets Radar for December 22nd. Stay cautiously optimistic, and I'll see you next time.

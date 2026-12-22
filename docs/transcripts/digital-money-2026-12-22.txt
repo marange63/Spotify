@@ -1,0 +1,63 @@
+Good morning. It's Tuesday, December 22nd, and this is your digital money briefing.
+
+Here's the thesis. The new dollars being raised around bitcoin are mostly defending balance sheets that already exist. Very few of them are buying bitcoin. The clearest evidence arrived yesterday, from the largest corporate holder of all.
+
+Last Thursday, we said Strategy's next weekly filing would show how fast it was spending to defend its preferred stock. That filing is now out. It's dated December 21st, and it covers the week of December 14th through the 20th.
+
+The headline version is that Strategy bought bitcoin again. That's true, and it misses the point. The filing says the purchases were funded by selling common stock. So the useful question is where the rest of that stock money went.
+
+Per GuruFocus's summary of the filing, the largest piece was $328.3 million, spent buying back STRC, the company's preferred stock. Another $232.9 million was held as cash. Bitcoin got $68.3 million.
+
+Add those up and the raise was roughly $630 million. By our arithmetic, about half went to the preferred. More than a third went to cash. Only about a tenth bought the asset the company is famous for holding. And this is the second straight weekly filing in which the preferred took far more than bitcoin did.
+
+So common shareholders are being diluted mainly to support the preferred and build a cash buffer. That's a different trade from the one many of them think they own.
+
+The defense also has a clock on it. The filing shows $965.1 million still available for preferred buybacks. A week earlier, that figure was $1.29 billion. On Thursday, we estimated roughly a month of runway. At this latest week's pace, it's just under three weeks.
+
+That's our inference, not company guidance. The board enlarged this program once already this month, and it could do so again. It could also simply slow down. But either choice would show up in the weekly filings, so this is a test with a date on it.
+
+Keep the price backdrop in mind here. In early December, bitcoin fell 29 percent in 57 hours, from about $58,800 to about $41,900, according to Talos. It has since recovered a small part of that. Our sources disagree on yesterday's price, so we won't quote a current level.
+
+Now scale the bitcoin purchase against the market. In the overlapping week, US spot bitcoin ETFs lost about $902 million, on secondhand tracker data. Strategy's buying offset less than a tenth of that. Whatever role it played earlier in the cycle, Strategy is not a meaningful marginal buyer of bitcoin today.
+
+There's a second-order effect here, and again it's our inference. The defense of the preferred depends on selling common stock. If the common weakens, each dollar of support costs more dilution. So the preferred is only as well protected as the company's access to the equity market. If new equity keeps going to the preferred and to cash, a recurring source of spot demand fades. The weekly purchase headlines would carry on regardless.
+
+The strongest opposing view deserves a fair hearing. Buying back preferred below its stated amount can be sensible liability management. Cash also lowers the odds of a forced bitcoin sale. As of December 20th, Strategy reported a dollar reserve of $3.66 billion, plus a separate cash balance of $1.08 billion. That is a real cushion.
+
+Our judgment is that both readings hold, on different questions. Strategy is less likely to become a forced seller in the near term. It is also much less of a buyer. For bitcoin, that trims the tail risk and removes some of the bid.
+
+So if the biggest corporate buyer is mostly looking after itself, did the funds step in? For bitcoin, no. We covered that weekly outflow yesterday. What we haven't covered is what happened next door, in ether.
+
+Spot ether ETFs took in about $47.7 million that same week. That ended an eleven-week run of outflows. So ether funds drew money in the very week that bitcoin funds bled.
+
+Relative price points the same way. From December 2nd to December 16th, bitcoin fell harder than the other large tokens CoinDesk tracks. By our arithmetic from CoinDesk's ether figures, it lost about 26 percent. The ether-to-bitcoin ratio rose about 11 percent over that window, its largest gain since the summer of 2025.
+
+It's tempting to call that rotation. We wouldn't. The ether inflow is about a twentieth of what left the bitcoin funds. Ether itself still fell about 18 percent in that window. And the price comparison stops on the 16th, before the late-week bounce. Falling less is not the same as being in demand. So the takeaway is a broken losing streak, not a new destination for bitcoin money.
+
+If fund dollars aren't filling the gap, the next place to look is on-chain dollars. On Saturday, we asked whether the stablecoin float had stopped shrinking. It hasn't. DefiLlama put the total at $277.6 billion on December 21st. The same tracker showed $278.6 billion on the 19th.
+
+A billion dollars in two days is small. It could be ordinary redemption timing, or a tracker revision. And this is an aggregator reading, not an attestation from Tether or Circle. The persistence is what matters.
+
+Tether's USDT tells the same story. It stood at $172.2 billion last Wednesday, and it's now about $170 billion. So the largest dollar token is shrinking along with the total. The pool that normally serves as crypto's trading collateral has not turned.
+
+One part of the on-chain dollar world did grow, and it qualifies something we said yesterday. We told you nothing in that day's data showed tokenized funds making up for the shrinking float. There is now at least one sign of growth. BlackRock's tokenized Treasury fund, known as BUIDL, added about $323 million in the seven days through December 15th. That was the largest increase among the leading tokenized Treasury products.
+
+The dates matter, though. That window closed before most of the float's latest decline. So we can't net one against the other, or claim that stablecoin holders moved into BUIDL. What we can say is that demand for tokenized Treasuries was growing in the middle of a rough month for crypto.
+
+For the Treasury market, the read-through is about who holds the bills. A smaller stablecoin float means less issuer demand for short-dated paper at the margin. Tokenized Treasury funds hold government paper directly, which pulls the other way. The mix of holders is shifting, but this data can't tell us the net effect. The growth we can see is in demand for Treasuries on new rails, not in demand for crypto.
+
+That leaves policy as the last possible source of new dollars. Could Washington bring them in? Not soon. The CLARITY Act would have divided digital-asset oversight between the SEC and the CFTC. It failed a Senate procedural vote back on September 15th, by 49 to 50. It now lapses with this Congress on January 3rd.
+
+That vote is old news. What the lapse does is close off a catalyst some bulls may still be citing for 2027. Two House Democrats said on December 1st that their party could pursue market-structure legislation next year. That's a statement of intent, and there's no bill text yet. Institutions waiting for a statutory line between the two regulators will be waiting well into next year, at best.
+
+So weigh the two sides. The bull case is better than the price action suggests. Strategy has a cash cushion and fewer reasons to sell. Ether funds broke a long losing streak. And tokenized Treasuries kept attracting money during a selloff.
+
+The skeptic's case is about size and direction. The largest corporate holder put about a tenth of its raise into bitcoin. The bitcoin funds lost many times what the ether funds gained. And the stablecoin float is still draining.
+
+The skeptic's case is stronger. The bullish evidence mostly shows lower risk of forced selling. It doesn't show new buying, and a durable rally needs buyers.
+
+Four things to watch. First, Monday's bitcoin ETF print, which we don't have yet. Friday's small inflow ended a six-session losing streak, and it still needs a second green day. Second, Strategy's next filing, for both the split and the remaining buyback capacity. Third, whether the stablecoin float finally stabilizes. And fourth, whether ether funds can manage a second week of inflows.
+
+Bottom line: the money being raised around bitcoin is playing defense, and until more of it buys coins, treat the purchase headlines with caution.
+
+That's digital money for December 22nd. Thanks for listening, and we'll be back tomorrow.
