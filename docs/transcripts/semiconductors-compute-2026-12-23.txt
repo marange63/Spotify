@@ -1,0 +1,59 @@
+Good morning, it's Wednesday, December 23rd, and this is your semiconductors and compute briefing.
+
+The number-two suppliers in AI hardware are making their biggest bids yet for position. Samsung is doing it in foundry, and Marvell in custom silicon. In both cases, the bid is running well ahead of the proof. The second story today is export liability, where Congress has passed tougher penalties that still await a signature.
+
+Last week, Samsung raised its planned US chip investment about 3.6-fold, from 37 billion dollars to as much as 133 billion. We missed that on Tuesday.
+
+About 75 billion of that is for three more facilities in Taylor, Texas. Two are foundry fabs, and one is an advanced-packaging plant. The logic is planned at 2 nanometers and below.
+
+Now separate what's firm from what's a ceiling. We haven't seen Samsung's release directly. But a Korean semiconductor trade site read it closely, and it calls the 133 billion a ceiling on planned investment. It also says Samsung gave no construction or production dates for the new fabs, and named no customers. Even Taylor's first fab, which is now operating, is only targeting mass production in 2027.
+
+The missing dates matter because of the tax code. To qualify for the federal chip-manufacturing credit, worth 35 percent, construction must begin by December 31st. That's eight days away. No source we found says whether the new Taylor fabs will make it. If they don't, and the law doesn't change, that spending may not qualify for the credit at all.
+
+So this is evidence of willingness to spend, not of manufacturing capability. Samsung's foundry problem has been winning and keeping leading-edge customers. More buildings don't fix that by themselves.
+
+The mix is more interesting than the total. The same account says the new fabs will also make HBM base dies, the logic layer underneath the memory stack. Our inference is that Samsung wants to sell logic, packaging and its own memory as one offer. TSMC can't match that, because it doesn't make memory.
+
+The bull case is overflow. Earlier this month, TSMC's C.C. Wei told customers he had no more wafers to share. Samsung is bidding for whatever demand TSMC turns away.
+
+The bear case is a report we flagged on Tuesday. A single Taiwanese outlet said Nvidia asked the memory makers to move base-die production to TSMC. No company has confirmed it. But if it holds, Samsung's integrated offer is weakest with the buyer that matters most.
+
+There's a subtler risk, and this is also our inference. Customers could use Taylor mainly as leverage in their TSMC negotiations. Samsung would then carry the capital cost, while buyers collect the benefit.
+
+Intel should be watching too. It wants to be the American hedge against TSMC. When this desk last looked, on December 13th, it still hadn't named an external leading-edge customer. On our read, a second alternative in Texas narrows that opening. So Samsung may have bought itself a hearing with customers, but not a win.
+
+Is there enough demand to fill those fabs? Micron offers one measuring stick. On last week's call, it said it expects the industry's HBM market to triple in calendar 2027, approaching 200 billion dollars. That's a seller's forecast for the whole industry, not Micron's own revenue.
+
+Split that growth into price and volume. New HBM prices take effect on January 1st, and Micron has said its 2027 pricing is significantly higher than 2026. So part of the tripling is dollars, not bits, and Micron hasn't said how much. Only the volume part needs new wafers and new packaging lines. A tripling market in dollars is not a case for tripling capacity.
+
+The same runner-up question shows up in custom AI silicon. These numbers come from earlier this month, as compiled by 24/7 Wall Street. Marvell projects its custom business will top 12 billion dollars a year in fiscal 2029.
+
+Set that against the leader. Broadcom's AI chip revenue was 22.3 billion dollars last quarter, and roughly three quarters of it was custom accelerators. On our arithmetic, that's nearly 17 billion in custom chips. So Broadcom already sells more in one quarter than Marvell expects to sell in that full year.
+
+And the leader isn't standing still. Broadcom raised its fiscal 2027 AI target by 10 billion dollars, to 125 billion.
+
+But Marvell doesn't need to catch Broadcom to matter. It now expects fiscal 2028 revenue of over 22 billion dollars, growth of more than 80 percent. That's large against its own base. And hyperscalers have an interest in keeping a second supplier alive, if only to discipline the first.
+
+One reading to resist is that this proves a flight from GPUs. Nothing here measures share. Two custom-chip vendors can raise targets while Nvidia grows too. The fair conclusion is that Marvell is a credible second supplier, and that its 2029 figure is a projection, not a backlog.
+
+That growth has a cost, and it leads straight back to memory. Broadcom guided first-quarter gross margin to about 71 percent, down from 73. The reason is custom chips that carry more memory. On Friday we described that squeeze looking backward. Now it's in the forward guide.
+
+So as custom silicon grows, value passes through to the memory makers, and Samsung is one of them. Its memory arm can benefit from the AI buildout even if its foundry never fills.
+
+So far, this has been about winning the customer. Today's second story is about answering for where the chip ends up, and that liability may be about to grow.
+
+Congress has passed a chip export bill. As we reported Tuesday, it bars exports of Nvidia's Blackwell chips to China, and it puts key US-made chipmaking tools sold there under licensing. CNBC reports that the House passed the Senate's text unchanged, so it now goes to the President. We've found no report of a signature, so this is not yet law.
+
+The new detail is the penalties. Per a report on Yahoo Finance, civil penalties would double, from twice the value of the transaction to four times. The statute of limitations would also double, from five years to ten.
+
+The longer clock may matter more than the bigger fine. If this becomes law, a shipment could be examined for a decade afterward. That applies to exporters generally, not just to Nvidia, and not just to sales into China. Our inference is that it favors large vendors and clouds that can document their end users. Smaller regional resellers become more expensive to serve.
+
+Singapore shows what that scrutiny looks like. Megaspeed is a Singapore-based data-center company, suspected of diverting Nvidia chips to China. This week the finance ministry there appointed an inspector to probe Megaspeed and three related firms. A Singapore minister said the inspector will have "full powers to go in and look at records." This is an investigation, not a finding.
+
+And keep severity apart from enforcement. A higher penalty deters only if someone brings the cases. At last week's Senate hearing, Elizabeth Warren accused the Commerce Secretary of refusing to enforce the laws already on the books. That's one opposition senator's charge, but it names the right variable. The bill would lengthen the liability tail on paper. Whether it bites depends on enforcement.
+
+Here's the scorecard. Samsung gains on capital commitment and on the breadth of its offer, but has no customer or schedule to show for the new fabs. TSMC keeps the lead in customer relationships, though the Texas fab it announced last week is undated too. Marvell is a credible second supplier, not a challenger on scale. Broadcom leads on scale, and is paying for that growth in margin. Exporters face a longer liability tail if the bill is signed.
+
+Three things to watch into the new year. First, whether Samsung names a customer or breaks ground on the new Taylor fabs before the tax-credit deadline. Second, whether the President signs the export bill. Third, the new HBM prices that take effect January 1st. If anyone puts a number on them, we'll know more about how much of Micron's tripling is simply price.
+
+That's the briefing. Talk to you tomorrow.

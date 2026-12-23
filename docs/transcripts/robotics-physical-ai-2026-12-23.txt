@@ -1,0 +1,53 @@
+Good morning, and welcome to your Cautious Optimism briefing on robotics and physical AI for Wednesday, December 23rd.
+
+Last week on this show, we argued that gatekeepers, not technology, were becoming the binding constraint on this sector. The latest numbers call for a revision. Our read now is that a gate can redirect growth rather than stop it. The evidence for that is uneven. Waymo is the clear case, because it is expanding on city streets even after losing California's freeways. Chinese magnet shipments are a weaker one. They are up to the US and sharply down to Japan, which fits the idea, but we do not know the cause. And Beijing's new robot export rule, written around heavy machines rather than light ones, is a test that only starts on December 29th. The usual instinct is to treat each gate as a yes-or-no risk to the whole sector. The better question is which side of the gate a business is standing on.
+
+Start with Waymo, because the scale numbers are new. A December 22nd report, citing Waymo's own year-end post, puts the fleet at more than seven thousand vehicles in fifteen US cities. That is up from five cities at the start of the year. The same report says Waymo provided more than nine hundred twenty-five thousand rides in the prior week. We have not checked the original post, so treat these as company claims, relayed secondhand.
+
+Do the arithmetic and you get a read on utilization. It works out to roughly nineteen rides per vehicle per day. That is our math, and it is approximate, because both inputs are "more than" figures. It says the cars are busy. It does not say they make money. The report gives us no cost per ride, no pricing and no margin.
+
+Waymo's growth comes despite a real setback. On December 17th, we said the robotaxi growth curve had visible stops in it. California's motor vehicle regulator had restricted driverless freeway operation from November 11th, calling it an "imminent hazard to public safety." That order covers California only. Waymo then suspended freeway rides across all its US markets.
+
+But the stop turned out to be narrower than we implied. In December, after the restriction, Waymo added more than two hundred thirty square miles of territory across five metros in Texas and Florida. The restriction shrank the product. It did not halt the expansion.
+
+There is a limit to that claim. We do not have a ride count from just before the freeway order. The closest dated marker we found is from early September, and it was well below today's level. That is about ten weeks too early to be a clean comparison. So we can say Waymo has grown. We cannot say how much of that growth came after the freeways closed.
+
+The freeway question itself is still open. We found no December source confirming that the restriction has been lifted, changed or left as it was.
+
+The bigger warning for the city-street business is in Waymo's recalls. The company announced two in November, and they describe different failures. In the first, a vehicle can enter a closed freeway lane and keep driving. Waymo reported eleven such events, with no collisions or injuries. At the time of the filing, the final fix was still in development.
+
+The second recall is about police and emergency personnel directing traffic at intersections. As secondary accounts of the filing describe it, a car could fail to stay stopped when an officer signaled it to. Waymo says the software update for that was completed on November 6th. But an officer directing traffic is not a freeway problem. It happens on ordinary city streets, exactly where Waymo is growing. So the surface-street business is not insulated from the long tail.
+
+There is a commercial consequence too. If freeways stay closed, Waymo's growth skews toward shorter urban trips. Ride counts can keep climbing while the range of trips it can sell stays limited. The takeaway on Waymo is that volume is being proven on one kind of road. The economics are not proven on any.
+
+A similar split may be showing up one layer down, in the supply chain. Here the gate sits in Beijing.
+
+Chinese customs data reported on December 21st show magnet shipments to the US rose twenty percent in November from the month before. They reached six hundred seventy-eight tons, the highest since early 2025. By our arithmetic, that is about eleven percent of China's total magnet exports. Shipments to Japan went the other way. They slumped thirty-five percent.
+
+Rare-earth magnets matter here because they sit inside high-performance actuators, the joints of any advanced robot. But this is all-purpose trade data. It is not a robotics series, and it is only one month. The cause is also unknown to us. On the US side, buyers may be stockpiling before the US-China trade truce expires on January 10th. That would not explain the drop in shipments to Japan. Licenses arriving in lumps could be behind either move.
+
+The January 10th deadline itself may shift. Beijing has said it will move forward with extending the truce. That is a stated intention, not a completed agreement. The original licensing requirements also remain in place.
+
+The Japan number is the less obvious part of this story. Japan is one place companies might look for alternative actuators and joints. If Japan's magnet supply stays weak, that move does not remove exposure to China. It shifts the exposure one step upstream. That is an inference from a single month, so hold it loosely.
+
+Beijing's second gate is the humanoid export rule, which takes effect on December 29th. On Friday we declined to give its thresholds, because secondary accounts conflicted. We now have a quoted account from CNBC. We still have not read the primary text, and other reports differ on how far whole humanoids are covered.
+
+On CNBC's account, weight is a central test. A legged or wheeled robot is covered at eighty kilograms or more with its battery. Unitree's R1 humanoid weighs under thirty, so it falls well below that line. Robots built for extreme temperatures, or above certain speeds, are covered as well.
+
+The rule also reaches toward the brain. The listed technology includes data-acquisition and model-training systems, operating systems for legged robots, and dexterous hands. So a light body may clear the weight test while the know-how behind it still needs a license.
+
+That creates an incentive. Chinese makers now have a reason to favor lighter machines for export. Heavier industrial humanoids would become the contested category. We have not seen that shift happen. This is also a licensing requirement, not a ban, and we have seen no license decisions yet. The takeaway for the supply chain is that exposure may depend on which country you buy from, and which class of machine you build.
+
+The third gate is a buyer, and this one opened for seven companies at once. On December 5th, the US Air Force confirmed its picks for a program called Massed Modular Aircraft, meant to replace the MQ-9 Reaper drone. The seven include Anduril, Shield AI and General Atomics.
+
+On Sunday we described defense as the place where money commits without conditions. This qualifies that. No contract value was disclosed in the reporting we have. Being selected puts a company in the competition. It is not a production award. And with seven firms in the field, the Air Force has spread its bets. That delays the point when any one autonomy vendor can count on production revenue. In defense, as on the road, getting through the gate is not the same as getting paid.
+
+So where does embodied AI stand today? Robotaxis on city streets are inflecting in volume. Freeway autonomy is not there yet. Humanoid economics remain unproven, and nothing in today's evidence changes that. Nor did we find fresh, checkable evidence that a general-purpose robot brain has moved from benchmark to fielded system.
+
+Two open questions matter most. What does a Waymo ride actually cost to deliver? And how strict will Beijing be when the first license applications land?
+
+Three dates will start to fill in the picture. China's robot rule begins on December 29th. Agility is due to show its Digit 5 humanoid at CES on January 6th. And the trade truce expires on January 10th.
+
+Finally, here is what would count against us. One is a regulator restricting Waymo on city streets, not just freeways. The other is a drop in US-bound magnet shipments after January 10th. Either would suggest the gates are blocking growth, not redirecting it.
+
+That's the briefing for today. Stay cautiously optimistic.

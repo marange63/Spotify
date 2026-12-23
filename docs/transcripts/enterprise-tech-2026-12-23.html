@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enterprise Technology &amp; Software — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>Enterprise Technology &amp; Software</h1>
+    <p class="date">Transcript · December 23, 2026</p>
+    <p>Good morning. It's Wednesday, December 23rd, and this is your enterprise technology briefing.</p>
+    <p>Enterprises are now paying real money for control over AI agents. But a cloud outage this month showed what happens when the controls, the data, and the monitoring all sit on the same foundation. The next thing buyers should price is independence, not just protection.</p>
+    <p>Start with the outage. Customer impact on Microsoft Azure began at 17:20 UTC on December 13th. It was fully mitigated at 11:55 UTC the next day, roughly eighteen and a half hours later. Recovery came in stages, so that span is the outer edge of the incident. This desk hadn't covered it until now, and Microsoft's preliminary review makes it worth going back.</p>
+    <p>The cause was a latent software defect in the Host Agent, the service that manages the host servers underneath Azure Storage. Microsoft says the defect made that service stop unexpectedly on a subset of servers. What triggered it was one of Microsoft's own internal, authorized security scans.</p>
+    <p>Keep the trigger and the cause apart. The scan exposed the bug. It didn't create it. So the lesson isn't that security scanning is a mistake. It's that protective tooling now has enough reach to set off failures of its own.</p>
+    <p>And the bug itself isn't permanently fixed. Microsoft says the scan has completed, and that the conditions behind the incident are no longer present. But the permanent Host Agent fix carries an estimated completion of April 2027, about four months out. Until then, Microsoft says future internal scans will roll out progressively, with limited scope. In other words, the near-term protection is a more careful trigger, not a repaired foundation.</p>
+    <p>Now the part that matters most: what was exposed together. Read Microsoft's list of affected services by function, and it looks like a map of what a team needs to recover from an outage. The data stores are there, including Cosmos DB and Azure SQL Database. So is the secrets store, Key Vault. So is the retrieval layer, Azure AI Search. The Kubernetes service is on the list, and so are Databricks and Fabric. Then come the tools you'd use to see and repair the damage: Azure Monitor, Log Analytics, Application Insights, and Azure Backup.</p>
+    <p>In all, more than two dozen services are named. Being on that list doesn't mean every customer of a service went down. Microsoft describes a subset of its storage infrastructure, and our sources show no published customer count or cost. Microsoft also says customer data durability wasn't at risk. This was a failure of availability, not a loss of data.</p>
+    <p>But the pattern is hard to miss. The tools for diagnosing an outage were on the same list as the systems that needed diagnosing. The operational consequence is this desk's inference, not Microsoft's statement. An affected team could have lost its workload and its view of that workload at the same time.</p>
+    <p>Agents raise the cost of that failure. A single agent workflow can depend on retrieval, secrets, data, and orchestration all at once. Lose the shared layer underneath, and every step can stall together. That's also our inference. No source we have reports agent workloads failing in this incident.</p>
+    <p>The reflexive conclusion is to go multi-cloud. Resist it. A genuine second cloud is a permanent cost held against a rare event. Data gravity and platform-specific services also make real failover slow and expensive to build. The likelier response is narrower. Keep monitoring, secrets, and backups independent of the platform they protect. If the primary platform goes dark, you're not also blind.</p>
+    <p>For procurement, that suggests two practical demands. Ask the vendor which services share a storage or host dependency. Then test recovery with the platform's own monitoring switched off. It also hands independent observability, backup, and secrets vendors a sharper argument against the hyperscalers' bundled tools. That's a sales argument, though, not evidence of bookings.</p>
+    <p>So the takeaway from Azure is shared fate. A bundle that simplifies buying can also bundle the failure.</p>
+    <p>Meanwhile, the pull toward those platforms continues. On December 21st, Microsoft's Azure blog announced that OpenAI's GPT-Ada is entering private preview in Microsoft Foundry, for a select group of customers. Foundry isn't on the outage list, and private preview is access, not deployment. It tells us nothing yet about demand or revenue. But it shows new frontier models still reaching enterprises through the large cloud platforms.</p>
+    <p>If those platforms are where agents will run, who gets paid to control them? That brings us to CrowdStrike, and to a correction of our own record.</p>
+    <p>On December 19th, this desk said the AI-security thesis was carried by analyst notes, not by budget flow-through. On Monday, we said CrowdStrike would have to buy or build agent-identity capability, or cede that layer. We should have weighed a disclosure that was already public. CrowdStrike's fiscal third-quarter release says Falcon Guardian, its product for securing AI agents, crossed 100 million dollars in annual recurring revenue in its first year.</p>
+    <p>That matters because of where it sits on the evidence ladder. A sell-side note is the bottom rung, and acquisition cash is one step up. Recurring revenue sits above both. On Monday, we cited Palo Alto Networks putting its Prisma AIRS platform near 170 million. So agent and AI security now has a disclosed dollar figure at a second large vendor.</p>
+    <p>Now grade it. CrowdStrike's total recurring revenue was 6.26 billion dollars at the end of October, up 27 percent. By our rough arithmetic, Guardian is under two percent of that. The dates don't match exactly, because Guardian crossed its milestone after the quarter closed. Either way, a line that small can't justify re-rating a whole sector by itself.</p>
+    <p>The quality of the number is open too. This is a milestone the company chose to announce. Recurring revenue isn't recognized revenue, and it doesn't prove agents are running in production. The release also doesn't settle whether this is new budget, or a module bundled into existing contracts. And Monday's narrower point still stands. We've seen no vendor disclose revenue for agent identity specifically.</p>
+    <p>There is a competitive consequence, though. If a large platform can reach that scale with its own product, standalone agent-security startups have less time to become categories. On our read, that adds to the pressure to sell. The so-what: agent security is now a real product line, but it's still a small one, and scale favors the incumbents.</p>
+    <p>Put the two stories together. Nothing suggests CrowdStrike had any part in the Azure outage. The link is structural. Consolidating security onto a few large platforms makes commercial sense, because buyers get fewer vendors and sellers get a bigger contract. It also concentrates failure. Control over agents now shows up in disclosed recurring revenue. Independence from the platform underneath doesn't, at least not in anything we've seen. That gap is the risk buyers haven't visibly priced.</p>
+    <p>Three things to watch. First, Microsoft's final review. It generally follows within fourteen days of the company's internal retrospective, and it could revise the account you just heard. Second, whether CrowdStrike updates the Guardian figure next quarter, and says how much is new budget.</p>
+    <p>Third, a deadline that lands today. On December 14th, we flagged that Copilot Studio customers had until December 23rd to rebuild their agent-blocking rules by hand. Miss it, and those agents fall back to logging risky actions instead of blocking them. We saw that Microsoft documentation only in summary, and we have no outcome data yet. But it's a fitting test for today's theme, because a control only counts if it's still switched on.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you next time.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+Good morning. It's Wednesday, December 23rd, and this is your briefing on the orbital economy.
+
+Two demonstrations are reshaping the orbital picture this week. SpaceX has recovered an entire orbital rocket for the first time. And the Pentagon has confirmed that China fired a missile from an orbiting satellite in late October. Both change what rivals and governments have to plan for. Neither has been shown to be repeatable, affordable, or ready to scale.
+
+Start with Starship. Yesterday we left you with an open question. The launch tower had caught the booster on Monday, and the Ship was still in orbit. The Ship came back, and the tower caught it too. CNBC calls it the first time an orbital launch vehicle was fully recovered back on the launch pad. Be precise about what's new. Flight 15 had already caught a Ship. The first is getting both stages back from the same mission.
+
+It wasn't flawless. One of the booster's engines failed to relight on the way down, and the tower caught the booster anyway. You can read that as healthy engine-out margin. Or you can read it as a reliability problem to fix before these vehicles turn around quickly. One flight can't settle which.
+
+The bigger caveat is that recovery is not reuse. Nothing we've seen shows this hardware flying again, or how much refurbishment it needs first. We found no disclosed cost for the flight and no turnaround time. So no cost-per-kilogram number follows from it. Full recovery retires one question, which is whether both stages can come home. It exposes the next one, which is whether the same stages can fly again soon and cheaply. Reflight is the milestone that starts to support a cost case.
+
+Even so, this flight did useful work. SpaceX says it deployed 24 Starlink V3 satellites along the way. Deployed doesn't mean in service. But it does mean a test flight can add to SpaceX's own network before reuse is proven. By our inference, that softens the cost of the development program.
+
+It also tells SpaceX shareholders where to look first. If reflight follows, we'd expect Starship's value to show up inside Starlink's own buildout. Any gain in launch pricing for outside customers would likely come later.
+
+For competitors, the benchmark just moved. Rocket Lab's Neutron, Blue Origin's New Glenn, and China's reusable rockets have been measured against booster recovery. Now they'll be measured against recovering the whole vehicle. That isn't evidence that anyone has lost a contract. It does mean that matching Falcon 9 no longer means matching SpaceX.
+
+Cheap, frequent lift also gets cited as the key to something much larger than broadband, and that's missile defense from orbit. China has just made that a live question.
+
+Here's what is actually established. Reuters reported this week that the Pentagon confirmed the test. In the Pentagon's description, China tested a space-based missile defense system by launching a missile from an orbital platform. Reuters identifies the platform as a satellite called Shiyan-33. It went up in March, and it was officially described as experimental. The missile burned up in the atmosphere without striking any of the test missiles launched from the ground.
+
+Now the limits. This account comes from the Pentagon through Reuters, and we have no independent verification. China hasn't acknowledged the test. Its Foreign Ministry said this month only that Beijing opposes the weaponization of space. And the reporting we have doesn't say whether a hit was even intended. So don't call it a failed intercept, and don't call it a proven one. What was demonstrated is a launch from orbit.
+
+That still matters without a hit. A satellite described as experimental turned out to be carrying a missile. So a satellite's stated purpose is now a weaker guide to what it can do. By our inference, that raises the value of tracking objects in orbit and working out what they really are. Commercial operators have a stake in that, and so do militaries.
+
+The label attached to all this is "Sputnik moment." It comes from Even Rogers, the chief executive of True Anomaly. His company has a Pentagon contract to develop space-based interceptors for Golden Dome, so he stands to gain if Washington agrees with him.
+
+Two outside analysts give you reasons for more caution, though neither attacks the label directly. Jeffrey Lewis at Stanford says people have been thinking about this for a long time, and that, quote, "everybody is worried that everybody else is going to do it." On that view, this is a long-expected step. Todd Harrison at the American Enterprise Institute points to scale. If your adversary launches two missiles, he says, you now need twice as many of those satellites in orbit. The defender's bill grows with the attacker's salvo.
+
+So how big is that bill? The best public estimate we found is from the Congressional Budget Office, reported in May. It modeled a notional layer of 7,800 interceptor satellites. The cost to develop, deploy, and maintain that layer for twenty years came to about 720 billion dollars. That's more than half of the CBO's estimate for all of Golden Dome.
+
+Now the tempting link back to Starship. If reusable rockets make launch cheap, surely they make this affordable. The CBO's model says otherwise. It already assumes a low launch price, and launch still comes to less than 5 percent of the interceptor layer's cost. Cheaper rockets would have only a limited effect on the total.
+
+The money goes into the satellites, and into replacing them. The CBO assumes each one lasts just five years. That means building nearly 1,600 replacements every year, at an average of 22 million dollars apiece. By our arithmetic, that's roughly 35 billion dollars a year in replacement hardware alone.
+
+Set that against the budget fight we covered yesterday. The stopgap funding bill left out the five billion dollars the White House wanted for Golden Dome. The replacement bill in the CBO's model would be about seven times that, every year. A rival's test strengthens the argument for interceptors and for better surveillance of space. But for defense contractors, an argument is not an appropriation.
+
+So where does Starship fit? By our inference, it matters here for tempo more than for price. Somebody has to lift all those replacements on schedule, year after year. Heavy reusable rockets could make that rhythm possible. They can't make the satellites cheap. If this layer is ever built, the larger prize goes to whoever can mass-produce interceptors at a lower unit cost.
+
+Scale is China's test as well. On December 21st, it launched nine more satellites for Guowang, its answer to Starlink. That was the constellation's 32nd batch. SpaceX says it put up 24 on a single Starship test flight. Treat that as a count and not a capacity comparison, because the satellites differ, and one launch each says nothing about annual pace. The point is narrower. One missile fired from one satellite tells you about China's intent and its engineering. It doesn't tell you China can field an interceptor constellation, which would demand far more production and lift than a single test.
+
+So where does that leave us? Two things are genuinely inflecting. Full recovery of an orbital rocket has gone from ambition to fact. And launching a missile from orbit has gone from a long-held worry to a test the Pentagon says took place. Two things are still unproven. Starship hasn't shown rapid, low-cost reuse. And on the evidence we have, China hasn't shown an intercept.
+
+The biggest open question is who repeats their demonstration, and how soon. Watch three things. First, a reflight of recovered Starship hardware, and how long it takes. Second, whether Congress puts real money behind Golden Dome. And third, the next interceptor test in orbit. Reuters says the United States is openly racing to run its own next year.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.

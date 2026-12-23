@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Products &amp; Applications — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>AI Products &amp; Applications</h1>
+    <p class="date">Transcript · December 23, 2026</p>
+    <p>Good morning, it's Wednesday, December 23rd, and this is your Cautious Optimism briefing on AI products. One disclosure up front: Anthropic makes the model behind this show, and Anthropic competes with OpenAI, whose model is in today's lead.</p>
+    <p>Two questions now sit at the center of enterprise AI products. Who pays for the work an agent does, and who checks it? One recent launch answers part of the first question. Another complicates the second.</p>
+    <p>Start with the money. On December 17th, Microsoft put OpenAI's GPT-6.3 Astra into Copilot. Eligible users can now pick it in Word, Excel, PowerPoint, Copilot Cowork, and Copilot Studio. Copilot Chat gets it gradually. That sounds like one more entry in a model menu. The real news is how it's sold, and who controls the spending.</p>
+    <p>Microsoft's post says, quote, "Astra uses usage-based billing, and availability may vary by region and organization." We looked for a rate and did not find one. We also found nothing saying whether the charge sits on top of the Microsoft 365 Copilot seat. So a buyer knows there is a meter, but not what it charges.</p>
+    <p>That's still a half-step forward. Since December 8th, this desk has tracked agent products shipping with no published meter at all. Here the meter is at least declared.</p>
+    <p>It also changes the buying question, and this is our inference. With a flat seat, a company asks whether an employee should have Copilot. With a meter, it asks whether this particular task is worth the premium model. A board presentation might be. Reformatting a table probably isn't.</p>
+    <p>If that's right, departments will need a way to show which tasks earn the extra spend. Routine work would stay on cheaper models. And that evidence is thin. Yesterday we covered the first published cost-per-task figures this desk had seen for coding agents. We have nothing comparable for a spreadsheet or a slide deck.</p>
+    <p>Compare how OpenAI sells Astra itself. Inside ChatGPT, as we've reported, Astra comes with a subscription and a usage allowance. Inside Copilot, it's billed by consumption. Same model, two cost structures. Our inference is that heavy users will favor the allowance, until they hit its ceiling. Occasional users may do better on the meter. But nobody can work out the crossover point until Microsoft publishes a rate.</p>
+    <p>There's a vendor-side logic too. Last week we covered Canva, which paused some AI features after heavy usage sent its serving costs soaring. A flat price leaves the vendor holding that risk. A meter hands it to the customer. That's our reading of the structure, not something Microsoft has said.</p>
+    <p>So if the customer carries the cost, who inside the customer is in charge of it? The user picks the model. But Microsoft says, quote, "Admins control access and spending from the Microsoft 365 admin center." More choice for the employee is only as real as the administrator allows.</p>
+    <p>The easy assumption is that the switch starts off, and that a premium model sits unused until IT approves it. Microsoft's own documentation points the other way. A separate page covers OpenAI's role as a subprocessor, meaning OpenAI runs the model on Microsoft's behalf. It says that as of July 24th, quote, "OpenAI operated models are enabled for all users for eligible commercial customers." The exception is a customer that specifically disables them in the admin center. Administrators can also limit access to particular users or security groups.</p>
+    <p>Yesterday we closed by saying that enterprise AI waits to be switched on. This page is a counterexample, and it deserves a correction to that line. For this category of models, the starting position is on.</p>
+    <p>Now the limits of that evidence. The page doesn't name Astra, so we can't confirm that the default covers it. It doesn't define an eligible commercial customer. And access being on doesn't prove that metered spending is on. We found nothing explaining how a spending cap is set, or whether billing has to be configured first.</p>
+    <p>So for an IT department, the practical move is to check rather than assume. Find out whether Astra is already available to your users. Then find out what limits its spending. If the default does apply, the first decision isn't whether to approve the model. It's whether to restrict it, or cap it, before the usage starts. And if it doesn't apply, the likely brake on adoption is budget approval, not capability.</p>
+    <p>One more disclosure in Microsoft's post needs careful handling. Microsoft says its review of Astra, quote, "included an evaluation for cyber-specific risks." We found no published scope, method, or result from either Microsoft or OpenAI. That tells you a review took place. It doesn't tell you what the review found. A security team should treat it as a reason to ask questions, not as an answer.</p>
+    <p>So here's the takeaway on Microsoft. The frontier model inside the office suite is becoming a metered purchase. Someone has to justify it, and right now they'd be doing that without a price.</p>
+    <p>An administrator can control the spend. But someone still has to check the work, and that job is being handed to agents too.</p>
+    <p>That brings us to Replit, best known as a place to build software. This month, its Cloud Agents gained the ability to review GitHub pull requests, quote, "including those created outside of Replit." The agents, quote, "can also fix identified issues and push new commits." That wording comes from Releasebot, a site that tracks release notes, not from Replit's own page.</p>
+    <p>The words that matter are "outside of Replit." The product can now act as a reviewer for code that was written somewhere else. On Friday, we covered Perplexity letting an engineer have one model write code while a different model reviews it. That split happens inside one product. Replit takes review across product lines.</p>
+    <p>The second-order effect is that review can be bought separately from generation. A team could pair a writer from one vendor with a checker from another. That's our inference. It would put pressure on standalone code-review products, because a coding platform now offers the same job as a feature. It would also give buyers a reason not to take both halves from one supplier.</p>
+    <p>But look at the second half of that announcement. The same agent can find the problem, fix it, and push the commit. Once it does, the reviewer has become an author. Code review exists because people are poor judges of their own work. If the agent's fix goes in without a second look, that separation is gone.</p>
+    <p>There's a subtler version of the problem. An agent reviewer may share blind spots with the agent that wrote the code, especially if similar models sit underneath both. A different brand on the reviewer doesn't guarantee a different way of failing. This is our analysis, not a reported failure. We found no accuracy, adoption, or pricing data for the feature.</p>
+    <p>The practical answer is a simple rule. Let the agent review, and let it propose fixes. But send anything it writes back through a separate check, by a person or by an unrelated model. That gives up some of the speed. It keeps the independence that made the review worth having. So the takeaway on Replit: the new capability is real reach, but reach isn't the same as an independent check.</p>
+    <p>Put the two stories together. Enterprises buying agent work need two controls, not one. The first is a budget control over what gets spent. The second is an independence control over who verifies the output. Microsoft has at least described the first, though without a price. The second is harder to buy, because a review feature doesn't tell you how independent the reviewer is.</p>
+    <p>Three things to watch. First, whether Microsoft publishes a rate for Astra, and says whether it comes on top of the Copilot seat. Second, whether Microsoft or OpenAI releases any findings from that cyber evaluation. Third, whether anyone publishes a measured catch rate for agent code review, meaning the share of real defects it actually finds.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.</p>
+  </main>
+</body>
+</html>

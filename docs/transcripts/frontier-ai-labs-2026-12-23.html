@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier AI Lab Competition — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>Frontier AI Lab Competition</h1>
+    <p class="date">Transcript · December 23, 2026</p>
+    <p>Good morning. It's Wednesday, December 23rd, and this is your frontier AI labs briefing. A standing disclosure before we start: Anthropic makes the model that powers this show, and it's the subject of today's lead.</p>
+    <p>Here's the thesis. A frontier lab put a speed limit on itself, and it mostly held. But the lab says it can't yet enforce that limit reliably. That gap is an opening for outsiders, and today we'll look at two other kinds of control: a court order, and code. Then we'll look at the place none of them reach, which is open weights.</p>
+    <p>Start with the lead. On Saturday we told you Anthropic was testing a 14-day wait before using new frontier models on its own capabilities research. On Monday, it reported back. The test covered a model it calls Model 8, which finished training on December 3rd. The wait took effect the next day. Anthropic completed the 14 days, and then lifted the rule.</p>
+    <p>So did it work? Mostly. The paused work included research on getting more out of each unit of compute, and building the environments used to train new capabilities. By Anthropic's own accounting, that work took about 12 percent of compute in the prior model's first two weeks. For Model 8, it took a fraction of one percent. Anthropic calls that "a reduction of roughly 98 percent."</p>
+    <p>But Anthropic also says, in its own words, "We can't yet enforce this rule reliably." It describes the violations it found as "generally minor and unintentional." In one case, a team briefly used the new model on a training simulator before switching off it. In another, AI agents were moved onto Model 8 and carried their ongoing capabilities work with them.</p>
+    <p>That second case is the one to remember. Nobody had to decide to break the rule. The work simply traveled with the agents. And Anthropic concedes the policy "wasn't designed to stop someone determined to get around the rules."</p>
+    <p>What comes next is open. Anthropic says, "We're still working out the details." Options include rules tied to where the work happens, and possibly a longer wait for future models.</p>
+    <p>There are two honest readings here. The first is that this is a useful experiment, reported candidly. Pilots exist to find failures, and we haven't seen a rival publish anything comparable.</p>
+    <p>The second is that the result is convenient. Anthropic already wants a mandatory waiting period that would bind its rivals too. On Saturday we noted it had floated perhaps 60 to 90 days. Now it says the pilot "reinforced our cautious optimism that legislation requiring such delays could be workable and effective." A voluntary rule that falls short is a good argument for a mandatory one. This account is also self-reported, and we've seen no outside verification. The evidence can't settle which reading dominates.</p>
+    <p>One distinction to keep straight. This internal wait is separate from the block on language-model research that shipped with Opus 5.6 on Monday. That one restricts customers. This one restricted Anthropic.</p>
+    <p>The takeaway is that a voluntary limit is only as good as a lab's ability to enforce it on its own staff and its own agents. Anthropic gains on transparency. It hasn't yet shown a control that others could rely on.</p>
+    <p>If a lab can't fully bind itself, someone else may try. That brings us to the courts, and a case that's several days old but new to this desk. On December 17th, the attorneys general of Rhode Island, New Mexico, Kentucky, and New Hampshire sued in federal court in Rhode Island. According to press reports, they aren't seeking damages. They want an expedited preliminary injunction that would freeze training of new models until the companies can show they're developing the technology safely.</p>
+    <p>We haven't reviewed the filing itself, and accounts differ on the full list of defendants. They consistently name OpenAI, Anthropic, Google, Meta, and SpaceX. Given our disclosure, let me say plainly that Anthropic is reported as a defendant, and it disputes the claims. No ruling has been reported. Our judgment is that a remedy this sweeping faces substantial obstacles. The nearer-term effect may be pressure to disclose, rather than a halt.</p>
+    <p>Still, the target matters. The states are going after training, not deployment. Here's our inference. The asset at risk is each lab's next model, while products already on the market keep earning. For investors, even a temporary injunction would hit the timing of training spend before it touched inference demand. Suppliers tied to new training clusters would be more exposed than those serving existing usage.</p>
+    <p>There's also a perverse incentive, and this too is inference. The states want proof of safe development. A lab's candid account of a safeguard falling short could be cited against it. If so, labs may respond by disclosing less. The takeaway: the suit is a long way from stopping anyone, but it could change what labs are willing to admit.</p>
+    <p>Courts are slow and blunt. The other route is code, enforced at the moment an AI agent acts. On Monday, Google DeepMind detailed a real-time oversight layer for agents. It's going first into its Antigravity platform and the Gemini app. The layer checks each action and decides whether to allow it, ask, or deny it. It combines fixed rules with selective AI reasoning, and the main threat it's built to resist is prompt injection.</p>
+    <p>We're relying on secondary coverage of Google's white paper for the results. In adversarial testing, attacks succeeded four times less often than against a purely AI-based monitor. That compares one monitor with another, not with having no protection.</p>
+    <p>A separate evaluation came from an outside firm, Gray Swan AI. It found that adding the layer to existing safeguards cut successful prompt injections by nearly three times. Neither result, as reported, comes with a base rate. So a buyer can't tell how many attacks still get through.</p>
+    <p>And this solves a narrower problem than Anthropic's. A policy asks people to follow it. A court order compels a company. Code can block a single action. But vetting what an agent does in the field doesn't govern how fast a lab uses its own models for research. The commercial read is our inference. If enforceable controls become a buying criterion for agents, Google can sell oversight as an enterprise feature, separate from model quality. That's a real gain for Google, on a different question from the one Anthropic was testing.</p>
+    <p>All of these controls assume there's a lab in the loop. Open weights break that assumption. Once someone has downloaded a model, none of the limits we've discussed today bind them.</p>
+    <p>On Friday, we reported Mistral's claim to be on par with DeepSeek's latest model, and said to watch whether independent evaluation caught up. Now there's at least a shared yardstick. On the Artificial Analysis Intelligence Index, Mistral cites a score of 40.4 for its new open-weight model, Flash. DeepSeek's December 14th update reportedly sits at 41. They're within a point of each other, which roughly supports the parity claim.</p>
+    <p>But Mistral also says Flash wins 64 percent of head-to-head evaluations against that same DeepSeek model. That's Mistral's own published result, and we've seen no independent replication. The index puts Flash slightly behind, while the win rate puts it comfortably ahead. Both can be true if they measure different things. For now, trust the parity more than the win.</p>
+    <p>On price, Mistral lists Flash at 60 cents per million output tokens. OpenAI's GPT-6.3 Astra lists at 40 dollars. That isn't a like-for-like comparison of capability, because Astra is OpenAI's flagship. But it shows how cheap the tier below the frontier has become.</p>
+    <p>The license has a catch. Flash is free to use "unless you are making a lot of money," and Mistral doesn't put a number on that. It's also a preview release, so treat the scores as early. Our inference is that near-parity at very low prices keeps this tier commoditizing, whatever happens to the labs at the top.</p>
+    <p>So, the scoreboard. On safety posture, Anthropic is mixed: more transparent, but not yet reliable. On agent security, Google gains, though the evidence is partial. Legal exposure is shared across the named US labs. On open weights, Mistral and DeepSeek are roughly level. And OpenAI has no fresh competitive move in today's evidence, beyond being named in the suit.</p>
+    <p>Three things to watch. First, any schedule or ruling on the injunction. Second, whether Anthropic replaces its pilot with something enforceable, or a rival publishes a rule of its own. Third, an independent head-to-head between Mistral's Flash and DeepSeek's latest.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.</p>
+  </main>
+</body>
+</html>

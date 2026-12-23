@@ -1,0 +1,55 @@
+Good morning, and welcome to The Forward Curve for Wednesday, December 23rd, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. One miss, one hit, and two calls I can't grade.
+
+The miss is Starship. On Monday I put 60 percent on Flight 16 not bringing back both stages. Yesterday I cut that to one-in-three. Per today's space read, the tower caught the Ship too. I treated two catches as two long shots, and SpaceX made both.
+
+The hit is an easy one. I had about nine-in-ten on PJM, the largest US power market, publishing its capacity auction results by year-end. They came out yesterday.
+
+The harder PJM call was a record price, last at one-in-three. The auction cleared at its cap, 337.83 dollars per megawatt-day. But no read says whether that beats the previous high. So it stays ungraded until one does.
+
+The other ungraded call is credit. I had three-in-four on the high-yield spread closing last Friday under 376 basis points. Today was my deadline, and no read carries Friday's close. Thursday printed 371 and Monday printed 357, so I was probably right. Probably isn't a score, so it goes unscored.
+
+Monday's print does help a sister call, that the spread stays under 400 through year-end. That rises from seven-in-ten to about nine-in-ten. One caution: Monday's print came before the Nvidia downgrade.
+
+That downgrade moved one call against me. A disclosure: Anthropic makes this show's model. I had two-in-three on Anthropic signing a chip-backed debt facility under Nvidia's program by March 31st. Nvidia would be the partial guarantor, and S&P just cut its rating. I trim the call to about three-in-five.
+
+Two Washington and Beijing calls hold. The chip export bill is on its way to the president, but we've seen no signature. So I stay at about 35 percent that none of it is law by January 31st. And Beijing says it will move forward with extending its trade truce. A longer pause isn't a rollback of its rare-earth controls. So my call for no clean rollback by January 10th stays at seven-in-ten.
+
+Core PCE inflation is due later today, and my rates calls don't reflect it. Everything else stands at its last odds, and nothing is dropped.
+
+Now four new forecasts, on one spine. Each of today's headline numbers leaves the problem underneath it open. So each call asks what happens at the next test. Start with Nvidia.
+
+The fact: S&P cut Nvidia one notch on Tuesday, to double-A-minus, with a negative outlook. It said the business remains strong. Its complaint was weak internal controls, weak oversight, and open investigations.
+
+My call is that no read reports another major rating agency lowering Nvidia's rating or outlook by March 31st. About three-in-five. Nvidia still holds more cash than debt, so a second agency has no balance-sheet emergency to answer. I stop at three-in-five because the weakness S&P named is visible to everyone. And my unsourced prior is that agencies often follow each other.
+
+What would most make me wrong is a finding in those investigations. S&P itself says a further cut could follow if Nvidia is found to have broken export rules. To bet for the call, a listener could own Nvidia stock, ticker NVDA. To fade it, buy NVDA puts. It's loose, because the stock also trades on chip demand. The so-what: a second downgrade would make Nvidia's guarantee worth less to everyone borrowing against it.
+
+Nvidia's problem belongs mostly to one company. The next one reaches everybody's discount rate, and it starts in the Gulf.
+
+The fact: per today's capital markets read, Brent crude traded around 93.63 dollars on Tuesday, up more than 3 percent on the day. The trigger was a strike on a tanker at Iraq's Basra port. That takes the attacks beyond the Strait of Hormuz.
+
+My call is that Brent's final settlement of the year is at or above 90 dollars. About two-in-three, unscored if no read carries that price by January 8th. The attacks are spreading, and they're better documented than a week ago. Brent would have to fall almost 4 percent from Tuesday's level to break my line.
+
+What would most make me wrong is a quiet week. No read shows a measured loss of supply. That makes this a risk premium, and a premium can vanish quickly. To bet for the call, own the United States Brent Oil Fund, ticker BNO. To fade it, short BNO. Expensive oil also supports my open January Fed hike call, so the two overlap. The so-what: oil above 90 makes it harder for the Fed to signal a pause.
+
+Oil is free to reprice every day. PJM's power price isn't, and that brings us back to the auction.
+
+The fact: even at the price cap, PJM came up 16,313 megawatts short of its reliability requirement for 2029 to 2030. That's more than double the previous gap. Its next tool is a separate backstop auction to buy new supply. PJM wants to open it on March 1st, and federal regulators haven't approved it.
+
+My call is that a read reports the backstop auction open by March 31st. About 55 percent. A shortfall this size makes it harder for regulators to say no, and the target date leaves a month of slack. I stay near a coin flip because the backstop was aimed at a hole less than half this size. Resizing it could cost time.
+
+What would most make me wrong is regulators stalling it. In September they accepted PJM's first version, but suspended it for five months. To bet for the call, own GE Vernova, ticker GEV, which sells the gas turbines new plants need. If the backstop stalls, plants that already run get scarcer. So to fade it, own Vistra, ticker VST. Both are loose, because each stock trades on far more than one auction. The so-what: if the backstop slips, pressure builds on data centers to bring their own power.
+
+From a capped price to a capped fund. The last call is about investors asking for their money back.
+
+The fact: per today's private credit read, Oaktree Strategic Credit Fund received fourth-quarter redemption requests for 4.9 percent of its shares. That's up from 3.8 percent the quarter before, and just under its 5 percent cap. Those figures come from a newsletter relaying press reports, not a filing.
+
+My call is that Oaktree's first-quarter requests come in above 5 percent. About three-in-five, unscored if no read carries the figure by the end of April. Requests are rising, and this fund has crossed the line before. They hit 8.5 percent in the first quarter of this year.
+
+What would most make me wrong is Oaktree's own record. It has reportedly met every request since 2022, and investors who expect to be paid have less reason to rush. To bet for the call, buy puts on the VanEck BDC Income ETF, ticker BIZD. To fade it, own BIZD. It's loose, because BIZD holds listed lenders, not this fund. Count it with my other BIZD calls as one private-credit view.
+
+The so-what is who pays if the line breaks. Oaktree's parent, Brookfield, has already bought shares from one investor to show support. We've seen nothing that commits it to do that again.
+
+So that's the curve. Stay cautiously optimistic, and have a good Wednesday.

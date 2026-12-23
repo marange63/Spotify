@@ -1,0 +1,33 @@
+Good morning, this is The Throughline for Wednesday, December 23rd, 2026.
+
+Today's headline: S&P cut Nvidia's credit rating one notch on Tuesday, to double-A-minus, over weak internal controls and open investigations rather than its finances. A standing disclosure: Anthropic makes the model behind this show, and it figures in several of today's stories.
+
+Start with the macro backdrop. Strategic Power has the result of the capacity auction at PJM, the country's largest power market. Prices cleared at the federal cap again, yet PJM came up 16,313 megawatts short of its reliability requirement, more than double the last gap. The desk's point is that the cap holding bills down is also helping to hold supply out, so the shortage now tells you more than the price does.
+
+From the grid to the tape, Capital Markets Radar calls the Nvidia cut a trust downgrade, not a cash-flow downgrade. It explains Tuesday's chip selloff only in part, because the whole semiconductor index fell about as much as Nvidia did, a day after the House sent the president a tougher chip-export bill. High-yield spreads tightened through Monday, but that reading predates the downgrade, and oil's jump on a tanker strike at Iraq's Basra port gives the Fed a fresh inflation worry.
+
+From oil to crypto, Digital Money reports that BitMine, ether's largest identified corporate holder, has made its final purchase after reaching five percent of supply. The rulebook is getting sturdier, with four new commissioners confirmed across the SEC and the CFTC, and with courts and prosecutors putting a price on the last cycle's conduct. But the desk's caution is that none of this shows anyone new buying.
+
+From crypto's missing buyers to private credit's waiting sellers, Private Credit and the Corporate Credit Cycle argues that meeting redemptions isn't the same as having liquidity. Oaktree's credit fund came in just under its 5 percent cap this quarter, but its clean record leaned on its parent, Brookfield, buying shares earlier this year. Apollo's fund drew requests for 13.3 percent against the same cap, yet those requests are easing, and Apollo says most come from investors still waiting in an old queue.
+
+Private Equity and the Deal Economy closes the macro tour by correcting its own Monday call that the buyers were back. North American buyout value is down 31 percent this year while the deal count fell only 5, and exits are bringing in less money too. That matters because a record backlog of almost fourteen thousand US sponsor-owned companies is waiting for a sale, and limited partners get paid in dollars, not deal counts.
+
+That's the macro backdrop. Now the AI and compute stack, where commitments are running ahead of proof.
+
+Semiconductors and Compute Infrastructure has Samsung raising its planned US chip investment to as much as 133 billion dollars, from 37 billion. But it has named no customers and given no construction dates for its new Texas fabs, and work must begin by December 31st to qualify for the federal chip tax credit. The desk also digs into the export bill, which, if signed, would double civil penalties and double the statute of limitations to ten years.
+
+From the chips to the labs, Frontier AI Lab Competition leads with Anthropic's report on its own speed limit, a 14-day wait before using a new model for capabilities research. Anthropic says the wait cut that work's share of compute by roughly 98 percent, but it also says, "We can't yet enforce this rule reliably," and the desk has seen no outside verification. Outsiders want a harder brake: four state attorneys general have sued Anthropic and other AI companies, seeking to freeze new training until they can show it's being done safely.
+
+From the labs to what they ship, AI Products and Applications has Microsoft putting OpenAI's GPT-6.3 Astra into Copilot with usage-based billing, but no published rate the desk could find. That changes the buyer's question from which employees get Copilot to which tasks are worth the premium model. Access may already be switched on by default, so the desk's advice to IT departments is to check before the usage starts.
+
+Enterprise Technology turns to who controls those agents, and finds the money is real but still small. CrowdStrike's product for securing AI agents has passed 100 million dollars in annual recurring revenue, which is under two percent of the company's total. The warning comes from this month's Azure outage, where monitoring, backup and secrets tools were on the same affected list as the systems they protect, so the desk would keep those tools independent of the platform.
+
+Now the applied frontier, where milestones are arriving ahead of the economics.
+
+Robotics and Physical AI has Waymo past seven thousand vehicles in fifteen US cities, by its own count, even after it suspended freeway rides. The desk's read is that a regulator's gate can redirect growth rather than stop it, though the report gives no cost per ride. The next test is December 29th, when Beijing starts requiring export licenses for heavier legged and wheeled robots.
+
+From the ground to orbit, Space and the Orbital Economy closes the tour with two demonstrations. SpaceX caught both Starship stages from the same mission, the first full recovery of an orbital rocket, but it hasn't shown it can refly them quickly or cheaply. And the Pentagon confirmed that China launched a missile from an orbiting satellite in October, which hit nothing, so what's been shown is a launch and not an intercept.
+
+One thread runs through three of today's desks: a limit can hold while the problem behind it goes unfixed. PJM's price cap held as its shortfall more than doubled, Apollo's redemption cap held with investors still in line, and Anthropic's research pause mostly held without reliable enforcement.
+
+That's The Throughline. Stay cautiously optimistic, and I'll talk to you tomorrow.

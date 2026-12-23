@@ -1,0 +1,57 @@
+Good morning, and welcome to Cautious Optimism Briefings. It's Wednesday, December 23rd, 2026.
+
+Today's thesis is a split screen. The corporate buyers who helped carry this market are finishing or retreating. Meanwhile, courts, regulators and central banks are building the perimeter around it. Those are two different kinds of progress, and conflating them is the mistake to avoid.
+
+There's no new bitcoin fund print in our data this morning, so start with ether. Its largest identified corporate buyer has stopped buying. Chairman Tom Lee of BitMine Immersion confirmed the company has made its final purchase, of 6,548 ether. That took the total to about 6.1 million, and met BitMine's own target of five percent of supply.
+
+The obvious headline is that a massive bid just vanished. The recent pace says otherwise. In the prior weekly report, BitMine had bought 7,578 ether, worth about 11 million dollars, according to The Block.
+
+Compare that with the whole campaign. BitMine built its position over 76 weeks. By our arithmetic, that averages roughly 80,000 ether a week. So each of the last two purchases ran at less than a tenth of the average. We can't say when the slowdown began. But most of the bid had faded before anyone announced its end.
+
+The money had already found another use, too. In the same week as that 11 million dollar ether purchase, BitMine spent around 121 million dollars buying back its own shares.
+
+If that sounds familiar, it should. Yesterday we showed Strategy, the largest corporate bitcoin holder, sending most of its new capital to its preferred stock and to cash. So the corporate treasury bid is narrowing in both major assets, and both companies are spending on their own securities instead.
+
+What's left at BitMine is the overhang, not the flow. CoinDesk's report puts ether at about 1,485 dollars, and BitMine's unrealized loss at about 11.1 billion. That loss moves with the price. It is not a cash loss, and it is not a forced sale.
+
+Concentration cuts both ways here. While one holder sits still on five percent of supply, that ether is effectively out of the float. If the holder's circumstances change, the same position becomes the market's problem. The Block reports that nearly 86 percent of the stack was staked as of mid-December, which looks like a company set up to hold. We found no current disclosure of its cash or debt, so we can't rule stress out. But nothing we've seen makes BitMine a likely seller.
+
+So who buys ether now? Yesterday we reported that ether funds took in about 47.7 million dollars last week, ending an eleven-week run of outflows. That's more than four times BitMine's 11 million dollar purchase. But one positive week doesn't establish a replacement bid. The question for ether has moved from the treasury company to the funds.
+
+A paper loss is one kind of bill from the last cycle. Courts are now delivering another. This week, Delaware's Chancery Court ordered Galaxy Digital to pay BitGo 100 million dollars, plus interest running back to August of 2022. The case concerns Galaxy's decision to walk away from a 1.2 billion dollar merger between the two firms.
+
+The court rejected BitGo's separate claim for up to 176 million dollars in lost merger synergies. So don't read this as a sweeping precedent. It enforces a termination fee the two sides had negotiated.
+
+The share reaction was lopsided. BitGo jumped eight percent and then gave it all back. Galaxy fell more than ten percent. The pending appeal could explain that. So could the rejected claim, or a weak day for the sector. The evidence can't separate them.
+
+Galaxy says it will appeal, so this isn't a settled cash outflow yet. But an appeal also extends the uncertainty. For Galaxy's shareholders, a four-year-old decision is still a live liability.
+
+Block is paying for its past as well. It agreed to pay 964.4 million dollars under a three-year deferred prosecution agreement with the Justice Department, over anti-money-laundering failures at Cash App. The department cited one internal estimate about Cash App's bitcoin peer-to-peer volume. It linked about 47 percent of that volume to suspended or terminated customers.
+
+That estimate covers January 2022 to February 2023, not Cash App's controls today. But put Block next to Galaxy and the lesson is the same. Equity holders in crypto infrastructure carry legal tail risk that token prices don't show.
+
+So if the last cycle's conduct is being settled now, who writes the rules for the next one? Over the past few days, the Senate confirmed four new commissioners. Steven Levine and Kristin Johnson go to the SEC. Nathan Anonick and Matthew Rowland go to the CFTC. Until now, Chair Michael Selig had been the CFTC's only sitting commissioner.
+
+This qualifies something we said yesterday. We told you the CLARITY Act, the market-structure bill, lapses with this Congress on January 3rd. That still means no statute soon. But it leaves agency rulemaking as the near-term route, and the agencies just gained people.
+
+It's tempting to conclude that rules will now come faster. We wouldn't. A commission of one doesn't need a colleague's agreement, so extra seats can slow decisions as easily as speed them. In our view, what a larger bench adds is durability and legitimacy. Even then, agency rules stay reversible in a way a statute isn't. So institutions may get sturdier guidance, but not permanence.
+
+Washington now has more people, but not the rules. London has the rules, but not a start date. Last week the Bank of England finalized its framework for systemic sterling stablecoins, which we haven't covered until now. The headlines went to the cap, initially 40 billion pounds per coin. The reserve design may matter more.
+
+Issuers must hold at least 30 percent of their backing assets as deposits at the Bank of England. Those deposits earn nothing. The industry asked for interest, and the Bank said no. Up to 70 percent can go into short-term UK government debt.
+
+The cap only binds if a coin gets very large. The unpaid deposits cut an issuer's income at any size, once the coin is designated systemic. Our inference is that this leaves less to share with distributors or to spend on growth. That could favor banks and payment firms, which make money elsewhere, over standalone issuers. The other side of the bargain is safety. Central bank deposits are about as liquid as backing gets, so the lost yield buys protection against a run.
+
+There's a limit on the bond-market story too. Take a hypothetical coin at the full cap. By our arithmetic, it would hold at most 28 billion pounds in short-term government debt. So even a very successful sterling coin brings only a bounded bid for UK bills.
+
+And none of this is live. The Treasury has to legislate first, no date is set, and no issuer has been designated systemic.
+
+Now weigh the two cases. The bullish one is real. BitMine stopped because it met a target, not because it was forced out. A court is enforcing crypto contracts like any other contract. Two federal agencies have more people in the room. And a major central bank has written down how a large stablecoin could operate. Each of those lowers the risk of participating in this market.
+
+None of them shows anyone new buying. A better rulebook can make an institution comfortable owning an asset. It can't supply the reason to own it.
+
+Here's what to watch. First, whether ether funds can manage a second week of inflows without BitMine behind them. Second, Galaxy's appeal. Third, the first concrete crypto action from the enlarged SEC and CFTC. And fourth, a start date from the UK Treasury. We also still owe you Monday's bitcoin fund print.
+
+The bottom line: the legal and regulatory scaffolding around digital assets is getting sturdier, but the corporate buyers who helped fund the last rally are stepping back.
+
+That's the briefing for December 23rd. Thanks for listening, and we'll see you tomorrow.

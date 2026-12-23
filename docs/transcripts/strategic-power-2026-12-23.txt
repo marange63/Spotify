@@ -1,0 +1,51 @@
+Good morning. It's Wednesday, December 23rd, and this is your strategic power briefing.
+
+Today's thread: holding a number still is not the same as fixing what's underneath it. A price cap can steady a power bill, but it can't create a megawatt. A holiday truce can quiet a front line, but it can't settle a war.
+
+Start with the grid. Yesterday we were still waiting on the capacity auction at PJM, the largest power market in the country. The result is in. Prices across the region cleared at the federally approved cap of $337.83 per megawatt-day. Even at that price, PJM came up 16,313 megawatts short of its reliability requirement for the 2029 to 2030 delivery year. The last two auctions each missed by somewhere between six and a half and seven thousand megawatts. So the gap has more than doubled in a single auction.
+
+Here's what that does to the safety cushion. PJM was aiming for a reserve margin of 20.4 percent. The auction delivered 7.1 percent. Counting utilities that supply themselves outside the auction, it only gets to 8.
+
+The new supply is the starker number. New plants and upgrades to existing ones added just 1,344 megawatts. The shortfall is about twelve times that.
+
+Now, how to read it. The tempting headline is that prices hit the cap. But they hit the cap last time too. In our view, a price stuck at its ceiling stops measuring scarcity. It can't tell you what buyers would have paid to close the gap. The information is now in the quantity, and the quantity got much worse.
+
+The money makes the same point. PJM puts the auction's total value at $16.2 billion, slightly below $16.4 billion last time. It doesn't say why the total slipped. But the upshot is plain. Customers are paying about the same for a lot less adequacy.
+
+So what widened the gap? The popular answer is that AI broke the grid. PJM's own answer is more careful. It says load growth is, quote, "driven primarily but not entirely by data center development." Its chief executive, David Mills, says new demand from data centers and electrification "is happening twice as fast as the infrastructure can be built to serve it."
+
+But look at the size of the pieces. PJM's peak-load forecast is about six thousand megawatts higher than the one used in the last auction. The shortfall grew by more than nine thousand. By our rough arithmetic, load growth alone doesn't look like the whole story.
+
+The rest is on the supply side, and PJM says so. Fewer resources were offered, and existing plants were credited with less reliable capacity. Then there's the cap itself. PJM says it's apparently below what existing plants can get in private contracts, and far below the cost of securing new generation. In other words, the tool that holds the bill down is also helping to hold supply out.
+
+There's a fair case for the cap, though. If new plants can't arrive quickly at any price, a higher price mostly hands more money to the owners of old ones. On that view, the cap prevents a windfall and costs little. The trouble is that it also mutes the signal to build, and that cost shows up years later.
+
+There's also a fair case for calm. This is a planning gap for a delivery year that starts in 2029. It isn't a blackout forecast. It rests on a load forecast, and those miss in both directions. Last week we reported that most of the capacity requested in Texas's data-center survey had no contracted customer. That doesn't prove PJM's forecast is inflated. But if the load doesn't show up, this gap shrinks without a single new plant.
+
+Even so, PJM isn't treating the strain as distant. It says it warned stakeholders this month about areas with limited transmission and generation. Those areas could face controlled customer outages on peak days as early as the summer of 2027.
+
+If price can't ration scarce power, something else has to. PJM's next tool is a separate backstop auction, which would start in March if federal regulators approve it. They haven't yet. And notice the scale problem. When we covered that plan on December 15th, it was aimed at a shortfall of 6,831 megawatts. The hole is now more than twice that size.
+
+Here's our inference on what follows. Scarce power gets allocated by private contracts, connection rules and curtailment terms. Pressure will build on large new loads to bring their own supply, or accept being interrupted. That favors hyperscalers with strong balance sheets. It hurts data-center developers who depend on debt.
+
+Owners of running plants gain too, but not mainly through the auction. The cap limits what they earn there. The bigger upside is in private deals. So what: in this market, a plant that already runs is worth more than a permit for one that doesn't.
+
+Amazon's nuclear deal in Pennsylvania shows what allocation by contract looks like. We covered it in depth yesterday, so here's just the update. Amazon signed for the full output of Vistra's Beaver Valley plant, which already runs. That power still flows into PJM's grid, but the contract by itself adds nothing new to it.
+
+The new part is a proposal for small reactors from X-energy, totaling up to 960 megawatts. There's no final investment decision. Yesterday we said that project, if fully built, would cover about a seventh of PJM's gap. Against the new shortfall, by our arithmetic, it covers about 6 percent. The project didn't shrink. The hole grew. So what: nuclear headlines are arriving faster than nuclear megawatts, and the target is moving away from them.
+
+From a cap that holds a price still, to a truce that's meant to hold a front line still. Russia's defense ministry has announced three separate holiday ceasefires in Ukraine. The first runs from December 24th to the 26th. As we reported last week, it's due to begin just after midnight, Moscow time. In New York, that's late this afternoon. The second covers New Year, from December 31st to January 2nd. The third runs from January 6th to the 8th.
+
+Ukraine's president, Volodymyr Zelensky, wants something bigger, a single continuous ceasefire across the whole holiday period. That's his proposal, not an agreement. He also wants the next round of talks in Abu Dhabi after the New Year. We've seen no confirmed date.
+
+The hopeful reading is that a string of truces builds momentum toward peace. Here's the skeptical one. Three short windows, with fighting allowed in between, are also a cheap way for both sides to manage Washington. Two things would change our mind. One is a ceasefire without gaps. The other is a firm date for talks. So far there's neither.
+
+Meanwhile, the economic pressure isn't pausing. Last week the European Union extended its sanctions on Russia to the end of 2029. And on January 1st, its ban on Russian liquefied natural gas extends to existing long-term contracts. That date falls inside Russia's second truce window.
+
+For European gas, we think those two forces pull in opposite directions. A truce that holds could ease the war-risk premium. The ban closes a legal route for Russian supply in the same week. We don't have price data showing which one is winning. So what: treat the truce as a pause, not a settlement, and don't price in relief for Russian energy because the guns go quiet for two days.
+
+Put the two stories together. PJM's price held, and the shortage behind it more than doubled. The front line may hold for a few days, while the sanctions behind it stay in place for years. In both cases, the calm number is the least informative one.
+
+Three things to watch. First, whether federal regulators approve PJM's backstop auction, and whether PJM makes it bigger. Second, whether the first truce window holds through December 26th. Third, January 1st, when Europe's gas ban widens. Nine days later, on January 10th, Beijing's pause on its broader rare-earth controls runs out.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.
