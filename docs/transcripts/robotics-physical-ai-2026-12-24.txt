@@ -1,0 +1,51 @@
+Good morning. It's Thursday, December 24th, and this is your Cautious Optimism briefing on robotics and physical AI.
+
+Figure AI says it now has 400 robots washing dishes around the clock, and the point is not clean dishes. The point is experience, which has become something robot makers pay for. We can see what Figure is buying. We cannot yet see the return.
+
+Yesterday we said we had found no fresh, checkable evidence of a general-purpose robot brain moving from benchmark to fielded system. Figure's newest project is a serious attempt to produce that evidence. It is not that evidence yet.
+
+The project is a facility called The Loop, announced on December 22nd. By Figure's own description, it is the largest of its kind for real-world reinforcement learning at fleet scale. The robots run continuously on one household job, washing dishes and loading the dishwasher. Every five minutes, the whole fleet uploads its experience to the same place, failures as well as successes. This is a research facility, not a deployment. Nobody is reported to be paying for those dishes.
+
+Do the arithmetic on what Figure is buying. Four hundred robots, running twenty-four hours a day, gives at most 9,600 robot-hours a day. That is our ceiling, not Figure's number. Real uptime will be lower, and Figure has not disclosed it.
+
+For scale, take Agility, which makes the Digit humanoid. Agility says its next model was trained on 65,000 hours of real-world operational data. At its theoretical ceiling, Figure's fleet would pass that total in about a week. The two are not like for like, because an hour at the same sink is not the same as an hour of varied work. But it shows why this approach is attractive. Volume stops being the obvious constraint.
+
+The more important design choice is the pooling of failures. A robot that learns only by imitating demonstrations mostly sees the job done properly. It gets little practice at what to do when a plate slips. Reinforcement learning can use the slipped plate. When one robot fails, the lesson can inform the model behind all of them. That makes The Loop a credible approach to the data bottleneck. It does not show that the bottleneck is solved.
+
+Now the skeptical turn. Figure's announcement gives no success rate and no improvement curve. It says nothing about how often a human has to step in or reset a station. It also gives no cost and no location. On whether the skill travels, Figure's wording is conditional. It says that if it finds the right recipe for 400 robots in one building, quote, "it may also be the right recipe for 400 robots in 400 homes." That is a hope, not a finding. Figure itself calls The Loop "the first step."
+
+The single task cuts both ways. Repetition is how a robot gets from doing something once to doing it reliably ten thousand times. That is the hard part of this industry, and dishes are a fair test of it. But practice at one kind of station may simply produce an excellent dishwashing policy. It would not tell us how the robot handles a different kitchen, let alone a different job.
+
+There is a useful yardstick for what better disclosure looks like. A recent preprint on arXiv studied robots that learn from pooled fleet experience. On a phone-packaging task, learning with 96 robots raised the success rate from about 79 percent to about 98 percent. The authors then tested the resulting policies on robots that had been kept out of the training data. Success there was still above 93 percent.
+
+That result helps Figure's case, because it suggests pooled practice can work, and Figure's fleet is about four times larger. But it is a different group, a different task, and a preprint. It also shows transfer to new robots, which is not the same as transfer to new homes. The takeaway is that this kind of learning can be measured and published. Figure has so far published the size of the effort, and not the score.
+
+Three disclosures would change our mind. The first is a success rate tracked over time. The second is the number of human interventions or resets per hour. The third is performance in a kitchen, or on a task, the robots have never seen.
+
+That missing score matters for the economics too. A fleet that practices is a cost line. Figure has disclosed no revenue against it. So The Loop lengthens the payback question for humanoids, and does not answer it. The intervention rate is the number to watch, because a robot that needs regular rescue has not displaced much labor.
+
+There is a competitive consequence, and this is our inference. If real-world practice becomes the scarce input, the advantage tilts toward companies that can afford to keep hundreds of robots away from paid work. Smaller teams could have the better algorithm and still lose on access to experience.
+
+The rival bet puts the money somewhere else. Physical Intelligence, valued at $20.6 billion in this month's funding round, is building a model that is not tied to one robot body. Figure is spending on a fleet of its own machines, practicing one job. We have not found an independently graded result from either company. So investors cannot yet say which dollar buys more capability.
+
+Either strategy eventually needs bodies, and the rules on bodies are about to change. China's export-licensing regime for legged robots and their high-torque joints takes effect on December 29th, five days from now.
+
+Start with what is unsettled, which is whether a complete humanoid needs a license. The secondary accounts we have do not agree. One describes a weight threshold, so heavier machines are covered and lighter ones may not be. Another points to an exemption for robots that walk on two legs. That disagreement is only about the finished machine. The reported rules for joints and for software are clearer, and they work differently.
+
+Take the joints first. The test is cumulative. As reported by Humanoids Daily, a joint module must exceed 200 newton-meters of peak torque. It must also exceed 100 newton-meters per kilogram of torque density. And it must be, quote, "specially designed for a controlled robot." That last phrase may matter more than the numbers. A powerful joint built for some other machine would not automatically need a license. So the headline reading, that China has cut off humanoid actuators, goes further than the reported text.
+
+Software is a separate set of controls, and a broader one. It is reported to cover all types of legged robots, two-legged ones included. So even if a finished humanoid turns out to be exempt as hardware, the software and technology behind it would not be. The know-how may be more exposed than the machine. Our inference is that Chinese makers could find it harder to share models and tools with overseas customers, even when the hardware itself is out of scope.
+
+Two cautions apply here. This is a licensing requirement, not a ban. And we are relying on secondary reporting, and have not read the notice itself. For now, the practical point is that anyone building with Chinese partners should check the software terms as carefully as the parts list.
+
+Meanwhile, one Chinese lab is making a different choice about the body itself. Last Saturday, Beijing's X-Humanoid unveiled TianYi 3.0, along with three new embodied-AI models. Pandaily reports that it is a wheeled humanoid, aimed at industrial work. The launch calls it a mass-production machine. That is a description, not evidence of units shipped.
+
+Set it beside Figure and you see two ways to shrink the problem. Figure keeps the humanoid and narrows the task. X-Humanoid narrows the body, giving up legs, which looks like a way to reach industrial work sooner. Both are signs that full generality is still too hard to sell today.
+
+So, pulling the threads together. What is genuinely scaling is the infrastructure for training robots. What is still missing is proof that the training generalizes. Two questions matter most. Does practice transfer beyond the station where it happened? And what does it cost, once you count every robot that is not doing paid work?
+
+Two catalysts are close. China's export rule starts on December 29th, and the first licensing decisions will show how strictly it is read. Then comes CES in early January, where Agility is due to show Digit 5, the model trained on those 65,000 hours. Watch whether Agility publishes a success rate or an intervention rate, and not just training hours. That would set a standard Figure has not yet met.
+
+And here is what would prove our skepticism wrong. Figure publishes a success curve, and it holds up in homes its robots have never seen.
+
+That's the briefing for today. Stay cautiously optimistic.

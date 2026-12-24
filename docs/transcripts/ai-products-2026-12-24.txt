@@ -1,0 +1,53 @@
+Good morning, it's Thursday, December 24th, and this is your Cautious Optimism briefing on AI products. A disclosure up front: today's lead is a release from Anthropic, which makes the model behind this show. We're holding it to the same scrutiny as any other vendor.
+
+Here's the thesis. As agents run longer with less supervision, the controls that matter sit outside the prompt. Today's news has three of them. One is a setting a developer has to choose. One is a rule engine an agent can't argue with. And one is an approval that now fits on a phone.
+
+Start with the setting. On Monday, Anthropic shipped Claude Opus 5.6 and Claude Sonnet 5.6. For anyone building on these models, the news isn't the launch. It's what Sonnet now does when you say nothing. What follows is about upgrading safely, not about whether the new models are better.
+
+Sonnet has an effort level, which controls how much the model thinks before it answers. On Sonnet 5.5, a team that never touched that setting ran at high effort. On Sonnet 5.6, the same team, doing nothing differently, runs at medium effort. And thinking can no longer be switched off at all. Anthropic's release notes tell developers who relied on the old default to test several levels and set one explicitly. That's the vendor saying, in effect, that this choice now belongs to you.
+
+The upgrade can also break working code. Losing the off switch is one of the two biggest changes in Anthropic's migration guide. The other is that edits to earlier turns in a conversation now return errors by default. So an application that turns thinking off, or rewrites its own history to save space, needs attention before it moves.
+
+Opus 5.6, the sibling built for long-running agents, has a different catch. Its guide says existing thinking settings carry over from Opus 5.5. But it requires thirty-day data retention, unless your organization is eligible for zero retention. On Anthropic's own API, a request that doesn't meet that requirement is rejected. For a bank or a hospital, that's a question for legal before it's a question for engineering.
+
+So what does the new Sonnet default cost you? The list price is unchanged, at two dollars per million input tokens and ten dollars per million output tokens. But list price doesn't settle it.
+
+The easy story is that always-on thinking makes everything more expensive. Resist it. Anthropic's documentation does say thinking tokens are billed as output, even when you never see the text. It also says the way to spend fewer is to lower the effort level. And Sonnet's default effort just went down.
+
+So the effect cuts both ways. Teams that relied on the old high default may spend less, and may get weaker answers. Teams that ran with thinking off may spend more. We found no measurement of either effect, from Anthropic or anyone else.
+
+The practical move is to pin an effort level, then rerun your own workload before you switch. Our inference is that model upgrades are becoming change-management events. A software company building on Claude can't just swap the model name and ship.
+
+There's a useful contrast with Tuesday's briefing. We covered ChatGPT deciding for itself when a request deserves harder thinking. Here the vendor has also moved the starting point. But the developer can see the setting and override it. So the takeaway on Sonnet: the default is a product decision, and if you don't make it, Anthropic makes it for you.
+
+One smaller addition points to our next story. Anthropic has a beta feature called thinking titles, for Claude 4 and later models. These are short status lines that tell your users what Claude is working on while it thinks. That's helpful for anyone building a copilot, because people can see progress. But seeing what an agent is doing isn't the same as limiting what it can do.
+
+Limiting it is the job of AWS Greenlight. A timing note first. AWS announced Greenlight on December 1st, and this desk is only now getting to it. It earns the time because it changes where the check happens.
+
+With Greenlight, a team writes a rule for an agent in plain English. AWS's illustration is that refunds over two hundred dollars require approval. Greenlight turns that sentence into a deterministic rule. An enforcement engine, sitting outside the agent, then checks every action against it. If the agent tries to issue a refund one dollar over the limit, the engine can block it.
+
+That's a different kind of control from a prompt. A prompt is an instruction, and a model can misread it or be talked out of it. In Greenlight, the agent still chooses its own plan. But each action gets tested against a rule the agent doesn't control.
+
+Last week we tracked approval steps showing up in one agent product after another, each built into the vendor's own software. Greenlight pulls the check out into a separate layer. AWS says developers can reach it through Kiro, its own coding tool, and also through Claude Code and Codex.
+
+If that works across tools, companies could buy agent governance separately from the agent. That would weaken any vendor whose only guardrail is the prompt. This is our inference, and there's no adoption evidence behind it yet.
+
+Now the limit. The engine only enforces rules somebody wrote. It can stop a refund over the line. It can't object to a bad refund just under it, if no rule describes the problem. And a badly translated rule will be enforced just as faithfully as a good one.
+
+So the hard work moves from prompting to specification. That's our reading of the mechanism, not an AWS admission. It also changes who does the work. Writing an enforceable refund policy is a job for compliance and operations staff as much as for engineers. We'd expect consulting firms to see an opening there.
+
+As for status, Greenlight is a preview. AWS has announced no pricing, no regions, and no general availability date. So the takeaway: the design is right for high-stakes work, but we found no outside evidence of it holding up in production.
+
+Some actions will still need a person, whatever the rules say. And that approval is moving too. On December 22nd, Cognition brought Devin, its autonomous coding agent, to the iPhone and iPad.
+
+This comes from press coverage. We didn't find a post from Cognition itself. According to those reports, you can start a coding task from your phone, get a notification, and then review and merge the pull request. Devin keeps working in the cloud after you close the app.
+
+Convenience has a price. Dataconomy reports that Devin Pro costs $25.99 a month inside the app, against $20 on the web. The top Max plan carries the same markup, about thirty percent. Our guess is that the gap covers Apple's commission. Either way, buy it on the website.
+
+The bigger issue is the habit this encourages. The agent works on its own, and a person approves at a checkpoint, perhaps on a train. A small screen makes approving easier. It doesn't make reviewing better. The risk is approved code that nobody read closely. There's no usage or defect data yet, so that's a concern, not a finding. But a team adopting this should decide which changes are safe to merge from a phone, and which have to wait for a desk.
+
+Put the three together. The setting, the rule, and the approval are separate jobs, and they belong to different people. The effort setting belongs to whoever answers for cost and quality. The rule belongs to whoever owns the policy. The approval belongs to whoever is accountable for what ships. A company deploying agents needs a name next to each one. None of these products will supply it.
+
+Three things to watch. First, whether anyone publishes a measured cost or quality effect from Sonnet 5.6's new default. Second, whether AWS puts a price and an availability date on Greenlight. Third, whether a named customer reports results from running Greenlight in production.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.

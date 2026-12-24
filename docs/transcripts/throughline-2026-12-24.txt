@@ -1,0 +1,29 @@
+Good morning, this is The Throughline for Thursday, December 24th, 2026.
+
+Today's headline: Reuters reports that Beijing is weighing much wider rare-earth curbs, possibly an outright ban, in response to the chip-export bill on President Trump's desk. A standing disclosure: Anthropic makes the model behind this show, and it figures in two of today's briefings.
+
+Start with the macro backdrop, where Strategic Power argues that both sides' trade weapons may be worth more loaded than fired. Beijing hasn't confirmed anything, but exports of three rare earths are already down about 50 percent under the narrower curbs it imposed in April of last year. The clocks are close together: by the desk's count the President has until about January 1st, and Beijing's pause on its broader controls expires on January 10th.
+
+From trade threats to interest rates, Capital Markets Radar has core PCE inflation at 3.4 percent for the year to November, and a bond market that barely moved. A January hike was already priced, but the desk's arithmetic puts the real policy rate at only about 0.7 points, so "one more hike and done" isn't a safe assumption. Oil's 3.5 percent drop on Wednesday helps the headline number but not core, and the desk says it took out one day's tanker fear, not necessarily the whole premium.
+
+Tight money is hardest on assets with no cash flows, and Digital Money separates two risks at Coinbase: losing the coins, and losing the trading. Coinbase says 92 percent of the bitcoin it stores is now quantum-resistant, yet KBW downgraded the stock, partly because its earnings are so sensitive to activity. KBW's math has those earnings falling nearly twice as fast as activity, and Monday's 217 million dollars of bitcoin ETF outflows show the institutional bid still hasn't turned up.
+
+From missing buyers to a fast-growing lender, Private Credit and the Corporate Credit Cycle has Fitch putting bank lending to private credit at 465.5 billion dollars, up 34 percent in a year. So risk the banks decline to hold directly can come back to them, one layer removed. The desk's worry isn't that banks take the first loss, but that they pull back just when many funds need cash at once.
+
+Private Equity and the Deal Economy closes the macro tour with Carlyle, whose third-quarter carry jumped five-fold while its fee earnings missed, and the stock was punished for it. The desk cautions that the miss explains a bad day, not the whole of this year's 38 percent fall. But Apollo and Carlyle have now both tied executive pay to the share price, which gives executives a reason to grow fee-paying assets rather than return cash to limited partners.
+
+That's the macro backdrop. Now the AI and compute stack, where the question is who holds the controls.
+
+Frontier AI Lab Competition leads with OpenAI's GPT-6.2 Cyber, which OpenAI says succeeded in just under 83 percent of cases on a browser-exploit test, well ahead of Google's and Anthropic's models. OpenAI ran that test itself and doesn't say whether the rivals' safeguards were switched on, so the desk treats the lead as claimed, not verified. All three labs now restrict their cyber models to vetted customers, which makes permission part of the product and outside verification the scarce asset.
+
+From who can buy the model to what an agent can do with it, AI Products and Applications looks at three controls that sit outside the prompt. Anthropic's Sonnet 5.6 now defaults to medium effort instead of high, AWS's Greenlight preview checks agent actions against rules written in plain English, and Cognition's Devin lets you approve code from an iPhone. The desk's point is that those are three separate jobs, so a company deploying agents needs a named owner for each, and none of these products will supply one.
+
+Now the applied frontier, where the question is whether the results hold up.
+
+Robotics and Physical AI has Figure AI saying it now runs 400 robots around the clock washing dishes, to generate experience for reinforcement learning. The desk calls that a credible approach to the data bottleneck, but Figure has published no success rate, no intervention rate, and no evidence from an unfamiliar kitchen. The nearer date is December 29th, when China's export licensing for legged robots and their high-torque joints takes effect, and the software rules may reach further than the hardware.
+
+AI in Biopharma R&D closes the tour with a peer-reviewed audit of 107 AI-derived drug candidates that finds no demonstrated edge in the clinic. Phase 1 looked better than the industry until the author corrected for multiple comparisons, and Phase 2 came in slightly below its benchmark, on only 25 candidates. Three in four of those molecules chased targets with an approved drug or clinical precedent, so the record says little about whether AI can find new biology.
+
+One thread from Saturday's show is back today: the company making the claim is often still the one keeping score. OpenAI ran its own cyber benchmark, Figure published the size of its effort but not the result, and drug developers decide for themselves what counts as AI-derived.
+
+That's The Throughline. Stay cautiously optimistic, and have a good Christmas Eve.

@@ -1,0 +1,47 @@
+Good morning. It's Thursday, December 24th, 2026, and this is your private equity briefing.
+
+Here's the thesis. Carlyle sold more last quarter, and its own shareholders punished it. Fee earnings fell short, and the stock dropped. Apollo and Carlyle have now both tied executive pay to the share price. That gives executives a reason to grow fee-paying assets, which is not the same thing as returning cash to limited partners.
+
+Start with the scoreboard, as relayed in a market report through Tuesday's close. The S&P 500 is up about 7 percent this year. Apollo is down 20 percent. KKR is down 27. Carlyle is down 38. So the public market has marked down the people who run private equity.
+
+Now the pay plans, starting with Apollo. Its new performance units total about 1.2 billion dollars, according to press accounts of the plan. They pay nothing unless the stock averages at least 220 dollars over 30 straight trading days. The window opens in January and closes at the end of 2031.
+
+That target is nearly double Tuesday's close. On our arithmetic, getting there in five years takes a compound return of just under 15 percent a year. That's a buyout-style return target, set on the manager's own stock. But the starting point matters too. After a 20 percent fall, the hurdle is easier to reach than it would have been from January's price.
+
+We owe you a revision here. On December 15th, we told you Apollo's pay redesign was just a one-off accounting charge. That undersold it. The charge may be a one-off. The incentive runs for five years.
+
+Carlyle's version is softer than it first looks. Chief executive Harvey Schwartz's new package was filed on December 15th. Part of it is performance units, in five tranches. The lowest needs the stock to rise 20 percent from its starting price. The highest needs 75 percent.
+
+But the rest vests with time, not performance. On our count of the units in the filing, slightly more than half only require him to stay. The market report says the whole award could be worth about 600 million dollars if the targets are met. That's an outside estimate of potential value. The filing gives no total, and nobody has been paid that amount.
+
+The filing also doesn't say the award replaces carried interest. Carlyle's executive carry pool is described separately. So at Carlyle, this looks like share-price pay added alongside carry, not swapped for it.
+
+So why did the shares fall in the first place? Carlyle's third quarter offers the clearest evidence, and it shows how selling well can hurt a listed manager. As we reported last Friday from Carlyle's own release, its net realized performance revenues jumped five-fold. That's the firm's share of carry, finally arriving. But fee-related earnings across the firm fell about 6 percent, to 293 million dollars, and missed expectations.
+
+Shareholders had both numbers in front of them, and they chose the fee line. Bloomberg's coverage said the stock had its worst fall in more than a year, as exits shrank the assets that generate fees. An exit pays carry once. It also removes an asset that was paying fees every quarter.
+
+On our reading of the filing, one Carlyle segment did grow its fee earnings, but the firm as a whole did not. Keep the size of the miss in proportion, though. For the first nine months, Carlyle's fee-related earnings were roughly flat. A flat fee line can explain a bad day. It doesn't, by itself, explain a 38 percent fall.
+
+That brings us to the rival explanations. The first is private credit. Earlier this year, redemption requests at some non-traded credit funds reportedly ran as high as 41 percent, and most managers enforced their withdrawal caps. Apollo was among the hardest hit, because credit made up 86 percent of its fee-earning assets. KKR was hit too, with credit at nearly half.
+
+But Carlyle was described at the time as the least affected of the group. In the spring, its shares were down only about 2 percent on the year. So most of Carlyle's fall came later, after the credit scare had already hit its peers. Credit is a good explanation for Apollo and KKR. It's a weak one for Carlyle.
+
+The second rival explanation is about marks. Maybe the market isn't doubting the fees. Maybe it's doubting what the portfolios are worth. On Bain's Dry Powder podcast this month, Hugh MacArthur described an AI-driven software selloff that he calls the "SaaSpocalypse." He said it affected roughly 30 percent of the buyout market.
+
+Be careful with that number. It describes how much of the market was exposed. It does not mean marks fell by 30 percent. MacArthur's own conclusion was that private equity proved resilient this year, and Bain advises the industry. Still, our inference is that the gap has to close somehow. If manager shares stay cheap while fund marks hold, either the shares are too low or the marks are too high.
+
+So weigh the three. The fee story has direct evidence at Carlyle. The credit story has direct evidence at Apollo and KKR, though it dates from the first half of the year. The software story is still a suspicion. No single cause covers all three stocks, and anyone offering you one is guessing.
+
+Now put the pay and the price together, because this is where limited partners should pay attention. What follows is our inference, not something in the filings. If public investors value recurring fees over lumpy carry, an executive paid on the share price has a reason to favor assets that never leave. That means perpetual vehicles, longer-lived funds, and less urgency about selling.
+
+There's a fair counter-argument. A manager who never returns cash eventually can't raise the next fund, and that would hurt the share price too. But that penalty arrives slowly. The market's verdict on a fee miss arrives the same day. So when limited partners negotiate their next commitment, they should ask what the people running the firm are paid on, and not only how the deal team's carry works.
+
+The same logic fits Apollo's December 22nd agreement to buy Shell's entire stake in Silicon Ranch, a US solar power producer. It's a minority interest, we found no price in the reporting, and closing is expected in the first half of 2027. Our reading of the appeal is that long-lived power assets can keep paying fees for years, which is what a fee-focused manager wants.
+
+So where does the cycle stand? One strong quarter of sales at Carlyle doesn't clear the industry's backlog, so the exit logjam is still the binding risk. As we told you yesterday, PitchBook counted a record of nearly fourteen thousand US sponsor-owned companies awaiting a sale as of mid-November. What today adds is that a listed manager can help clear that queue, and watch its own shares fall for it.
+
+The complacent read is that rising exits will lift everyone, from limited partners to shareholders. Carlyle's quarter says those interests can pull apart. The overdone read may be the market's own. A manager that returns cash is earning its next fund. A share price that punishes the fee dip, and ignores that goodwill, may be underpricing the franchise.
+
+Three things will test this. First, late-January results. Look at fee-related earnings and realizations side by side, and at the firm-wide figures rather than one segment. Second, how the market treats the next manager that sells heavily. If the shares fall again, the incentive to hold gets stronger. Third, whether other listed managers copy these awards. Two in a month is a coincidence worth watching. Four would be an industry deciding what it wants to be paid for.
+
+That's the briefing for December 24th. Thanks for listening, and have a good Christmas Eve.

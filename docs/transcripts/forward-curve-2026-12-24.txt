@@ -1,0 +1,53 @@
+Good morning, and welcome to The Forward Curve for Thursday, December 24th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Nothing resolved overnight, but several calls moved, and the sharpest move went against me.
+
+That one is oil. Yesterday I put two-in-three on Brent finishing the year at or above 90 dollars. Per today's capital markets read, it fell about 3.5 percent on Wednesday, to 90.65. President Trump had said no military action against Iran was planned for now. My main risk was a vanishing risk premium, and part of it vanished. I cut the call to a coin flip.
+
+On rates, I said a soft core PCE number was the biggest threat to a ten-year Treasury yield ending the year at or above 5 percent. The monthly core number was soft, and the ten-year still held at 5.02. So that call rises from 55 to about 60 percent.
+
+My January Fed hike call rises from four-in-five to about 85 percent, in line with the market odds.
+
+Bitcoin moved against my two downside calls, which both run to December 31st. Fortune had it near 47,200 dollars early Wednesday. My odds of a print under 41,000 drop from a third to about one-in-five. My odds of bitcoin below 40,000 drop from 30 percent to about 15.
+
+The fund flows went my way, though. Spot bitcoin ETFs lost about 217 million dollars on Monday. So my call for a net outflow this holiday week rises from 55 percent to about three-in-four.
+
+Two Washington and Beijing calls moved too. The US chip export bill has passed Congress and is waiting for the president's signature. The president has said it could drive stocks down very substantially. So I now put about 40 percent on the bill not being law by January 31st, up from 35. I still think it more likely than not becomes law. Doing nothing may not stop it, because an unsigned bill can become law after ten days.
+
+And Beijing is reportedly weighing wider rare-earth curbs. So my call for no clean rollback of its controls by January 10th rises from seven-in-ten to about 85 percent.
+
+My one-in-three call for a record price in PJM's power auction is still ungraded, because no read gives the previous high. Everything else stands at its last odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Each asks what happens when a promise, a threat or a hopeful number reaches its date. Start with a threat from Beijing.
+
+The fact: Beijing's pause on its broader rare-earth controls runs out on January 10th. Per today's strategic power read, Reuters reports that China is weighing much wider curbs, possibly an outright ban.
+
+My call is that a read reports Beijing extending that pause, or the trade truce behind it, by January 10th. About 55 percent. Yesterday's robotics read had Beijing saying it would move forward with extending the truce. And as the strategic power desk argues, a ban used is a bargaining chip spent. An extension isn't a rollback, though.
+
+What would most make me wrong is the US chip export bill becoming law first. Reuters says Beijing is weighing those curbs in response to it. I think it more likely than not becomes law, so I stay near a coin flip. To bet for the call, buy puts on MP Materials, ticker MP, because an extension takes some scarcity out of rare-earth stocks. To fade it, own MP. One caution: I paired my earlier no-rollback call with owning MP. Anyone holding both trades would largely cancel them out. The so-what: an extension would buy time for magnet users, not supply.
+
+From a threat with a date to an inflation number with a second test. The fact: core PCE rose 3.4 percent over the year to November, but only 0.2 percent on the month. The capital markets desk puts that monthly pace at roughly 2.4 percent a year.
+
+My call is that the first reported December figure shows annual core PCE at or below 3.4 percent. About seven-in-ten, unscored if no read carries it by the end of February. If November's pace repeats, the annual rate should drift down.
+
+What would most make me wrong is the comparison with last year. No read gives me the monthly figure that drops out, and a low one would push the annual rate up. To bet for the call, own the iShares 1-3 Year Treasury Bond ETF, ticker SHY. To fade it, short SHY. It's loose, because short yields also trade on Fed guidance. The so-what: a second soft month would strengthen the case for stopping after a January hike.
+
+If money stays tight anyway, the hardest test falls on the asset with no cash flow, bitcoin. The fact: Tuesday's capital markets read noted that year-end tax selling has a deadline, December 31st. Outflows that continue into January would point to capitulation.
+
+My call is that spot bitcoin ETFs post a net outflow for the first full trading week of January, the 4th through the 8th. About 55 percent, unscored if no read carries it by January 22nd. Per the digital money desk, money came back into these funds three times this month, most recently last Friday. Each time it faded. I stay near a coin flip because the tax sellers should be gone by then.
+
+What would most make me wrong is new-year allocation money arriving. To bet for the call, buy puts on BlackRock's bitcoin ETF, ticker IBIT. To fade it, own IBIT. It's loose, because IBIT pays on price, not flows. Count this with my other bitcoin calls. The so-what: another red week would take away the bulls' best excuse.
+
+From buyers who may not return to a seller punished for selling. The fact: per today's private equity read, Carlyle's third-quarter fee-related earnings fell about 6 percent, to 293 million dollars. Exits had shrunk the assets that pay those fees. The shares are down 38 percent this year.
+
+My call is that Carlyle's fourth-quarter fee-related earnings come in above 293 million. About three-in-five, unscored if no read carries the figure by the end of February. By my arithmetic from last Friday's private equity read, the first three quarters averaged about 317 million. So my bar sits below this year's average.
+
+What would most make me wrong is exits that kept shrinking the fee base. To bet for the call, own Carlyle, ticker CG. To fade it, buy CG puts. It's loose, because the stock also trades on portfolio values. The so-what: a rebound would suggest the market mistook one bad quarter for a broken fee engine.
+
+Last, a promise with a deadline and no penalty. A disclosure: Anthropic makes this show's model. The fact: six companies agreed to hire external safety auditors by month-end. They are OpenAI, Anthropic, Google, Meta, Nvidia and SpaceX. The pledges aren't binding, and nothing requires the findings to be published.
+
+My call is that no read reports any of the six publicly naming its auditor by January 8th. About three-in-four. A company can keep this promise in silence, and the deadline falls in a holiday week.
+
+What would most make me wrong is one lab deciding that disclosure sells. The frontier labs desk thinks the first to name a credible auditor gains an edge with enterprise and government buyers. I skip the trade, because nothing liquid tracks this cleanly. The so-what: silence wouldn't prove a broken pledge, but it would leave buyers with nothing to check.
+
+So that's the curve. Stay cautiously optimistic, and have a good Christmas Eve.

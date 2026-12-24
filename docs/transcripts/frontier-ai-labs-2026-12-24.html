@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier AI Lab Competition — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>Frontier AI Lab Competition</h1>
+    <p class="date">Transcript · December 24, 2026</p>
+    <p>Good morning, it's Thursday, December 24th, and this is your Cautious Optimism briefing on the frontier AI labs. One disclosure before we start. Anthropic makes the model behind this show, and it comes up in almost every part of today's story.</p>
+    <p>Here's the thesis. Dangerous capability is becoming a product sold by permission. The labs selling it write the permission rules, and they mostly grade their own results. So the scarce asset now is outside verification that a buyer can believe.</p>
+    <p>Start with a correction. Yesterday we said OpenAI had no fresh competitive move in the evidence. It did, and we missed it. On December 21st, OpenAI announced GPT-6.2 Cyber.</p>
+    <p>OpenAI calls it "our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches." So one model breaks in, fixes the hole, and then attacks its own fix. That's valuable to a defender. In the wrong hands, the first step alone is a weapon.</p>
+    <p>That's why the restriction is part of the product. OpenAI says the model is going to "select customers, including through Amazon Bedrock." It hasn't disclosed a price, and it says little about how customers are vetted. It also says it added controls to block high-risk activity "even for approved users." Read that carefully. OpenAI is telling you that vetting the customer isn't enough by itself.</p>
+    <p>Now the benchmark, where skepticism earns its keep. The test asks whether a model can use a known vulnerability to run its own code inside part of the Chrome browser. OpenAI says its model succeeded in just under 83 percent of cases.</p>
+    <p>It puts Google's Gemini Titanium at 63.5 percent, and Anthropic's Mythos at 36.5. That's a wide gap, but the seller ran the test. OpenAI doesn't say how many tasks were involved. It also doesn't say whether the rival models had their own safeguards switched on. If they did, part of that gap could be refusals rather than skill.</p>
+    <p>The task is narrow, too. Exploiting a known browser flaw isn't the same as beating a defended production system. We've found no independent replication. So the takeaway is that OpenAI has claimed the lead in cyber, and buyers should test that claim themselves.</p>
+    <p>It's tempting to say OpenAI has also invented a new way to sell. It hasn't. Anthropic runs its own vetted program for its cyber-capable Mythos model, with three access tiers. Anthropic says it "will verify all applicants and request proof of the required security controls." One tier is closed to individual researchers altogether.</p>
+    <p>Google got there before OpenAI as well. Five days earlier, it introduced Gemini Titanium. CyberScoop reports that access is restricted to vetted users, such as critical-infrastructure operators. So in cyber, approving the customer is now the shared design at all three labs. The contest moves to whose vetting is faster, broader and more trusted.</p>
+    <p>Here's what that could mean commercially, and this is our inference. On Tuesday we covered paid early access to unreleased models. Vetted cyber access is a second way to charge for scarcity. If it works, other sensitive capabilities, such as biology, could be sold the same way. The frontier would split into a public tier that commoditizes and a permissioned tier that holds its price.</p>
+    <p>The cloud vendors could do well out of that. If restricted models reach customers through platforms like Bedrock, Amazon has a role in the permissioned tier. That role could survive a change in which lab's model leads.</p>
+    <p>Approving the customer isn't the only place to put the gate, though. Outside the cyber products, the labs are trying two others.</p>
+    <p>The first is the request. On Anthropic's general-purpose Opus 5.6, biology requests that get blocked are redirected to an older model. It doesn't matter much who's asking. What matters is what they asked for.</p>
+    <p>The second is the action. Yesterday we covered Google's oversight layer for AI agents. The new detail is how rarely it gets in the way. Google says it let "nearly 99%" of actions across its own live internal workflows pass uninterrupted. But that measures friction, not safety. It doesn't tell you whether the blocked actions were dangerous, or whether dangerous ones got through. Google itself calls this "an early assessment."</p>
+    <p>Each gate fails in its own way. A vetted customer can misuse access. A request filter can block legitimate work. An action check can miss the attack it was built to catch.</p>
+    <p>For buyers, the second failure may bite first. Our inference is that a biotech firm that keeps hitting a request filter has a reason to look for a vendor that approves the customer instead. The takeaway is that where a lab puts the gate is becoming a sales decision as well as a safety one.</p>
+    <p>But every one of those gates is run by the lab that built it. So who checks the gatekeepers?</p>
+    <p>The nearest thing to an answer comes due in one week. On December 3rd, six companies agreed to form internal safety teams and hire external auditors by the end of this month. They are OpenAI, Anthropic, Google, Meta, Nvidia and SpaceX. They also said they'd aim for board reviews by the end of January.</p>
+    <p>Now look at what's missing. As The Next Web reports, "The pledges are not binding." There are no penalties, and nothing requires the audit findings to be made public. So a company could hire an auditor, keep its word, and never tell anyone what the auditor found.</p>
+    <p>That matters because we've just seen how hard self-enforcement is. Yesterday we reported on Anthropic's pilot, a two-week wait before using a new model on its own capabilities research. In Anthropic's words, "We can't yet enforce this rule reliably." We only know that because Anthropic chose to publish it.</p>
+    <p>There is a kinder reading. Even a private audit can put a problem in front of a board, and boards can act. But outsiders would have to take that on trust.</p>
+    <p>So here's our inference. With no duty to disclose, disclosure becomes a way to stand out. The first company to name a credible auditor, or publish real findings, gains an edge with enterprise and government buyers. The takeaway is that hiring an auditor is a start, and showing the work is what counts.</p>
+    <p>Auditors may never publish. But one of these labs now faces a judge that reports every trading day.</p>
+    <p>Anthropic joined the Nasdaq-100 on Monday. JPMorgan had estimated that index funds could need to buy around 19 billion dollars of its shares. Over the weekend, we described that kind of passive ownership as a partial cushion for the stock. Then the shares fell on the very first day. Reports differ on how far, so we won't give you a number.</p>
+    <p>Our framing was too simple. The addition was announced on December 3rd, so everyone could see that buyer coming. The stock had jumped 13 percent to a record close on the Friday before. Our inference is that much of the index buying was priced in before it arrived.</p>
+    <p>Don't read the drop as a verdict on Anthropic, either. One day can't separate index mechanics from profit-taking or a weak market. And at that Friday record, the stock was up 87 percent from its November offering price. Press reports put its value above two trillion dollars. We don't have reliable prices since Monday.</p>
+    <p>The lasting change is exposure. Once the index funds have finished buying, Anthropic's price should depend more on its results. OpenAI is still private, so it doesn't face that daily test in the same form. The takeaway is that index inclusion brings in owners, but it doesn't guarantee support.</p>
+    <p>So, the scoreboard. On cyber capability, OpenAI claims the lead, unverified. On distribution, Amazon gains a foothold in restricted models. On safety posture, there are three kinds of gate and thin outside evidence for any of them. Google's agent layer has one outside test behind it, which we covered yesterday. On governance, all six companies are still pending. And in capital markets, Anthropic has the public currency, along with the public scrutiny.</p>
+    <p>Three things to watch. First, an independent test of GPT-6.2 Cyber against its rivals. Second, which of the six companies publicly names an auditor by December 31st. Third, how Anthropic trades once the index buying is done.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.</p>
+  </main>
+</body>
+</html>
