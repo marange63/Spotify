@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robotics &amp; Physical AI — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>Robotics &amp; Physical AI</h1>
+    <p class="date">Transcript · December 25, 2026</p>
+    <p>Good morning, and happy holidays. It's Friday, December 25th, and this is your Cautious Optimism briefing on robotics and physical AI.</p>
+    <p>Nvidia says its newest robot model can pick up an unfamiliar task from five demonstrations, and then succeed 95 percent of the time. That cuts against something we argued yesterday. We said real-world practice might be becoming the scarce input in robotics. If five demonstrations are enough, raw experience is a weaker moat than we suggested.</p>
+    <p>We think that is half right. Getting a skill started looks like it is becoming cheap. Making that skill dependable does not. Today we follow that gap from a benchmark, to a public road, to a price tag.</p>
+    <p>Start with the benchmark. The model is called GR00T 2. On December 18th we told you it had no quoted performance figures, so we made no capability claim. Now we have figures. Nvidia unveiled the model at the CoRL robotics conference, so this is not an announcement from this week. But the numbers are new to this show.</p>
+    <p>The test covered 50 tasks on a two-handed robot. With no demonstrations of the task, the model averaged 40 percent success. One demonstration took that to 71 percent. Five took it to 95. That climb is the real news, because collecting demonstrations is slow and expensive.</p>
+    <p>Be careful with the word unfamiliar, though. The tasks were kept out of the training data for the robot being tested. They did appear in data from other robots, or in video of people. So this is evidence that skills can transfer from one body to another. It is not evidence that a robot can master something its model has never encountered in any form.</p>
+    <p>The foundation under those five demonstrations is also enormous. A breakdown of Nvidia's paper puts pretraining at more than 436,000 hours of recordings. More than nine-tenths of that is video of people at work. By our arithmetic, only about one hour in twenty came from people remotely operating robots. So the data burden has not disappeared. It has moved upstream, and toward human video.</p>
+    <p>Now the harder question, which is what 95 percent means on a job. Taken at face value, it is one failure in every twenty attempts, and each failure may need a person. It also compounds. Suppose a job has ten steps, and each one works 95 percent of the time. If the failures are independent, the whole job finishes cleanly only about 60 percent of the time. That is our illustration, not Nvidia's result. But it shows why the intervention rate matters more than the headline.</p>
+    <p>The 95 percent is also less precise than it sounds. Nvidia is reported to say that telling a 95 percent policy from a 99 percent one takes about 285 trials. We could not find how many trials sit behind the headline number. That matters commercially, because a 95 percent robot fails five times as often as a 99 percent robot.</p>
+    <p>There is a less flattering result in the same work. On a separate set of six longer tasks, the average was about 72 percent. And all of this is Nvidia's own testing. We found no outside group that has reproduced it. The takeaway is that fast adaptation looks like real progress, and dependable work is still unproven.</p>
+    <p>That is why yesterday's argument survives in a narrower form. Figure has its robots practicing one job, dishwashing, around the clock. We read that as a bet on removing the last failures, not on learning quickly. Five demonstrations might get a robot to a decent first version. Repetition may be what gets it to ten thousand clean cycles. Both approaches can be right, because they are aimed at different problems.</p>
+    <p>So who gains if Nvidia's model becomes widely available? What follows is our inference. Proprietary labs, such as Physical Intelligence, would find it harder to charge for a base model alone. They would have to win on reliability, integration, or deployment data. Smaller integrators could set up a new customer with a handful of demonstrations. Value would then move toward whoever will guarantee uptime.</p>
+    <p>Nvidia can afford to encourage that. It has shown a lighter version of the model running on its own Jetson Thor computer, driving a Unitree humanoid. A free model that runs on Nvidia hardware commoditizes its rivals' product and supports demand for its chips.</p>
+    <p>The catch is the license. The weights were promised for December, and the reports we have conflict. One says they were not public at announcement. Another says access is gated, under a non-commercial research license. We could not settle it from an Nvidia source. If the research-only version is right, the threat to proprietary labs is much smaller, because integrators could not build a paid service on it.</p>
+    <p>A benchmark, then, shows what a robot can do under test. To see what a reliability record looks like, go to the public road. Waymo says its cars now drive more than 7 million miles a week. Through September, it reports 84 percent fewer injury crashes than human drivers over the same distance. For crashes causing serious injury or worse, the reported reduction is 95 percent.</p>
+    <p>That is a very different 95 percent from Nvidia's. It is measured against human drivers, in traffic, with real consequences. It is still Waymo's own comparison. But general-purpose robots have nothing like it yet.</p>
+    <p>It also shows the limits of an average. The data stops in September. In November, California's regulator restricted Waymo's driverless cars on the state's freeways, citing an imminent hazard to public safety. A strong average and a dangerous rare failure can exist in the same fleet. For anyone selling robots into factories or homes, the lesson is that rare failures can decide whether you keep operating.</p>
+    <p>Reliability also has to be sold at a price, and here there is a useful marker. On December 20th, we said nobody outside Agility could calculate a payback period for its Digit 5 robot, because there was no unit price and no gross margin. XPeng has now offered both for its own humanoid, called IRON. In comments reported on December 3rd, chief executive He Xiaopeng said it will cost more than 300,000 yuan, about 44,700 dollars. He put margins near 50 percent.</p>
+    <p>By our arithmetic, that implies a cost of roughly 150,000 yuan per robot. Treat it as a target, not a price list or a result. A margin that high could mean XPeng expects little competition for a machine this capable. It could also mean that development costs are left out.</p>
+    <p>Competition is the part to question. Counterpoint Research estimates that another Chinese maker, AgiBot, shipped about 9,700 units in the first half of this year. That was 43 percent of the Chinese market. A rival with that volume could make a 50 percent margin hard to hold. But shipments are not proof of productive work, and we do not know how many of those robots are earning their keep.</p>
+    <p>The bigger gap is what the price leaves out. A buyer pays for the robot once. Supervision, servicing and downtime keep coming back. If a person has to stand by for one failure in twenty, much of the labor saving could go to paying that person. Hardware cost is finally something we can discuss. Supervision cost is still missing, and it may decide the payback.</p>
+    <p>So, pulling the threads together. Embodied AI is genuinely inflecting in how fast a robot can acquire a skill, and in robotaxis on city streets. General-purpose robots doing dependable, paid work are still closer to a demo. The biggest open question is how many human rescues a working robot needs per shift, and who pays for them.</p>
+    <p>Three catalysts are close. The first is whether Nvidia confirms the GR00T 2 weights and license terms by month-end. The second is December 29th, when China starts licensing exports of certain legged robots and components. The third is CES in early January, where Agility is due to show Digit 5. Watch there for a price or an intervention rate.</p>
+    <p>And here is what would change our mind. An outside group repeats the five-demonstration result on its own robots, and publishes how often a person had to step in. That would suggest dependability is getting cheap too.</p>
+    <p>That's the briefing for today. Stay cautiously optimistic.</p>
+  </main>
+</body>
+</html>

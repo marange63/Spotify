@@ -1,0 +1,59 @@
+Good morning, it's Friday, December 25th, Merry Christmas to those celebrating, and this is your Cautious Optimism briefing on the frontier AI labs.
+
+One disclosure first. Anthropic makes the model behind this show, and its new data center lease is the second item today.
+
+Here's the thesis. In the cheap tier of the market, the price of a model can reset in a single release. The compute, the training data and the rules behind it are slow, long-dated costs. So the advantage goes to labs that can carry those costs while token prices keep moving underneath them.
+
+Start with the price. Early this week, the Chinese lab Moonshot AI launched Kimi K3.2 Flash, its first low-cost Flash model. Developers can't build on it yet. The API and open weights are only promised for the coming weeks. It's reported at thirty cents per million input tokens and a dollar twenty for output. That's more than 80 percent below the reported list price of Moonshot's larger model, K3.1 Pro. One caution on sourcing. We found no price page from Moonshot itself, so those figures come from secondary coverage.
+
+What makes the price interesting is the score beside it. The benchmarking firm Artificial Analysis reportedly gives Flash a 43 on its Intelligence Index. That's the same score as K3.1 Pro at maximum effort. So on one outside yardstick, Moonshot held capability level and moved it into a much cheaper tier.
+
+But an index score isn't a finished task. On Tuesday we said list price is not task price, and this launch shows how hard task price is to pin down. One report says a typical agent task costs thirty-three cents on Flash, against a dollar forty-nine on K3.1 Pro. We couldn't corroborate that. The testing platform Arena has a coding page for Flash, and it shows forty-eight cents a task. It gives no figure for K3.1 Pro.
+
+The two Flash figures, thirty-three cents and forty-eight, may measure different sets of tasks. Either way, treat the size of the saving as unproven. Arena's page does put Flash well under half the median cost for its leaderboard.
+
+The number still missing is the completion rate. A cheap attempt that fails has to be run again, or handed to a person. Arena ranks Flash tenth of 82 models on completing tasks, which is respectable. But we found no matching figure for K3.1 Pro. So we can't say whether the cheaper model finishes the same work as often.
+
+Moonshot's own benchmark claims need the same care. It says Flash beats a DeepSeek model, V4.1 Flash, on 29 of 33 tests.
+
+The more useful comparison for a buyer is a tougher one. A critic who went through the same launch table compared Flash with Claude Opus 5.5, an Anthropic model that has since been replaced. Flash was ahead on just five of 29 tests. So Moonshot chose the comparison that flatters it. Flash is a contender in the cheap tier, not at the frontier.
+
+There's a limit to this story. It isn't evidence that flagship prices are falling. On Tuesday we reported that Anthropic and OpenAI both held their flagship list prices flat.
+
+So our inference is that the pressure lands first on the closed labs' cheaper agent and coding models. And it only becomes real once the API and weights ship. The takeaway is a credible price threat, not yet a proven saving.
+
+That's how fast a price can be challenged. Now look at how slowly the costs behind it move, starting with compute.
+
+On December 15th, Macquarie Technology Group disclosed a fifteen-year lease with an Anthropic subsidiary. It covers the full capacity of a data center in Sydney. The filing is ten days old, but it's new to this desk. The building is 55 megawatts, and the deal is worth about 1.9 billion US dollars.
+
+Now the scale check. Before its November IPO, Anthropic disclosed roughly 900 billion dollars in spending commitments, mostly for computing. The Sydney lease is equal to about a fifth of one percent of that. So it's a signal about geography and contract length. It doesn't fix Anthropic's compute gap.
+
+It also doesn't replace the West Virginia campus that the developer Nscale is building for Anthropic. Nscale paused construction there earlier this month while it looks for financing, and we've found no update since. Nothing we've seen links the two decisions.
+
+What matters more is the mismatch in duration. Anthropic has signed for fifteen years of capacity, in a market where a rival can reset the cheap tier in one launch. There are two ways that could go. Cheaper tokens could drive so much usage that the building fills easily. Or each megawatt could end up earning less than Anthropic planned for.
+
+For investors, the question is who holds that risk. Our inference is that a long lease moves the risk of falling token prices onto the lab. The landlord keeps a different one, which is whether its tenant can pay for fifteen years. The takeaway is that Sydney is a long bet, not a quick fix.
+
+Compute is the cost a lab signs for. Data is the one it may be billed for later.
+
+This week, a newly unsealed filing surfaced in Entrepreneur Media's copyright suit against Meta. It describes an internal test of the Meta AI assistant. In that test, only 0.24 percent of answers included an outside link. That's about one answer in four hundred.
+
+Be careful with that number. It's one test, put forward by Meta's opponent in court. It shows that answers rarely sent readers elsewhere. It doesn't prove that publishers lost traffic or sales.
+
+Still, it goes to the heart of the search business. Publishers have long let search engines use their pages in exchange for visitors. If assistants almost never link out, that trade weakens. Our inference is that this strengthens the case for paid licensing.
+
+A separate suit, brought by a group of authors, is about how training data was gathered. They allege that Meta uploaded at least 82.7 terabytes of pirated books over BitTorrent while collecting data for its Llama models. Keep the two claims apart. One is about what the product does with readers. The other is about where the training data came from. Both are allegations, and we've seen no ruling on either.
+
+The strategic point is about open weights, and it's also inference. If courts make training data more expensive, Meta would carry that cost without direct per-token revenue from the weights people download. The takeaway is that open weights are free to download, but they may not have been free to make.
+
+The third slow cost is one OpenAI is asking for. On Saturday, we described its proposed ceiling on AI capability, and noted that it named no enforcement mechanism. A separate pitch, made days earlier, has teeth. Axios reports that on December 15th, OpenAI pitched Washington on a new federal agency. It could cap the most advanced systems, inspect developers, and halt those that miss safety standards.
+
+This is a pitch, not legislation, and we've found no bill or sponsor. The cynical reading is that a leading lab wants rules smaller rivals can't afford. That's plausible, but it's inference, and a cap would bind OpenAI too. Open-weight models built overseas might never pay that compliance cost. The takeaway is that regulation could become one more fixed cost for US labs, and fixed costs favor whoever has the most capital.
+
+So, the scoreboard. On inference cost, Moonshot gains, pending a live API. On compute access, Anthropic adds a small, long-dated piece to a much bigger problem. On data, Meta is exposed, but nothing is proven. On regulation, OpenAI is proposing, and nothing is enacted. For Google, we found no fresh move solid enough to score, which isn't the same as Google standing still.
+
+Put together, that points to a split market. The cheap tier keeps commoditizing. The top tier favors the labs that can finance fifteen-year promises. Among OpenAI, Anthropic and Google, our inference is that Anthropic has the most visible exposure to falling token prices, because its long commitments are on the record. OpenAI is inviting a regulatory cost that all three could share. Google's exposure is the one today's evidence doesn't show.
+
+Three things to watch. First, whether Kimi's API and open weights ship at the reported price. Second, whether Nscale closes its financing in the first quarter, as it expects. Third, whether any member of Congress sponsors OpenAI's agency.
+
+That's the briefing. Stay cautiously optimistic, and enjoy the holiday.

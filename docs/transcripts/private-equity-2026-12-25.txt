@@ -1,0 +1,45 @@
+Good morning, it's Friday, December 25th, 2026, and this is your private equity briefing.
+
+Here's the thesis. Blackstone has just shown that realized performance revenue is moving at the largest manager in the business. But revenue paid to a manager is not cash paid to limited partners. And the two tools sold as the bridge, secondaries and NAV loans, are either too small or too contested to do the job.
+
+Start with the new number. On December 22nd, Blackstone filed a preliminary estimate of its fourth-quarter realizations. It covers realized performance revenue plus realized principal investment income, from October 1st through December 22nd. The total is above 1.175 billion dollars, and almost all of it is performance revenue. Blackstone cautions that full-quarter results may differ materially.
+
+Is that a lot? Against the rest of this year, yes. Blackstone files one of these estimates late in every quarter. Each estimate is given as a minimum. September's was 350 million dollars, the lowest of the year, and December's is more than three times that.
+
+Against last year, the jump looks less dramatic. Blackstone booked about 1.06 billion dollars of realized performance revenue in the whole fourth quarter of 2025. The two measures aren't identical, because one is a partial-quarter estimate and the other is a final result. But on our arithmetic, that single quarter supplied well over a third of the full-year total. So a big fourth quarter also happened last year. One prior year doesn't prove a seasonal pattern, but it's a reason not to extrapolate from this one.
+
+This does bear on a test we set last Friday. We said the real question was whether realizations would broaden across managers, after Carlyle's five-fold jump in the third quarter. Blackstone is the first new evidence since then, and it points the right way. It deserves credit as real revenue, with days still left in the quarter. Anyone arguing that nothing is being monetized has to explain it.
+
+Now, what the number does not tell you. It's a firm-wide figure, so it isn't a buyout result. It isn't a distribution figure either, so it says nothing direct about what limited partners received.
+
+The composition matters even more than the size. Blackstone's filings this year describe two ingredients. One is revenue from investment realizations that have already closed. The other is certain incentive fees, and other investment income, expected to be realized at quarter end. The filings blend the two into one total, and none of this year's four estimates splits them.
+
+That difference is the whole question for a limited partner. Selling a company takes it out of the queue of unsold assets. Collecting an incentive fee does not. So this filing cannot tell you whether the queue got shorter. The takeaway is that Blackstone is getting paid, and we can't yet say how much of that came from exits.
+
+If a manager's revenue can't tell limited partners when they get paid, look at the tools sold as the answer. The first is the secondaries market, and Blackstone has a view there too. Its new investment outlook, reported on December 24th, projects about 250 billion dollars of secondaries volume for 2026. That's ten times the 2012 level. It's a projection, not a final count, and Blackstone runs a large secondaries business of its own. Read it partly as marketing.
+
+The more useful figure in that report is about scale. Only about 1 to 2 percent of private-market assets change hands through secondaries each year. At that rate, the market can help individual sellers, but it can't clear an industry backlog. As we reported on Wednesday, PitchBook puts that backlog at a record of nearly fourteen thousand US companies.
+
+Then there's the buyers' side. Blackstone's report says dedicated secondaries funds hold only enough uninvested capital for about 1.1 years of deals. Two things follow, and both are our inference. First, scarce capital facing a long line of sellers should give buyers the upper hand on price. For a limited partner, that means liquidity is available, but at the buyer's number. Second, this market depends on secondaries funds continuing to raise money themselves. If that fundraising pauses, the bid weakens just when sellers need it most. So secondaries are a useful valve, but not a cure.
+
+The other tool avoids a sale altogether. A secondary sale puts a buyer's price on the asset. A NAV loan borrows against the value the manager reports, and no buyer ever has to agree with it.
+
+Demand for that kind of borrowing is clearly there. Crestline, a Fort Worth manager, closed its latest NAV fund this month at more than 1.25 billion dollars. The firm says slower exits and longer holds are bringing in a wider range of borrowers than ever before. That's a lender describing its own market, but the logic is sound. When companies don't sell, funds look for cash somewhere else.
+
+Limited partners, though, draw a sharp line on what the cash is for. With Intelligence reported survey results on this last week. When a NAV loan pays for add-on acquisitions, 86 percent of limited partners support it. When the loan takes money out of the fund, they oppose it by 62 to 38. So they aren't rejecting fund-level leverage as such. They're rejecting borrowed money presented as a return.
+
+How common is the kind they reject? 17Capital, a NAV lender, says funding distributions is now the minority use across the industry. If that's right, borrowed distributions are less common than critics assume. But 17Capital has an interest in looking restrained. And its claim doesn't show how this year-end's distributions were funded.
+
+Two consequences follow, and again these are our inferences. If money-out loans stay in the minority, the pressure for cash doesn't disappear. It moves to secondary sales and continuation vehicles. Meanwhile, support for add-on loans makes a second layer of debt feel normal, on top of companies that are already leveraged. If those acquisitions disappoint, the fund has less room for error. The limited partners' line is sensible on governance, but it doesn't remove the risk.
+
+So if neither tool clears the queue, that leaves actual exits. David Lebovitz of JPMorgan Asset Management is blunt about the workarounds. Speaking about sponsor-led secondaries, he said, "It's more of a Band-aid on a problem that probably requires surgery." He expects small and mid-sized deals to thaw faster than the largest ones in 2027.
+
+That would reverse this year's pattern. On PitchBook's US figures, total exit count was down about 15 percent through mid-November. The largest exits are on pace to slip by only about 3 percent. The count itself is disputed, because Mergermarket's North American tally, which we covered on Wednesday, showed exits rising. But on PitchBook's numbers, the big deals held up best. So Lebovitz is forecasting a change in the market, not a continuation of it. If he's right, relief reaches smaller funds first, and owners of the biggest companies keep waiting.
+
+So where does the cycle stand? Realizations are visible at the top of the industry. New commitments are flowing to the top as well. This week, Private Equity International pointed to Leonard Green, which is still raising money. It said the firm illustrates a divide between established franchises and managers struggling in a more selective market. What we don't know is whether investors are rewarding cash returned, or simply a familiar name. Underneath it all, the exit and distribution logjam is still the binding risk.
+
+The complacent read is that one large number from Blackstone means the dam has broken. It doesn't, because the filing doesn't show how much of that money came from exits. The overdone read is that NAV lending is mostly a scheme to dress up distributions. The lender's own account puts distributions in the minority of that borrowing. That source has an interest, but nothing we've seen this week shows the opposite.
+
+Three things will test this view. First, late-January earnings. Put Blackstone's full-quarter realizations beside its fee-related earnings. Selling companies also removes the assets that generate management fees. Carlyle's shares fell for that reason after its third-quarter results, according to Bloomberg's coverage. If Blackstone's revenue did come from sales, a steady fee line would suggest that a bigger firm can absorb that hit. Second, whether full-year secondaries volume actually reaches that 250 billion dollar projection. Third, whether small and mid-sized exits really do lead in early 2027. That last one matters most to limited partners, because it would mean companies are being sold, not just financed.
+
+That's the briefing for December 25th. Thanks for listening, and Merry Christmas.

@@ -1,0 +1,49 @@
+Good morning, merry Christmas, and welcome to The Forward Curve for Friday, December 25th, 2026. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. Nothing came due overnight, and I'm changing no odds. Four open calls got new evidence, but each one holds.
+
+Brent crude finishing the year at or above 90 dollars stays a coin flip. Wednesday's settlement of 90.65 is still the latest price I have. Today's strategic power read adds that fewer ships are crossing the Strait of Hormuz. That supports a risk premium, but it isn't a measured loss of oil.
+
+My call for a net outflow from spot bitcoin ETFs this holiday week stays at three-in-four. Monday was clearly negative. Tuesday and Wednesday are still missing. A large options expiry also lands today, and I won't move my bitcoin price calls on whatever it does.
+
+The US chip export bill has no reported signature and no reported veto. So I stay at about 40 percent that it isn't law by January 31st.
+
+Last, Carlyle. Yesterday I put about three-in-five on its fourth-quarter fee-related earnings topping the third quarter's 293 million dollars. The deadline is February 28th. Blackstone's newly reported jump in realized performance revenue may mean more selling industry-wide. That's the risk I named, because exits shrink the fee base. But it says nothing direct about Carlyle.
+
+Year-end calls come due next week, including Brent, the ten-year Treasury and dollar-yen. Everything else stands at its last odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Each starts with a headline, and asks whether the thing behind it actually shows up. Start with ships, because the oil price may not be telling the whole story.
+
+The fact: per today's strategic power read, 126 vessels crossed the Strait of Hormuz last week. The week before, it was 215. Yet oil fell on Wednesday, as fears of a US strike on Iran eased.
+
+My call is that the next weekly count our desk carries comes in below 170. That means traffic wins back less than half of what it lost. About two-in-three, unscored if no read carries a new count by January 15th. The Joint Maritime Information Centre rates deliberate hostile action there as highly likely. And a shipowner doesn't need proof of a mine to stay away.
+
+What would most make me wrong is simple noise. This is one week against another, and we have no figure for normal traffic. To bet for the call, own the tanker company Frontline, ticker FRO, because nervous owners should push freight rates up. To fade it, buy Frontline puts. It's loose, because fewer voyages can also hurt a tanker owner. Count this with my Brent call as one Gulf view. The so-what: if ships stay away while oil stays calm, the cost should show up in freight and insurance first.
+
+From a gate that ships may be avoiding to a gate that a watchdog wants shut. The fact: Bloomberg reports that the independent monitor of PJM, the largest US power market, called on Tuesday for an immediate halt to new data center connections. PJM's latest capacity auction fell more than 16,000 megawatts short.
+
+My call is that no region-wide halt is in force by March 31st. About nine-in-ten. The monitor can ask, but we've seen no sign that anyone has imposed it. Federal regulators haven't moved fast here either. In September they accepted PJM's first backstop plan, but suspended it for five months.
+
+What would most make me wrong is politics. A shortage that lands on household bills gives officials a reason to act quickly. I skip the trade for the call, because nothing clean pays off when a rule doesn't happen. To bet against it, buy calls on Bloom Energy, ticker BE. A halt should push data centers toward making power on site. This also leans on my open call, at about 55 percent, that PJM's backstop auction opens by the same date. More supply coming would weaken the case for a halt. The so-what: the threat can reprice a place in the queue long before any rule does.
+
+Now from a rule that may never arrive to a product that hasn't yet. A disclosure: Anthropic makes this show's model, and it competes with the company in this call.
+
+The fact: the Chinese lab Moonshot launched a low-cost model this week, Kimi K3.2 Flash. The reported price is thirty cents per million input tokens. That's more than 80 percent below its larger sibling's reported list price. But developers can't build on it yet, and our desk found no price page from Moonshot itself.
+
+My call is that a read reports the Flash API open to developers, at thirty cents or less for input, by January 31st. About three-in-five. If no read reports it, I'll count that as a miss. Moonshot has promised access in the coming weeks, and a low price is the whole point of this launch.
+
+What would most make me wrong is a slipped date, since "coming weeks" isn't a commitment. The price itself also rests on secondary coverage. I skip the trade, because nothing liquid tracks this cleanly. The so-what: until the API is live, this is a threat to the closed labs' cheaper models, not a price cut anyone can use.
+
+From a price nobody can pay yet to revenue that may not mean what it seems. The fact: per today's private equity read, Blackstone's fourth-quarter realizations already top 1.175 billion dollars. That's more than three times its September estimate. But the filing doesn't say how much came from selling companies. And PitchBook had the US exit count down about 15 percent through mid-November.
+
+My call is that PitchBook's first full-year count shows 2026 US private equity exits down at least 10 percent. About seven-in-ten, unscored if no read carries it by the end of February. Here's my rough arithmetic, and it assumes last year's exits were spread evenly. To beat my line, the final six weeks would have to run about a quarter above last year's pace.
+
+What would most make me wrong is the counting. Mergermarket's North American tally shows exits up 4 percent, and deals reported late could lift PitchBook's number too. To bet for the call, buy puts on KKR, ticker KKR. To fade it, own KKR. It's loose, because the stock also trades on its credit business. The so-what: a weak count would suggest a manager can be paid well while few companies actually leave the queue.
+
+Last, from companies nobody is buying to a robot nobody can price. The fact: Agility is due to show its Digit 5 humanoid at CES on January 6th. It claims more than 300 million dollars in committed orders, but those depend on milestones. We've seen no unit price and no gross margin.
+
+My call is that no read reports Agility publishing a unit price for Digit 5 by January 15th. About four-in-five. Agility unveiled the robot and promoted its order book without giving a price. A trade show rewards a demonstration, not a price list.
+
+What would most make me wrong is competition. The chief executive of the Chinese maker XPeng says its own humanoid will cost more than 300,000 yuan, or about 44,700 dollars. That's a target, not a price list, but it gives buyers a number to push Agility with. I skip the trade. Agility's stock has a thin float, and a strong demo could lift it with no price at all. The so-what: without a price, nobody outside the company can work out a payback period, however good the robot looks on stage.
+
+So that's the curve. Stay cautiously optimistic, and enjoy the holiday.

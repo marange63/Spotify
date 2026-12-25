@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Products &amp; Applications — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>AI Products &amp; Applications</h1>
+    <p class="date">Transcript · December 25, 2026</p>
+    <p>Good morning, and merry Christmas. This is your Cautious Optimism briefing on AI products for Friday, December 25th. One disclosure before we start: Anthropic, which has a product later in today's briefing, makes the model behind this show.</p>
+    <p>Here's the thesis. For the past two weeks, this desk has tracked agents asking their own users for approval before they act. This week's most interesting release reaches people who never chose the agent at all. So the permission that matters is no longer only the user's. It belongs to everyone else in the room, too.</p>
+    <p>The clearest case comes from OpenAI. On December 22nd, it gave ChatGPT's dot, its proactive assistant, the ability to sit in on meetings. It's a limited rollout for now, on Macs, for some business customers. OpenAI's release notes say that, quote, "with everyone's permission," the dot can transcribe a meeting using your computer's audio. It can pull out action items. And it can "answer private questions during the call." That last ability is the one to notice. This is more than a note-taker. One person on the call can consult an assistant about the conversation while it's still happening.</p>
+    <p>So what does "everyone's permission" mean in practice? It could have been a product mechanism, such as a notice to participants or a button they press to agree. It isn't. OpenAI's help article puts the job on the user. It says to tell everyone in the meeting that you'll be taking notes, and to "get everyone's consent before you start." Then it says of the product, quote, "It does not notify other participants or obtain their consent for you."</p>
+    <p>In other words, "everyone's permission" is an instruction, not a feature. If the host forgets, or decides not to mention it, OpenAI's article describes nothing that would alert the other side. We also found no mention of any record that people agreed. For a compliance team, that means no built-in audit trail. The takeaway is that the safeguard here is the host's good manners.</p>
+    <p>There's a second problem, and this part is our analysis. Transcription and private answers are two different things to agree to. Suppose a supplier says yes to notes in a price negotiation. That supplier hasn't obviously agreed to the buyer quizzing an assistant about each offer as it's made. One side now has an advisor the other side may not know about. OpenAI's help article doesn't treat that as a separate consent. So a host who wants to be fair should disclose both.</p>
+    <p>Now the counter-argument, because it's a reasonable one. Human assistants have taken minutes forever, and automated note-takers are already common on calls. On that reading, this is a familiar practice in a new package. What's different is who the note-taker works for, and what else it can do. This one belongs to a general assistant that can also send email.</p>
+    <p>And email raises the same question again. OpenAI's release notes say Plus users can now give their dot an email address. The dot can then "email other people on the user's behalf." That rollout dates from December 15th, so it's context rather than fresh news. But put it beside the meeting feature and the shape is the same. The person receiving the message is dealing with an agent they didn't pick.</p>
+    <p>Meanwhile, the owner's side keeps getting easier. ChatGPT now has a watch app for eligible Plus, Pro, and Business users. Yesterday we described approving a coding agent's work from a phone. Each release gives the owner another convenient way in. We haven't seen an equivalent control for the person on the other end.</p>
+    <p>Before anyone rewrites a policy, look at how narrow the meeting rollout is. It's going to eligible Business and Enterprise users, in the desktop app for macOS. In Enterprise workspaces, an admin has to enable it first. And Enterprise access is limited to workspaces in an alpha program. So for large companies this is closer to a controlled trial than a general release. That's useful, because it leaves time to set rules before it spreads.</p>
+    <p>The data handling is mixed. OpenAI says the audio streams from your Mac to its servers. Once the notes are ready, it says, that audio is deleted from both places and can't be replayed. If you share the meeting page, recipients can see the notes, but not the transcript. Those are real limits, clearly stated.</p>
+    <p>But they have a side effect. If the notes misstate what someone said, there's no recording to go back to. And the people who only receive the notes can't check them against the transcript. That matters more because we found no published accuracy figure for the notes or the action items. Two other things go unstated in the help article. One is how long the written transcript is kept. The other is whether any of this is used to train models. Treat both as questions for your vendor contact, not as settled either way.</p>
+    <p>So what should a business do? Our inference is that approving the software internally is no longer enough. A meeting policy now has to cover people outside the company. Think of clients, job candidates, and patients. It should say who discloses the assistant, what exactly they disclose, and where the agreement gets written down. It should also cover the reverse case, when the assistant in the room belongs to someone else.</p>
+    <p>There's a consequence for software vendors as well. Standalone meeting-notes companies now face a rival bundled into an assistant that customers may already pay for. If transcription becomes just one more feature of that assistant, it's hard to defend as a business. Our read is that the stronger ground is what OpenAI has left to the user. That means collecting consent, keeping the record, and staying neutral across competing assistants. We have no data showing any vendor losing share yet.</p>
+    <p>Meeting notes are one specialist job moving inside the general assistant. This desk saw the same thing with spreadsheets on December 18th, and with dictation on the 19th. This week brought two more.</p>
+    <p>The first is sound. On December 23rd, OpenAI's release notes added sound generation to ChatGPT. You describe what you want in a text prompt, and you can get back sound effects, ambience, music, or speech. In OpenAI's words, it's "rolling out globally to all paid ChatGPT plans on web and desktop." That's far broader than the meeting feature.</p>
+    <p>The second is three-dimensional design. On December 21st, Anthropic introduced Claude 3D Builds, with the line "go from idea to 3D model." It's in beta, and that line is marketing copy, not a specification.</p>
+    <p>Judge both by the same test. Can you edit the result and use it in a real project? For sound, that means a clip a producer can adjust and drop into a finished piece. For 3D, it means a model with accurate dimensions that you can change and export. Otherwise you have a picture of a part, not a part. We found no quality or adoption evidence for either one.</p>
+    <p>If they do pass, our inference is that first drafts are the exposed part of creative work. A rough sound cue or an early concept model is exactly what a bundled tool can absorb. Finishing is less exposed, because that's where precision and control matter. So for now, treat both as quick ways to sketch, not as replacements for specialist tools.</p>
+    <p>So here's where that leaves us. Bundling gets a feature in front of customers. Permission and usable output decide whether it stays there. Watch three things. First, whether OpenAI builds participant consent into the product, instead of leaving it to the host. Second, whether anyone publishes an accuracy figure for these meeting notes. Third, whether Claude 3D Builds leaves beta, and what it can export when it does.</p>
+    <p>That's the briefing for Christmas Day. Stay cautiously optimistic, and I'll talk to you tomorrow.</p>
+  </main>
+</body>
+</html>
