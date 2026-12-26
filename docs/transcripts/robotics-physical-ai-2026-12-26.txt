@@ -1,0 +1,41 @@
+Good morning, and welcome to Cautious Optimism Briefings on robotics and physical AI for Saturday, December 26th.
+
+According to an analysis published on Wednesday, when Amazon buys a humanoid robot from Agility Robotics, it gets more than a robot. It also gets the right to buy 3,294 Agility shares at 93 cents each. The analysis cites Agility's share filing, and it values those rights at about 49,000 dollars per robot. Nearly all of that value comes from the gap between 93 cents and a much higher assumed share price. So treat it as the report's estimate. It will move with Agility's stock.
+
+We should be clear about what we could verify. We checked large parts of Agility's own filing, though not all of it, and we did not find the Amazon terms in the sections we read. So the share count and the 93-cent price rest on that secondary report.
+
+What the filing does confirm is the mechanism. Agility says it issued warrants that, quote, "vest proportionately upon the delivery of our products under the contracts." It also describes an order for a thousand Digit 5 robots, under a three-year robots-as-a-service contract. That buyer gets warrants too, and they vest as the robots are deployed. The sections we read do not name the buyer, so do not assume it is Amazon. We also found no count of how many robots Amazon has bought.
+
+Here is why that matters for unit economics. On December 20th, we said nobody outside Agility could calculate a payback period for Digit 5, because there was no unit price and no gross margin. This adds another missing term. For a buyer with these rights, even a published price would not be the effective price. If the reported terms are right, Amazon's economic cost falls by whatever the rights turn out to be worth. Agility's existing shareholders carry that cost, through dilution.
+
+There are two honest readings of this. The first is strategic alignment. Amazon expects to help a supplier succeed, and it wants a share of the upside. The second is paid-for demand. Agility wants a famous reference customer, and it is using its shareholders' equity to get one. Both can be true at once. What would separate them is repeat orders with no equity attached.
+
+The incentive also changes how to read a repeat order that does carry equity. What follows is our inference. A buyer whose rights vest on delivery has a reason to keep taking robots, even if the robots are not yet earning their keep. So a growing order count is not, on its own, proof that the product works.
+
+The structure has a weak point as well. It favors the largest buyers, because theirs are the names worth paying for. And it works only while the shares hold their value. If Agility's stock fell sharply, the sweetener would shrink, possibly just when the company most needed orders. So before you put a revenue multiple on any humanoid order book, ask what the seller gave away to fill it.
+
+For contrast, look at a robotics company whose sales have already reached the bottom line. Symbotic builds warehouse automation, and Walmart is its dominant customer. As we covered on December 20th, it earned 133 million dollars in fiscal 2026, its first full year of GAAP profit. But Symbotic sells fixed systems for a controlled environment. That makes it a benchmark for humanoids, not a forecast.
+
+So why would a humanoid seller need to sweeten the deal at all? One possible reason is that dependable humanoid work is still unproven. We have no failure rate for Agility's Digit. The most useful number we do have comes from a different company, Figure, testing its own robots on household tasks. It also means we owe you an update.
+
+On December 24th, we covered The Loop, where Figure has 400 robots practicing dishwashing around the clock. We said we wanted to see performance in a kitchen the robots had never seen. We should have told you that Figure already had a related result. It dates from September, before The Loop was announced.
+
+Figure tested its Helix 2.5 model in 30 Bay Area homes it had never seen. It succeeded on 56 percent of the tasks. A comparable model, without Figure's pretraining, managed only 9 percent.
+
+That gap is the encouraging part. It is real evidence that pretraining helps a robot generalize to unfamiliar places, which is the central promise of a robot foundation model. The level is the sobering part. A 56 percent success rate still means more than four failures in every ten tasks. No household would call that dependable. This is also Figure's own test, not an independent one. And for The Loop itself, Figure has still published no success rate and no intervention count.
+
+Be careful how far you carry that number. Figure's home test tells us nothing direct about how often Digit fails. What the two companies may share is a broader question, and this part is our inference. When any robot still needs help on the job, somebody has to absorb the cost of that immaturity. It shows up as supervision, rework and downtime. If the customer will not pay it, the seller's investors do. If Digit is still at that stage, equity attached to each robot would be one way of sending them the bill.
+
+Where the work is not yet dependable, the other route to better economics is a cheaper robot. That takes us to China. On December 19th, the Beijing lab X-Humanoid unveiled a pilot line where a humanoid assembles another humanoid. It also announced a five-year investment program worth 3 billion yuan. The reports we have do not say who is funding it.
+
+It is an appealing image, but it is not a cost result. Assembly labor may not be the main expense in a humanoid. A conventional automated line might do the same job better. And we have no output, no defect rate and no cost per unit from this pilot. For now, the line is evidence of ambition. It is not evidence that humanoids are getting cheaper.
+
+Capital is still flowing toward that ambition. AgiBot, the largest humanoid maker by shipments, was reported on December 1st to have raised money at a valuation above 60 billion yuan. That figure reaches us secondhand, and it does not tell us whether AgiBot's customers get any incentive. But it points to a different way of funding growth. Agility gives up equity to win customers. AgiBot can sell equity at a high price and use the money to scale. Our inference is that both routes can buy volume before returns are proven.
+
+So, pulling the threads together. What is improving, at least on Figure's own test, is generalization. Pretraining is helping robots cope with places they have never seen. What is still unproven is dependable, paid work in those places. And at Agility, at least, some of the demand appears to be paid for with shareholders' equity. We do not know how common that is across the industry. So until sellers disclose their incentives, a unit sold is weak evidence of demand on its own. The biggest open question is simple. Would customers buy these machines at full price, with no equity attached?
+
+Here are three things to watch next. On Tuesday, December 29th, China begins requiring export licenses for certain legged robots and their joints. That is a licensing rule, not a ban. But refusals or long delays could raise costs for robot makers elsewhere that depend on those joints. So the first license decisions will matter more than the start date. Then, in early January, Agility is due to show Digit 5 at CES. A price or an intervention rate would tell us far more than another demonstration. And watch Agility's filings for the number of robots Amazon has bought, or the number of share rights that have vested.
+
+Here is what would change our mind. Humanoid customers come back for more robots with no equity attached, and the maker publishes how often a person has to step in. Until we see both, read every humanoid order with the incentives beside it.
+
+That's the briefing for today. Stay cautiously optimistic.

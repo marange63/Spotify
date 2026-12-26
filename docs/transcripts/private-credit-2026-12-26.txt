@@ -1,0 +1,49 @@
+Good morning, it's Saturday, December 26th, and this is your private credit briefing.
+
+Here's today's thesis. Private credit's deferred stress is starting to turn into measurable loss. More loans are being restructured, estimated recoveries are slipping, and more borrowers are paying interest in kind. The listed BDC market is already priced for trouble. The average private mark still sits close to cost.
+
+Start with a question we left open on Monday the 21st. We asked how many of private credit's amendments would convert into real losses, and at what recovery. Octus now offers a partial answer. It comes from a Reuters roundup dated December 24th, which we read through syndicated copies. We haven't seen the Octus report itself, and the figures cover the third quarter, not December.
+
+Octus looked at privately negotiated US loans that were restructured. Their cost basis rose to 2.73 billion dollars, from 1.18 billion in the second quarter. The average estimated recovery slipped to 51 percent, from 53.9.
+
+Those two moves don't carry equal weight. Restructured volume more than doubled in a single quarter, and that's the stronger signal. The recovery decline is under three points, and it's an estimate, not cash collected. There's also a gap in the answer. The coverage gives no total loan base, so we can't turn this into a conversion rate. What we can say is that more loans are reaching the point where a loss gets measured. When they get there, lenders are expected to recover about half.
+
+Behind those restructurings, the next group is already forming. In the third quarter, Octus counted 50 borrowers that moved from paying full cash interest to paying at least part of it in kind. They owe 2.93 billion dollars. In the first quarter, it was 32 borrowers and 1.34 billion.
+
+By our arithmetic, the average exposure per borrower rose to about 59 million dollars, from about 42 million. Be careful with that. It measures loan size, and it doesn't prove that larger companies are in trouble.
+
+The second-order effect is about cash, and this part is our inference. PIK interest counts as income, but no money arrives. So a lender's reported income can hold up while the cash behind its dividends and redemptions gets thinner.
+
+Fitch's data shows how much of this already sits inside the default count. We covered its 5.8 percent November default rate last weekend. The new detail is the mix. Interest deferrals and new PIK arrangements were 44 percent of default events. Maturity extensions under stress were another 40 percent. So the pile of deferred stress is being worked down at one end and refilled at the other.
+
+Now the counter-case, and it deserves real weight. This is one quarter of restructuring data. Volume is lumpy, and a handful of large borrowers can swing the total. PIK isn't automatically a slow-motion default, either. For a sound business with a temporary cash squeeze, it can be a bridge. The borrower data points toward conversion, but it doesn't yet establish a trend.
+
+If losses are building, though, the next question is whether the marks show it. On average, they barely do. Morningstar DBRS puts BDC portfolio valuations at 96 percent of cost in the third quarter, down from 98 percent a year earlier.
+
+The stock market is far harsher. DBRS tracks 45 listed BDCs. At the start of December, 26 of them traded below 70 percent of reported net asset value. At the start of 2025, nearly two years earlier, it was three.
+
+It's tempting to set 96 against 70 and call the difference hidden losses. That's a mistake, because the two numbers measure different things. The first compares the loans with what they cost. The second compares the share price with net equity, after the fund's debt.
+
+Leverage magnifies that second number. Take a hypothetical fund with one dollar of debt for every dollar of equity. A 15 percent fall in its assets wipes out 30 percent of its equity. So a 30 percent share discount doesn't say the loans are worth 30 percent less. Some of the discount may not be about loan values at all. Fees, expected dividend cuts, and plain sentiment can all widen it.
+
+Still, the discount has consequences of its own. A BDC trading far below net asset value struggles to raise new equity without diluting its holders. DBRS expects persistent discounts to encourage more BDC mergers and asset sales in 2027. Our inference is that those deals become the real test of the marks. They would put an outside buyer's price on loans that are now valued largely by models.
+
+There's one place where loan prices are already visible, and that's the syndicated market. In the Morningstar LSTA index, the share of loans trading below 80 cents on the dollar reached 8.54 percent in November. That's up from 8.01 percent in October, and it's the fourth-highest reading in ten years. These are different borrowers from private credit's, so it can't prove that private marks are wrong. It does show that where loans trade, prices are weakening.
+
+That brings us to the investors who don't have to sell at a market price. Holders of a non-traded fund leave at stated net asset value, if they can get through the queue. On Wednesday we looked at that queue at Apollo Debt Solutions. Requests had eased to 13.3 percent of shares, from 14.7 percent, against a 5 percent quarterly cap. We called it mostly an old queue, not a new rush. That read now needs a qualifier.
+
+TD Cowen estimates that fresh requests at the fund rose 15 percent from the prior quarter, to about 416 million dollars. That's an analyst's estimate, not an Apollo disclosure, and we haven't found a dollar split in the fund's own filings.
+
+Here's how it fits, by our arithmetic. The fund is repurchasing about 700 million dollars of shares, which is its 5 percent cap. On that basis, 13.3 percent is roughly 1.86 billion. Fresh requests would be a little over a fifth of the total. So Apollo's statement that the vast majority were repeat requests still holds up. But new demand to leave appears to have grown while the headline rate fell. A shrinking queue and shrinking demand to leave are two different things.
+
+That matters for whoever stays behind. If the marks prove too generous, the investors who left at stated value got the better price. The ones who remain absorb the difference. That's our inference, and it's why the valuation question and the redemption question are really the same question.
+
+The wider group looks calmer. TD Cowen also looked across funds from Apollo, Blackstone, HPS, and Cliffwater. It estimates that new requests fell 10 percent in the fourth quarter, after a 63 percent drop in the third. So Apollo's increase isn't the group pattern, and one quarter at one fund isn't a trend. Across those four managers, the rush for the exit has cooled.
+
+So where does the cycle stand? It's moving from deferral toward recognized loss, gradually, and nothing here looks like a break. The biggest unresolved risk is valuation. Average marks have moved two points in a year, while restructured volume more than doubled in a quarter.
+
+The market can be wrong in both directions. It's complacent if it reads a falling default rate as repair, when most of the defaults being counted are deferrals and extensions. It's over-discounting if it treats every BDC trading below net asset value as a forecast of loan losses. Leverage, fees, and sentiment explain part of that gap.
+
+Three catalysts will confirm or refute this read. First, alternative-manager earnings in January. Second, next quarter's redemption requests, where the fresh number matters more than the total. Third, year-end BDC filings in February and March. If PIK income climbs and marks slip together, conversion is under way. If both hold steady, the third quarter may have been just a lumpy one.
+
+That's the lending machine for Saturday, December 26th. Stay cautiously optimistic.

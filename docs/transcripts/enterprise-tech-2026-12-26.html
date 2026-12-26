@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enterprise Technology &amp; Software — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>Enterprise Technology &amp; Software</h1>
+    <p class="date">Transcript · December 26, 2026</p>
+    <p>Good morning. It's Saturday, December 26th, and this is your enterprise technology briefing.</p>
+    <p>The access that lets an enterprise platform save real money is the same access that makes a flaw in it expensive. This week gave us a clear look at the expensive side. So today's argument is that the return on AI agents should be judged net of the risk in the platform they run on.</p>
+    <p>Start with ServiceNow. On December 22nd, the US cybersecurity agency, CISA, added a flaw in the ServiceNow AI Platform to its catalog of known exploited vulnerabilities. Federal civilian agencies got until December 25th to patch. That's three days, ending on Christmas.</p>
+    <p>The urgency fits the flaw. ServiceNow rated it critical, at 9.3 on a ten-point scale. It's a sandbox escape. The platform runs customer scripts inside a restricted environment, and this bug lets an attacker break out of it. No login is required. From there, the attacker can run arbitrary code on the affected instance.</p>
+    <p>But severity isn't impact. The rating tells you how dangerous the flaw is. The deadline tells you how urgently CISA wants it fixed. Neither tells you how much damage was done. On that question, almost all we have is ServiceNow's own phrase, "limited exploitation." We've found no victim count and no description of what the attackers were after. So this isn't evidence of a mass breach. It's evidence that somebody got there before the patch did.</p>
+    <p>ServiceNow's account also moved. We couldn't open the company's advisory directly, so this comes from outside analysts who reviewed it. They report that it first said ServiceNow "had not identified evidence of malicious exploitation." Two days later, it was updated to say the company had detected limited exploitation "prior to remediation." That could simply be an investigation catching up with the facts. Either way, a customer who read only the first version came away with the wrong risk assessment.</p>
+    <p>Now the part that's easiest to get wrong. The product is called the ServiceNow AI Platform. That doesn't make this an AI flaw. CISA's entry doesn't describe an agent attack path. Two outside analyses of ServiceNow's vulnerability record describe a general problem in the platform's script sandbox. One of them notes that ServiceNow, quote, "does not name the entry point or the script feature involved."</p>
+    <p>So the public record doesn't show that agents were the way in. To make that case, you'd want ServiceNow or CISA to name an agent feature as the entry point. Or you'd want an incident report showing an agent's permissions being abused. We have neither. Until that changes, read this as a workflow platform being exploited, with AI in the product name.</p>
+    <p>The next question is who is still exposed. ServiceNow says it deployed the update to the instances it hosts. It gave the same update to partners and self-hosted customers, and urged self-hosted customers to apply it promptly. So for one group, the vendor did the work. For the other, the clock depends on their own change process.</p>
+    <p>We don't know how many customers fall in that second group, or how many have patched. We also have no data on whether federal agencies met yesterday's deadline. And that order binds only federal civilian agencies. A private company running its own instance has the same flaw, with no regulator's date attached to it by this order.</p>
+    <p>There's a commercial point in that split, and it's our inference. Self-hosting is often bought for control. In a week like this one, control also means owning the delay. That strengthens the vendor's case for hosting, even though the flaw was the vendor's own.</p>
+    <p>Step back, and this changes a story we've followed all week. On Monday, Wednesday and Friday, we covered security vendors buying or selling tools to control and test AI agents and the systems around them. Here, the thing that was exploited sat underneath. It's also the second time this week that a foundation layer has been the weak point. On Wednesday it was Microsoft's Azure storage, and that was an availability failure. This one is a security failure.</p>
+    <p>So here's the takeaway for anyone running IT service, HR approvals or finance workflows on a platform like this. Securing the agent isn't enough. The floor it stands on needs its own review.</p>
+    <p>So why do companies accept that much concentration of access? Because it can pay. For that side of the ledger, turn to AT&amp;T.</p>
+    <p>This isn't new this week. It's a Google Cloud customer case study, and we could find no date on the page. But we hadn't covered it, and it contains something rare. A named executive puts a dollar figure on savings from AI in customer service, and states it as already achieved.</p>
+    <p>The executive is Mark Austin, AT&amp;T's vice president of data science and AI. In his words, "We've had $150 million in annual savings, and our Net Promoter Score has also improved." He gives no number for the satisfaction gain.</p>
+    <p>The mechanism matters as much as the money. Austin says AT&amp;T is seeing about 20 percent better containment at the front end of the call. Containment means the call was handled without passing to a human. He links that gain to intent routing, which works out why the customer is calling. That routing runs on BigQuery, Google's data warehouse.</p>
+    <p>Then there's memory. Austin says Gemini Enterprise for Customer Experience lets AT&amp;T keep 60 days' worth of it. So a customer who calls back shouldn't have to explain the problem again. That's the real product here. It isn't a clever chatbot. It's a system that knows who you are and what happened last time.</p>
+    <p>Now grade the claim. It's stronger than a projection. Last week we covered EY's expanded use of ServiceNow, where the savings were a forecast. AT&amp;T says its savings have already arrived.</p>
+    <p>But the gaps are large. Google published this to sell Google Cloud, and nobody independent has audited it in anything we've seen. There's no baseline for the savings, and no figure for what the program cost. The containment gain is shared between BigQuery and Gemini, so it can't be credited to Gemini alone. And containment isn't resolution. A call kept away from a human isn't necessarily a problem solved. So the takeaway from AT&amp;T is a credible gross number, with the net number missing.</p>
+    <p>Now put the two side by side. Nothing links AT&amp;T to the ServiceNow flaw. They're different platforms and different vendors. The connection is structural, and it's this desk's inference. AT&amp;T's result depends on customer history, routing data and a place inside a core process. Those are exactly the things an attacker would want from any platform that holds them.</p>
+    <p>Three implications follow, and all three are our inference.</p>
+    <p>First, the savings case needs another line. If it leaves out security review, emergency patching and incident exposure, it overstates the return. Buyers should ask for the net figure, and ask who carries the cost when a patch lands in a holiday week.</p>
+    <p>Second, agent security and platform security are separate purchases. Before signing for an add-on, ask the vendor a direct question. Would your product detect a flaw in the platform beneath the agent, and could it contain one? We're not saying any particular product would fail. But a buyer should hear the answer before the budget is spent.</p>
+    <p>Third, expect the pressure to show up in contracts. Moving a core workflow platform is slow and costly, so customers rarely have a quick exit. What they can negotiate is how fast they're told about exploitation, how quickly patches arrive, and whether they can see the logs. That last one matters most on hosted instances, where the customer depends on the vendor's account of what happened. And this week, that account changed.</p>
+    <p>Three things to watch. First, whether ServiceNow explains what "limited" means. Second, whether ServiceNow or CISA names the affected component, or any victims. Third, whether Google or AT&amp;T publishes a baseline, a cost or a date for that $150 million. Until then, we know how severe the flaw is but not how far it reached. And we know what AT&amp;T says it saved, but not what it spent.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you next time.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+Good morning. It's Saturday, December 26th, 2026, and this is your briefing on AI in biopharma R&D.
+
+Investors have changed their minds about what AI does to the laboratory. The old fear was that software would replace wet-lab work. The new bet is that AI will create more of it. A Financial Times analysis, which we read only through secondary coverage, puts a number on that shift. It tracked 115 life-sciences equipment makers from early April to mid-December. Together they gained roughly 270 billion dollars in market value.
+
+The comparison matters more than the total. That basket rose 33 percent, while the MSCI World Health Care index rose 16. Be careful with the gap, though. It isn't an AI number. Part of it may have nothing to do with AI, and the analysis chose its own starting date.
+
+On Monday, we argued that scarce validation capacity should be a tailwind for tools vendors. This analysis suggests the market got there well before we did. So the useful question today isn't whether tools vendors could benefit. It's whether the lab work is showing up.
+
+Here is the best evidence we found, and it comes from a company rather than a stock chart. On its third-quarter earnings call, Danaher called AI-driven drug discovery a significant long-term opportunity. Then came the more useful line. Quote, "While it is not material today, we have started to see a modest benefit to our orders and revenue."
+
+Read both halves of that sentence. The orders are real, by management's own account. They are also too small to matter to the results yet. Danaher is one company, and we couldn't confirm a comparable statement from Illumina, Revvity or Thermo Fisher. But it separates three things that a rally tends to blur. Investors expect more experiments. At least one vendor sees the first orders for them. And neither of those tells you the drugs are getting better.
+
+The same enthusiasm has reached lab automation. Tecan, the Swiss equipment maker, became a standout stock after joining an Anthropic initiative reported on December 8th. The aim is to let Claude communicate directly with lab equipment. A disclosure here: Anthropic makes the model behind this show. Notice what kind of job this is. Claude isn't designing the molecule. It's acting as an interface to the instruments. That could make a lab easier to run, but we've seen no throughput figure that shows it does. For now, it's a connection, not a productivity result.
+
+So if the bet is on more testing, look at how a real buyer behaves. Also on December 8th, Gilead announced a partnership with Chai Discovery. Gilead will use Chai's latest design model, Chai-3, in its early research. The order of events is the interesting part. The deal followed a wet-lab evaluation, and Gilead's own scientists chose the epitopes. That is a harder exam than a benchmark the vendor picks for itself. The customer set the question, and the answer had to bind in a real assay.
+
+Now the limits of that exam. By the companies' account, Chai's models produced high-affinity binders, some at picomolar affinity. That's very tight binding. But "some" has no denominator. We don't know how many designs were tested, or how a conventional antibody campaign would have done on the same epitopes. And affinity isn't function. It doesn't tell you whether the molecule can be manufactured, whether it's safe, or whether it works in a patient. The result hasn't been published as a dataset, and the financial terms weren't disclosed.
+
+There's a second clue in Gilead's behavior. On Thursday, we covered its expanded deal with Genesis Molecular AI. That one came just six days before Chai. Our inference is that Gilead is spreading its bets across design vendors, not crowning a winner. If big buyers can run several engines side by side, design starts to look like a competitive input. The power sits with whoever runs the test.
+
+That raises the next question. If testing decides who gets the contract, who is adding the capacity to test?
+
+One answer is the sponsors themselves. On December 2nd, Novo Nordisk opened a 250 million dollar research facility in Waltham, Massachusetts. It includes an autonomous lab that combines robotics, machine learning and AI, and can run experiments around the clock. The money covers the whole site, not just that lab. And Novo has given no output, cost or cycle-time result. Still, it's a drugmaker choosing to own testing capacity rather than rent all of it.
+
+Private capital is funding a version of the same idea. On December 16th, Terray Therapeutics announced a 157 million dollar Series C, with NVIDIA among the investors. Terray's pitch rests on its experimental data. It claims more than 25 billion measurements of how molecules interact with targets. That is a count, not a measure of quality. But look at what the investors are backing. It's a machine for generating proprietary data, with a model attached. In both cases, the scarce asset is the experiment.
+
+Robots and money can expand that kind of capacity. Some testing capacity can't be built that way, because it has to be born. Before human trials, developers still have to run safety and toxicity studies. For some complex biologics and antibodies, that still means primates.
+
+This part rests on a single secondary source, BusinessToday, relaying the South China Morning Post. It reports that laboratory macaques in China cost around 50,000 yuan each in early 2025. By July of this year, the price had reached as much as 200,000. That's a fourfold increase in about eighteen months. Treat it as the July high, not as today's price.
+
+The reason supply can't respond quickly is simple biology. Females take years to mature, and they usually have one offspring a year. A company can order another robot. It can't order a faster generation of monkeys. So for the programs that need these studies, a faster design engine may just deliver candidates to a longer queue.
+
+Now the strongest argument against that story. A price spike proves scarcity. It doesn't prove that AI caused it. The same report points to disrupted supply and to a broader boom in Chinese biotech. It doesn't isolate how much of the demand comes from AI. So this isn't proof of an AI-made bottleneck. It's evidence of a constraint that AI-made candidates will run into, whoever caused it.
+
+What does this mean for capital? This is our inference, starting with the tools vendors. If AI does raise experiment volume, they get paid whichever molecule wins. That's a better position than owning a single asset. But the shares have already moved, and Danaher says the benefit isn't material yet. The orders now have to catch up with the price.
+
+Contract research organizations face a two-sided trade. More candidates should mean more outsourced testing. But every in-house lab like Novo's could keep some of that work inside. We'd leave the net effect open.
+
+For the sponsors, cheaper design doesn't automatically mean a smaller R&D budget. If it produces more candidates, the cost moves downstream into preclinical work. And nothing in today's evidence shows a higher clinical success rate at the end of it.
+
+Put that on the map of the field. The visible money today is in specialized design models, and in the labs and instruments that check them. The nearer-term opportunity, in our view, is less glamorous. It's getting more usable data out of each experiment, and killing weak candidates before they reach the scarcest tests. General-purpose models like Claude may help run that loop, but that remains promising rather than proven. We found nothing fresh on real-world data or HIPAA, so our view there hasn't moved.
+
+Step back, and the week's stories have moved steadily down the pipeline. On Monday, it was hypotheses nobody had tested. On Thursday, it was clinical odds nobody could prove. Yesterday, it was choosing the right patient. Today, it's the physical supply of testing itself.
+
+Three questions carry into the new year. Does Danaher's modest benefit become a material one, and do its peers report the same? Will Gilead or Chai publish a hit rate, with the failures included? And does primate supply ease, or does the industry find a way to need less of it?
+
+Investors are paying for the idea that AI creates more lab work. The first orders suggest they may be right. But more experiments aren't the same as better drugs, and the slowest experiments don't speed up because the software did. So watch the order books first, and the clinic after that.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you next time.

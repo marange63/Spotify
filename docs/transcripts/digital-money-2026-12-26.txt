@@ -1,0 +1,57 @@
+Good morning, it's Saturday, December 26th, and this is your digital money briefing.
+
+Here's the thesis. The fund buyers we said were missing finally showed up on Christmas Eve. But one large day only brought the week back to about zero. So the evidence says the selling paused. It does not say the institutions are back. We're keeping today deliberately narrow: the bitcoin ETF flows, and the leverage beneath the market they're buying into.
+
+Start with the number that will get the headlines. On Thursday, December 24th, the US spot bitcoin ETFs took in a net 281.7 million dollars. That is more than twenty times the small inflow on December 18th, the one that ended a six-session losing streak.
+
+It also means we owe you an update. On Thursday morning, looking at Monday's outflow, we told you the institutional bid didn't show up. By that evening it had, for one session. So the claim that institutions were only leaving no longer holds.
+
+Now the number that matters more. For the whole four-day week, the same funds took in just 7.6 million dollars. Thursday's money offset the withdrawals that came before it, and did little else.
+
+Yesterday we said we were still missing Tuesday and Wednesday. We don't have a confirmed figure for either day, but we can back out the pair. Monday was an outflow of 216.6 million dollars. Take the weekly total, remove Thursday, and add Monday back. That leaves a net outflow of roughly 57 million dollars across the two missing days combined.
+
+Treat that as approximate. It's our arithmetic, and it mixes two reports. These are also tracker totals, not issuer disclosures. But the shape is clear enough. Before Thursday, the week was running at a loss of more than a quarter of a billion dollars.
+
+Put the weeks in sequence, and the pause is real. Two weeks ago, the funds took in about 571 million dollars. Last week they lost about 902 million. This week was roughly flat. So the bleeding stopped, and almost none of the lost money came back.
+
+Next, who did the buying. Fidelity's fund took in 140.8 million dollars on Thursday. BlackRock's took in 135.7 million. Together, that's about 98 percent of the day's net inflow.
+
+There are two ways to read that split. The encouraging one is that BlackRock had company. On December 18th, its fund supplied nearly all of the inflow. On Monday of this past week, we said the ETF bid had become a BlackRock bid. On Thursday, Fidelity's clients put in slightly more.
+
+The less encouraging reading comes from Monday's outflow. BlackRock's fund led those withdrawals, and Fidelity's followed closely. So the two funds that drove money out at the start of the week are the same two that brought it in at the end. That looks less like new buyers arriving than like two large platforms swinging back and forth.
+
+That tells you where the money came in. It doesn't tell you why, and this is where the headline can mislead. A pension fund adding bitcoin for the long run creates ETF shares. So does a trader closing out a short position. So does a desk tidying its books for year end. And so does a hedge fund that buys the ETF and sells futures against it, to collect the gap between the two prices. In the flow data, all four look identical.
+
+The hedged version matters most. That buyer adds very little net demand for bitcoin, because the futures sale offsets the purchase. And when the futures premium shrinks, the trade gets unwound and the inflow turns into an outflow. We have no verified evidence on how much of Thursday was hedged. So that's an alternative explanation, not a finding.
+
+Now set those flows against the price, because the timing is awkward. Bitcoin bottomed at about 42,900 dollars on December 16th. By this Wednesday it was trading around 47,000. Those prices come from two different sources, but that's a rebound of a little under 10 percent. It still left bitcoin about a fifth below where it stood before the early-December crash.
+
+Notice the order. That rebound came before Thursday's inflow, while the ETFs were, on balance, losing money. So the funds didn't start it. And we don't have a reliable price from after the inflow, or after yesterday's options expiry. We can't tell you whether Thursday's money moved the market.
+
+If the funds weren't behind the rebound, the next question is how much of it was borrowed. The first part of that story is settled. Leverage was flushed out early in the month. Talos data showed open interest in bitcoin perpetuals falling by about a quarter between December 2nd and December 6th.
+
+The second part is what happened next, and there the trail goes cold on December 20th. On that date, CoinGlass data put total bitcoin futures open interest at about 764,000 bitcoin. That sat in the 93rd percentile of its range over the past year. It's a different series from the Talos one, so we can't measure the rebuild directly. But on its own terms, that is a crowded market.
+
+Funding complicates the picture. The same report had it only slightly positive, at 0.0032 percent. The narrower reading we gave you on Monday was higher, but also mild. So longs were paying to hold their positions, and they weren't paying much. There were plenty of positions, without much sign of euphoria.
+
+That was four days before the ETF money arrived, and we have no verified reading since. So we can't tell you whether leverage has built up further or drained away. That is the biggest open question in this market this morning.
+
+Here's why it matters so much. The two kinds of buyer behave very differently when price falls. An ETF holder who paid cash can sit through a drawdown. Nobody forces that investor out. A leveraged long has a liquidation price, and conviction doesn't change it.
+
+So the same bitcoin price can rest on very different foundations. If cash buyers are taking over, a drop in January might simply be absorbed. If crowded futures are doing the work, a modest drop can trigger forced selling, and that selling pushes price lower still. The mix of buyers tells you more about the downside than the price level does.
+
+There's a read-through for the companies behind these funds as well. They charge fees on assets, not on flows. So a flat week keeps the share count steady, but it doesn't repair the fee income lost in this month's crash. For the issuers, a pause in redemptions is a relief. It isn't a recovery.
+
+Now weigh the two sides. The bull case deserves real room. Weekly outflows went from about 900 million dollars to nothing. The buying reached beyond BlackRock. And it arrived on Christmas Eve, when very few allocators need to do anything at all. If sellers were still in a hurry, a thin holiday week was a natural place for that to show.
+
+The skeptic has the longer list. This was one session, in two funds, right before a market holiday. The last inflow, on December 18th, was followed by Monday's outflow. And futures were crowded the last time we could check.
+
+Stablecoins weren't helping either. They are the other main pool of dollars behind crypto trading. At our last reading, on December 21st, the total supply was 277.6 billion dollars, down about a billion in two days. That's a small move, but it's in the wrong direction. It also means slightly less issuer demand for Treasury bills.
+
+Our judgment sits between them. The selling has paused, and that is better than where we were on Thursday morning. Accumulation is unproven. A flat week can't prove it, however good its last day was.
+
+Three things to watch. First, Monday's ETF print, and then whether inflows hold through the first full week of January. That's the cleaner test, because the year-end positioning and the holiday liquidity will have dropped out. Second, open interest counted in bitcoin, alongside funding. If inflows continue while open interest falls, that would suggest cash is replacing leverage, and that's the healthiest version of this rebound. Third, whether the buying spreads beyond Fidelity and BlackRock.
+
+The bottom line: the missing buyers turned up for a day, and that was enough to stop the bleeding, but not enough to show that anyone is building a position.
+
+That's digital money for December 26th. Enjoy the rest of the weekend, and we'll be back tomorrow.

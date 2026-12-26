@@ -1,0 +1,29 @@
+Good morning, and this is The Throughline for Saturday, December 26th, 2026.
+
+Today's headline: buyers finally returned to the US bitcoin ETFs on Christmas Eve, but one big day only brought the week back to roughly zero. A standing disclosure: Anthropic makes the model behind this show, and it figures in two of today's briefings.
+
+Start with the macro backdrop, where Capital Markets Radar ran three tests of whether this week's calm is real. Bitcoin ETFs drew a buyer, high-yield spreads barely moved on the day S&P downgraded Nvidia, and the average stock nearly kept pace with the big AI names. All three passed, but a thin holiday week is an easy exam, so the desk would wait for January before adding risk.
+
+Digital Money takes the first of those tests and finds less underneath it. Thursday's inflow was 281.7 million dollars, but about 98 percent came from Fidelity and BlackRock, the same two funds that led Monday's withdrawals. The open question is who's holding up bitcoin's price: cash buyers who can sit through a drop, or crowded futures traders who can't.
+
+From a market that may be leaning on leverage to one where the losses are starting to show, turn to Private Credit and the Corporate Credit Cycle. Octus data shows restructured private loans more than doubled in the third quarter, to 2.73 billion dollars, and lenders are expected to recover only about half. Yet the average listed-fund loan is still marked at 96 percent of cost, so the desk sees valuation as the biggest unresolved risk.
+
+Private Equity and the Deal Economy closes the macro tour with an Ares infrastructure fund agreeing to take XPLR Infrastructure private, at a premium of roughly 100 percent. The desk's hypothesis is that Ares is being paid to fix a financing problem that public unitholders couldn't easily solve themselves. That's a gain you capture once, and it doesn't prove that public markets had the assets wrong.
+
+That's the macro backdrop. Now the AI and compute stack, where the biggest numbers come with something missing.
+
+Semiconductors and Compute Infrastructure has a New York Times report that SpaceX is on track to spend about 250 billion dollars on Nvidia chips in 2027. It rests on one unnamed source, and neither company has confirmed it, but one account puts it at about a third of Nvidia's projected sales. With Nvidia's China market closing, the desk's warning is that swapping many regional buyers for one giant one can raise revenue and lower its quality.
+
+From who buys the chips to who checks the output, AI Products and Applications sees that job sliding from the vendor to the customer. Anthropic's changelog says structured outputs "no longer guarantee a schema match" on its two newest models, though its documentation calls failures rare. So before upgrading, test what your software does when the format breaks, not just how good the answers are.
+
+Enterprise Technology looks at the platform underneath the AI, where attackers exploited a critical flaw in ServiceNow before it was patched. The product is called the ServiceNow AI Platform, but nothing public shows that AI agents were the way in. Set that against AT&T, which claims 150 million dollars in annual savings from customer-service AI, and the desk's advice is to judge those returns net of platform risk.
+
+That's the compute stack. Now the applied frontier, where the question is what an order really proves.
+
+Robotics and Physical AI has a report that each humanoid robot Amazon buys from Agility Robotics also brings the right to buy Agility shares at 93 cents. That report values the rights at about 49,000 dollars per robot, though the desk couldn't find the Amazon terms in the parts of Agility's filing it read. Until sellers disclose incentives like these, the desk treats a unit sold as weak evidence of demand on its own.
+
+AI in Biopharma R&D closes the tour with investors betting that AI creates more lab work, not less. A Financial Times analysis has 115 lab-equipment makers gaining roughly 270 billion dollars in value since early April, though not all of that is about AI. Danaher, one of the suppliers, says the benefit is real but "not material today," so the orders still have to catch up with the share prices.
+
+One change versus the week. On Thursday morning, this show said the institutional bid for bitcoin still hadn't turned up, and by that evening the ETFs had their buyers. One session in two funds is a pause in the selling, not proof that anyone is building a position.
+
+That's The Throughline. Stay cautiously optimistic, and enjoy the rest of the weekend.
