@@ -1,0 +1,47 @@
+Good morning. It's Sunday, December 27th, and this is your space and orbital economy briefing.
+
+Here's today's thesis. The scarce asset in orbit is control over who gets service, and on what terms. Customers can only buy their way out of that control as fast as somebody else's rocket actually flies.
+
+The evidence comes from SpaceX itself. On December 23rd, the company confirmed that it twice restricted Starlink service used by Ukrainian forces this fall. We only have detail on the October restriction, so that's the one I'll walk through. By SpaceX's account, it imposed a limit first. Only then did it discover that unauthorized drone use had been, in its word, extensive. Our inference is that SpaceX acted before it knew the full scale of the problem. That order of events is what should worry a government customer.
+
+The limit itself was specific. SpaceX capped certain Ukrainian service lines at 80 miles per hour. That's a limit on how fast a terminal can be moving, not on bandwidth. By our inference, it works as a filter. A terminal on a slow vehicle keeps its connection, and one on a fast drone doesn't.
+
+SpaceX says it then quickly and voluntarily lifted the cap in Ukraine, except in Russian-occupied territory. It says the limit stays there to prevent what it calls offensive drone operations. Ukraine disputes that word, and says its operations in occupied territory are defensive. SpaceX also says much of the unauthorized use ran through Starlink Mini terminals bought at retail. It points to contract language saying the service is not available for use on aircraft.
+
+Now, what we don't know. We found no figure for how many terminals were affected. We also don't know exactly how long the cap ran before SpaceX lifted it, or how long it will stay in occupied territory. That matters to a defense buyer. A brief, narrow limit looks like contract enforcement. A long, broad one looks like a private company setting the boundaries of a battlefield.
+
+The next question is whether SpaceX's military product was touched. That product is Starshield, its separate network for government customers. SpaceX says the restrictions had no effect on it. A Ukrainian diplomat, Denys Sienik, says Ukraine's access to Starshield has been uninterrupted since it was first deployed. So on that point, the two sides agree.
+
+But the record isn't clean. A secondhand account says Ukraine reported that both its Starlink and its Starshield terminals lost connectivity above a certain speed. We couldn't trace that to the original report, so give it less weight. Treat the wall between the two networks as claimed, not proven. And Ukraine's side says the restrictions came as a surprise. Whatever the contract said, the customer didn't see this coming.
+
+There are two ways to read this for SpaceX, and both are inference. The first is that it damages trust. A government has learned that a private operator can change the terms in the middle of a war. The second is that it's a sales pitch for Starshield. If the commercial service can be restricted and the dedicated one can't, governments have a reason to pay for the dedicated one.
+
+I find the second reading more persuasive, for a simple reason. An angry customer still needs a network, and Starshield is the one already working. But that case rests entirely on the wall holding. If Starshield terminals were caught by the same limit, the pitch falls apart.
+
+For SPCX shareholders, the same power cuts both ways. The ability to set terms supports pricing. It's also a political liability with the very governments SpaceX wants as customers. We can't put a revenue figure on either side of that.
+
+It also widens a point we made on Monday, when we called SpaceX a toll road for its rivals' launches. That was dependence on lift. If SpaceX stops launching for you, the satellites you already have keep working. This is dependence on service. Here the satellites keep working, and the operator changes what you're allowed to do with them.
+
+The two kinds of dependence can stack. On Monday we also noted that Eutelsat's OneWeb, Europe's answer to Starlink, is being refreshed on SpaceX's Falcon 9. So a government that switches networks to escape SpaceX's terms may still be relying on SpaceX's rockets. The Ukraine restriction strengthens the argument for a second supplier. But an argument is not an order, and we found no contract or budget commitment that came out of it.
+
+So if buyers do want an alternative, the question becomes how far SpaceX pulls ahead while they look for one. That depends on Starship.
+
+Elon Musk has said he expects weekly Starship launches by the first half of 2027. That's an expectation, not a manifest or a licensed cadence. On Wednesday we covered the first recovery of both Starship stages from a single mission, and our point was that recovery is not reuse. The weekly target takes that one step further, because it's really a claim about turnaround.
+
+Think about what a weekly rate requires. You need either a large fleet or a small one that turns around quickly. Two recovered vehicles are not a fleet, and nobody has shown the quick turnaround. So the evidence to wait for isn't another catch. It's the number of days between two flights of the same hardware.
+
+Here's why that number matters so much. This month's flight carried 24 Starlink V3 satellites. Multiply that by 52 weeks, and you get roughly 1,250 satellites a year. That's our illustrative arithmetic, not a forecast. It assumes every flight carries Starlinks, every flight succeeds, and the load stays at 24. A bigger load would raise the total, and missed flights would lower it. But even a fraction of that pace would widen the gap a rival network has to close. And it would widen while governments are still deciding whether to pay for a rival at all.
+
+Buying from another network is one route to independence. The other is to own both the network and the rocket, and Rocket Lab is trying to do exactly that.
+
+FlightGlobal reports that Rocket Lab expects to use its own Neutron rocket to replenish the Iridium constellation it just acquired. That moves a thread we left open on December 18th, when Rocket Lab's closing release didn't name Neutron. Now the rocket has a name attached to the job.
+
+Naming the rocket doesn't make it available. Rocket Lab expects to finish testing Neutron's first-stage tank in the first quarter of 2027. Only after that does it plan to give a more specific launch timeline. So a working network's renewal now leans on a vehicle that has never flown. For Rocket Lab shareholders, our inference is that a Neutron slip no longer hurts only the launch business. It could also reach the satellite business the company just bought.
+
+And be careful about what this would prove. Iridium's recent subscriber growth has been led by commercial IoT, so it isn't a like-for-like substitute for Starlink broadband. It's a test of the ownership model, not a replacement for the service Ukraine depends on. Owning the rocket buys independence only once the rocket flies.
+
+So where does that leave us? What's genuinely inflecting is SpaceX's control over who gets service, and the company has now confirmed it has used that control. What's still a demo is the hardware on both sides of the race. Weekly Starship flights and Neutron's debut are targets, not results. The biggest open question is whether any government will pay for a second supplier, rather than just argue for one.
+
+Watch three things. First, a reflight of recovered Starship hardware, and how many days it takes. Second, Neutron's tank results in the first quarter. And third, whether any government answers the Starlink restrictions with money rather than words.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you next time.

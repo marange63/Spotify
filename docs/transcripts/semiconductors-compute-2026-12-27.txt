@@ -1,0 +1,49 @@
+Good morning, it's Sunday, December 27th, and this is your semiconductors and compute briefing.
+
+SK hynix says it has started mass production of its next AI memory chip. We think that's a bid to win the next round of customer qualification, not a surge of new supply. It comes as the company's lead over Samsung has shrunk to single digits. And it suggests that what eventually loosens memory pricing may be rivalry between suppliers, rather than a drop in AI demand.
+
+Start with what SK hynix has claimed. The product is HBM4E, the follow-on to HBM4. The version entering production is an eight-high stack. According to the trade site Chip Dispatch, that's 32 gigabytes per stack, on the company's sixth-generation 10-nanometer-class process.
+
+Mass production is SK hynix's label, and its own marketing chief describes a narrower purpose. He said an early start means, quote, "we can supply production-grade units for qualification to multiple global customers." The research firm Omdia is more cautious still. It says the initial output appears to be aimed at commercial samples, rather than large-volume shipments.
+
+So keep the milestones apart. SK hynix has claimed a production start, and it's offering units for qualification. It hasn't shown a completed qualification, a volume shipment, or revenue. In the coverage we reviewed, no customer was named and no shipment timeline was given.
+
+There's also a taller version, a 12-high stack with 48 gigabytes. Chip Dispatch says it has been sampling since June, and that demand has shifted toward eight-high stacks. We haven't seen a reason given for that shift. But it does mean SK hynix appears to be starting with the part customers are moving toward. A production start on one configuration still tells you nothing about the readiness of the other.
+
+Why hurry, if the first output is mostly samples? Our inference is that it's about the relationship. Production-grade units let a customer qualify the part it would actually buy. A supplier that gets there first can fix problems while its rivals are still waiting for a slot. That's a real advantage. It's a head start, though, and not new supply.
+
+The other reason to hurry is Samsung. Counterpoint's third-quarter figures, relayed by a Korean semiconductor site earlier this month, put SK hynix at 44 percent of HBM revenue and Samsung at 35 percent. That's a nine-point gap. A year earlier, it was 33 points.
+
+The path matters more than the endpoints. On the same data, the gap actually widened to 37 points in the first quarter of this year. So all of the narrowing happened in just two quarters. That's a sudden break, not a slow erosion.
+
+And Samsung wasn't the only one gaining. In the latest quarter, SK hynix lost eight points of share. Samsung picked up four of them, and Micron picked up the other four. Micron is still a clear third, at 21 percent. But that's where it stood a year ago, so it has recovered lost ground rather than broken through.
+
+Now the caution. These are revenue shares, so they mix price, product generation and volume. They cover all HBM, not HBM4E, and they come from one tracker. They don't show that Samsung has caught up on technology or yield. Samsung says its mass-produced HBM4 is designed for Nvidia's Vera Rubin platform. That's a statement of design intent, not a confirmed shipment.
+
+Samsung is reportedly planning its own HBM4E production start for March. We have that from secondary coverage, not from Samsung. If the date holds, SK hynix's head start is about one quarter. So SK hynix still leads, but its lead is now short enough to contest.
+
+That brings us to price. Yesterday we reported that Bernstein had downgraded Micron, on concern that memory pricing is near its peak. What we didn't have was a mechanism. Supplier convergence is a candidate. When a buyer has three credible sources, each one finds it harder to hold its price.
+
+The timing is the catch. Micron says its 2027 high-bandwidth memory is already sold out, with price and volume agreed. So our inference is that new competition wouldn't show up in next year's numbers first. It would show up in the contracts that follow. A sold-out 2027 is evidence of tight supply today. It isn't evidence of durable pricing power, and investors shouldn't treat the two as the same thing.
+
+Follow that through to who gains and who loses. This part is our inference as well. For accelerator vendors, three credible suppliers would mean less dependence on any one of them, and more leverage in negotiations. For the memory makers, a share race can raise industry volume while it lowers each supplier's pricing power. So revenue growth and margin durability need to be valued separately.
+
+For anyone building AI infrastructure, the near-term effect is close to nothing. The first units are for qualification, so this production start doesn't by itself add compute. Buyers who are short of accelerators today shouldn't change their plans because of this announcement.
+
+Suppliers aren't the only ones who could reshape this market. The largest buyers may be looking for a way around it. On December 21st, TrendForce relayed a report from Taiwan's Commercial Times. It said Nvidia and other large customers had asked TSMC to study whether it could make 3D DRAM.
+
+On Tuesday we covered a report from the same newspaper, that Nvidia wanted the logic layer under the HBM stack moved to TSMC. This one goes further, to the memory itself. But two reports from one newspaper aren't two independent confirmations. Neither Nvidia nor TSMC has confirmed this one, and TSMC has said it remains focused on its foundry model. A request to study something is several steps short of a process, or even a sample. Treat it as a possible sign of buyer frustration, not as a new competitor.
+
+TSMC also gives us a check on the other explanation for weaker pricing, which is that demand is cracking. As of November, it wasn't. TSMC's revenue for the month was 16.99 billion dollars, up 63.5 percent from a year earlier. That's as reported by Motley Fool on Christmas Eve.
+
+Be careful how far you push that number. It's one month, and it looks backward. It doesn't separate AI from smartphones, or price from volume. What it does show is that there was no visible collapse in foundry demand. If memory pricing does loosen, rivalry between suppliers looks like the likelier place for it to start.
+
+So what would prove us wrong? Demand could grow faster than all three suppliers can qualify and ship. In that case, a third credible vendor doesn't create slack. Every qualified stack still finds a buyer, and prices stay firm even with the shares converging. Nothing we've seen this week rules that out. The convergence could also stall. Two quarters is a short record, and Counterpoint's fourth-quarter figures will be the next test.
+
+Here's the scorecard. On qualification timing, SK hynix claims the lead in HBM4E, but it hasn't shown a customer win. On revenue share, SK hynix is still first, Samsung is close, and Micron is a clear third. On pricing power, the memory makers look firm for 2027 and open to challenge after it. On foundry demand, TSMC was still growing fast in November. None of that ranks anyone on yield or technology.
+
+Three things to watch. First, a named customer or a shipment date for HBM4E, from SK hynix or from Samsung. Either would turn a claim into evidence. Second, the first signs of pricing for memory contracts beyond 2027. That's where our argument gets tested.
+
+Third, the bill Congress passed to tighten chip export controls on China. It would deny licenses for advanced processors like Nvidia's Blackwell line. Our inference is that it matters for memory too, because a market closed to those accelerators is also closed to the memory that ships with them. As we reported yesterday, the President has said he'll sign it. We haven't confirmed a signature.
+
+That's the briefing. Talk to you tomorrow.

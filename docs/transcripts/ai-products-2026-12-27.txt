@@ -1,0 +1,47 @@
+Good morning, it's Sunday, December 27th, and this is your Cautious Optimism briefing on AI products.
+
+Here's the thesis. The price list is the easiest number to find about an AI product, and it's telling buyers less and less. Today's three stories move outward from the model. We start with its price, go to the package sold around it, and finish with the account an agent runs under.
+
+Start with the price. On December 18th, Google released Gemini Helium, a fast model built for high-volume work. That's nine days ago, and this desk is only now getting to it. Google lists it at a dollar fifty per million input tokens and seven dollars fifty per million output tokens. According to the site DataStudios, that's the same price as Gemini 4 Hydrogen, the model it succeeds.
+
+The obvious reading is a free upgrade: newer model, same money. That reading is unproven. We found no measured comparison of the two models on speed, on quality, or on the cost of finishing a task. An unchanged price doesn't tell you that Helium does more for each dollar. It tells you only that the rate stayed put.
+
+And by our analysis, an unchanged rate is not an unchanged bill. If the new model writes longer answers, the bill goes up at the same rate.
+
+The shape of the pricing matters too. On Helium, output costs five times as much as input. So a tool that reads a long contract and returns one paragraph spends most of its tokens at the cheap rate. A tool that turns a short prompt into a long report does the opposite. Those are two very different businesses running on the same model.
+
+So a customer support team on Hydrogen has some homework before it switches. Run a sample of real tickets through both models. Count the tokens, the retries, and the wait. Then divide the total cost by the tickets actually resolved.
+
+There's a consequence here for software companies, and it's an inference. If list prices hold steady from one generation to the next, a vendor building on these models can't count on each upgrade to widen its margin. The savings have to come from how it designs the work: shorter outputs, fewer retries, and less text sent in the first place. The takeaway on Helium: price the task, not the token.
+
+If the token price doesn't settle the value, a vendor needs something else to sell. OpenAI's answer for banks and investors is a package.
+
+On December 22nd, OpenAI updated ChatGPT for Financial Services. It would be easy to mistake that for a launch, but the product dates from September 10th. OpenAI says it was shaped by a design partnership with Morgan Stanley and Evercore. So December's news is a refresh of something more than three months old.
+
+Three things changed. The product moved to GPT-6.3 Astra, OpenAI's flagship model. It gained a new financial search index, which OpenAI says runs on the same infrastructure as ChatGPT's web search. And it added data. Consensus estimates from LSEG let an analyst compare reported results with what the market expected. Grata Intelligence adds private company profiles, with ownership information and revenue estimates.
+
+So what does a finance firm get that an ordinary ChatGPT Enterprise customer doesn't? Mostly, it gets the data and the setup. When the product launched, OpenAI said teams could start on its bundled datasets immediately, quote, "with no separate contracts to negotiate or connectors to set up." Anyone who has waited on a data license knows what that's worth.
+
+The controls are more familiar. OpenAI says the product builds on ChatGPT Enterprise's existing sign-on, user provisioning, and role-based access. A firm can also create separate workspaces to enforce information barriers between teams. That matters to a compliance officer, but much of the foundation was already there.
+
+Our verdict is that this is a real product, and that its value sits in the packaging more than in the model. That has a second-order effect, which is again our inference. If the data arrives inside the assistant, the assistant becomes the place where analysts meet it. Data providers gain a new channel, but they also risk losing the direct relationship with the user.
+
+As for status, OpenAI says the finance product is, quote, "available today to financial institutions." Existing Enterprise customers ask their account team, and new customers go through sales. We found no published price. A buyer should ask for that price next to the cost of licensing the same data separately. They should also ask whether December's new sources come on the same no-contract terms. The takeaway: here, the thing to value is the bundle, and the bundle has no public price.
+
+Once a firm buys a package like that, whole teams start using it. Then a different question shows up. When an agent is shared, whose account does it run under?
+
+Cursor, the coding tool, has one answer. A timing note: this shipped on December 7th, so it's nearly three weeks old. Cursor's Cloud Agents are now multiplayer by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. A teammate can join an agent that's already running, steer it, or add context. If the agent is waiting on an answer, it picks up again once someone replies.
+
+That changes the workflow. A coding agent has often been one developer's private session. If that person is in a meeting, the work can stall. Now a colleague who knows the answer can supply it in the thread where the team is already talking.
+
+The detail that matters most is identity. Cursor says shared agents, quote, "run under a team-owned service account." It also says personal secrets, files, and skills no longer load onto the agent's machine.
+
+That removes a real risk. One developer's private credentials shouldn't be sitting on a machine that the whole team can direct. But it also creates a new job, and this part is our analysis, not a reported flaw. Somebody has to decide what the team account can reach. If that access is broad, anyone who can steer the agent may be able to reach systems they couldn't reach on their own. Cursor says each person's authorization, attribution, and billing still apply to their own work. But the shared agent itself runs under the team's account. And when several people steer one agent, responsibility for the result can blur.
+
+On Thursday, we said every control over an agent needs a named person responsible for it. A shared agent account needs one too. Our inference is that this pulls engineering managers and security staff into what used to be one developer's tool setup. We found no adoption or reliability data for the feature. So the takeaway on Cursor: before you share the agent, decide what its account can touch, and who signs off on that.
+
+Put the three together, and a buyer has three questions. What does a finished task cost on my own workload? What does the package add that I don't already have? And who owns the agent's access? None of those answers is on a price list.
+
+Three things to watch. First, whether anyone independent publishes a cost-per-task comparison of Helium and Hydrogen. Second, whether OpenAI publishes terms for its finance product, or a customer reports measured results. Third, whether Cursor or its users release reliability data on shared agents.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.
