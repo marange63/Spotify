@@ -1,0 +1,57 @@
+Good morning, it's Monday, December 28th, and this is your Capital Markets Radar.
+
+On Wednesday we said that trust in Nvidia had become an input to other companies' cost of capital. Now there's a size for it. Nvidia has disclosed guarantees that could expose it to as much as 118 billion dollars of other companies' obligations. That figure comes from Fortune, citing Nvidia's own SEC filings.
+
+We're spending today on this one story, because it runs through credit, Treasury yields and chip stocks at once.
+
+Start with what the number is. It's a ceiling, measured as of October 25th. It is not money Nvidia has borrowed or spent. And most of it sits in one place. The largest guarantee is capped at 105 billion dollars, and it supports SB Energy's data-center campus in Ohio. The tenant there is OpenAI.
+
+By our arithmetic, that one campus is about 89 percent of the maximum exposure. So this isn't a diversified book of small promises, where one failure gets absorbed by the rest. It's close to a single-project, single-tenant risk. So what: the concentration matters more than the total.
+
+The filing itself shows how the promise works. Nvidia's 10-Q says the Ohio guarantee is limited to defined portions of lease and power payments. It doesn't cover the full cost of the site. Payment is triggered only by certain tenant defaults. The filing also describes the support taking effect in stages, as each phase of the campus goes into service. And Nvidia says it hasn't made any payments on its guarantees to date.
+
+There's one more clause, and it's the most revealing. The guarantee can end early if OpenAI achieves what the filing calls "a satisfactory credit rating." That gives Nvidia a direct stake in OpenAI's credit quality, separate from how many chips anyone buys.
+
+Look at the asymmetry that creates. This part, and the next, is our inference. If OpenAI's credit gets stronger, the guarantee falls away, just when it's least needed. If OpenAI's credit stays weak, Nvidia stays on the hook. The exit works in the good outcome and does nothing in the bad one.
+
+The bad outcome has a second problem. The guarantee is most likely to be called when demand for AI has disappointed. That's the same world in which Nvidia's own chip sales would be weakest. So the bill would tend to arrive when the guarantor's earnings are already falling. So what: a promise like this is worth least in the scenario it was written for.
+
+It also changes how you should read Nvidia's demand. When a supplier helps support the financing of the AI buildout, some of its future sales may rest on its own credit. We don't know how much, and the evidence we have doesn't quantify it. But it's a reason to ask how much AI spending would go ahead without a sponsor.
+
+Now put that promise beside Nvidia's controls problem. According to Fortune, Nvidia's delayed quarterly report addressed an earlier clean opinion from its auditor, PwC, on internal controls. The report said that opinion "should no longer be relied upon." That's a statement about controls. It is not a restatement of earnings.
+
+We think the two issues compound each other. Nvidia is telling investors not to rely on a past assurance about its controls. At the same time, its partners' projects are relying on its promise to pay.
+
+Be careful with cause and effect here, though. When S&P cut Nvidia to double-A-minus last Tuesday, with a negative outlook, it blamed governance and oversight, and it said the finances remain strong. It did not pin the cut on the guarantees. So what: the guarantees are an additional reason to care about governance, not the explanation for the downgrade.
+
+That brings us back to a call we made on December 23rd. S&P has said that debt above one and a half times EBITDA could lead to another cut. We called that the distant risk, and the export investigations the near one. Those investigations concern Nvidia's export compliance, and S&P cited them in last week's downgrade. Our sources don't say who is running them. Does the guarantee ceiling make the debt trigger any less distant?
+
+It could, because of how the test is described. According to The Inference, a secondary source, the trigger includes credit support for partners or customers, if it helps push adjusted debt past that line. So guarantees can count. What we couldn't find is S&P's own math on how much of them it counts.
+
+Outside analysts have tried to fill the gap. Tech Times and The Inference both estimate that Nvidia would stay far below the trigger, even if every guaranteed dollar were treated as debt. Those are approximations, and S&P hasn't endorsed them. But they do point the same way as our original call.
+
+So we still see the debt trigger as distant, with less confidence than we had on Wednesday. In our view, two things together would bring it closer. One is a run of large new guarantees. The other is a fall in EBITDA, which would shrink the base that all that support is measured against. An AI downturn could deliver the second without any warning from the first.
+
+Our read is that a different constraint bites sooner. A guarantor on negative outlook has less room to keep making promises. If Nvidia becomes choosier, the developers with weak credit and no other sponsor will feel it first. They'd have to borrow on their own names.
+
+And those developers would be borrowing at a bad moment. A guarantee can narrow the credit spread on a project. It can't touch the Treasury yield underneath it. The 10-year yield was up 89 basis points for the year at its December 24th high, according to CNBC. That's on pace for the largest annual rise since 2022.
+
+And the market expects policy to get tighter, not easier. CNBC, citing CME FedWatch, had the odds of a January hike at 85 percent. That matters most for long-dated projects that depend on outside financing, and a data-center campus is a clear example. A company that funds itself from its own cash feels it far less. So what: the higher base rate reaches the project before it reaches the guarantor.
+
+If that's a real risk, where would you see it in prices? Probably not in the usual credit gauge. As we said on Saturday, Nvidia isn't a high-yield issuer, and a public high-yield index doesn't track private loans backed by chips. A calm index tells you very little about this particular exposure.
+
+Equities aren't flagging it either. The Philadelphia semiconductor index was still up 36.4 percent for the year, in CNBC's report on December 22nd. That's after the selloff that day.
+
+That may sound at odds with yesterday's briefing. We told you the main US momentum ETF had fallen nearly 22 percent since the end of June, and we read that as evidence of an AI derating. But the two differ in both window and holdings. So the momentum fund's fall doesn't tell us when chips made their gains.
+
+So what: chip stocks were still well ahead for the year, even after that selloff. That doesn't look like a market pricing a financing problem.
+
+So where does that leave us? The over-read is that Nvidia has 118 billion dollars of hidden debt. It doesn't. It has a contingent ceiling, with nothing paid so far and a built-in exit if its tenant's credit improves.
+
+The under-read is that a company this strong can shrug it off. The exposure is concentrated in one campus. It's tied to the same demand that drives Nvidia's own sales. And it rests on a guarantor whose controls are in question.
+
+Our view is that you should value AI infrastructure by asking who pays if the tenant doesn't. For the largest project here, part of the answer is the chip supplier. So treat the tenant and the supplier as one linked risk. If you own Nvidia shares and also lend to projects it supports, you may be less diversified than you think.
+
+Three things to watch. First, the minutes of the Fed's December meeting, due on Wednesday, for the path of that base rate. Second, any new Nvidia guarantee, or any change to the Ohio one, because that would tell you whether the concentration is growing. Third, any finding from the export-compliance investigations. They're still unresolved, and they were part of S&P's case for the cut.
+
+That's the Capital Markets Radar for December 28th. Stay cautiously optimistic, and I'll see you next time.

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Products &amp; Applications — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>AI Products &amp; Applications</h1>
+    <p class="date">Transcript · December 28, 2026</p>
+    <p>Good morning, it's Monday, December 28th, and this is your Cautious Optimism briefing on AI products.</p>
+    <p>Here's the thesis. AI vendors are starting to publish numbers closer to what a buyer actually pays for. That means a finished review or a finished job, not a raw token. It helps you build a budget. It tells you very little about whether the work was done well.</p>
+    <p>The cleanest example comes from GitHub, which has put an average price on a single AI code review. A timing note first. The changelog is dated December 15th, so this is catch-up coverage. It leads today because two dates attached to it are still ahead of us, and both affect what customers pay.</p>
+    <p>Copilot's code review comes in levels. GitHub estimates that an average review on the cheapest level, called Lite, uses about 25 cents in AI credits. On the most thorough level, called Max, it's about 10 dollars. The middle level, Balanced, averages a dollar fifty, and it's the built-in default today.</p>
+    <p>Those are GitHub's own averages, not fixed prices. A single review can cost more or less. But they give an engineering manager something to multiply. By our arithmetic, a hundred reviews would run about 25 dollars on Lite and about a thousand on Max. AI code review can now be planned by the unit, much like any other metered service.</p>
+    <p>So what does the expensive level do differently? GitHub says Max, quote, "runs independent passes across models from different providers and merges their findings." On December 23rd, we suggested sending agent-written code back through an unrelated model, because similar models may share blind spots. Max packages a version of that second look. That's our reading, not GitHub's stated motive.</p>
+    <p>It's a partial answer. Different providers' models can still miss the same kind of bug. And GitHub doesn't say which providers it uses, so a buyer can't judge how independent those passes really are.</p>
+    <p>That leads to the bigger gap. GitHub has published the cost of a review. We found no catch rate, meaning the share of real defects each level finds. We found no false-positive rate either.</p>
+    <p>The gap matters most at the top. Max costs 40 times as much as Lite. Without a catch rate, you can't tell whether the extra money buys safety or repetition. Cost per review is not cost per defect found, and the second number is the one that would justify the spending.</p>
+    <p>There's a consequence here for the rest of the market, and it's our inference. Once one large vendor publishes an average cost per review, buyers have a reason to ask every standalone code-review company for the same figure. We've seen no rival respond yet. But a vendor that could put a measured catch rate next to its price would have the stronger pitch.</p>
+    <p>Now to those two dates. The first is this Thursday, December 31st, when a holiday discount on automatic Adaptive reviews ends. Adaptive is the setting where Copilot chooses the review level for each pull request. The second date is January 14th, when Adaptive replaces Balanced as the built-in default.</p>
+    <p>The easy assumption is that bills go up. That's unproven. Adaptive can choose Max, which costs more than Balanced. It can also choose Lite, which costs less. The averages GitHub quotes don't include one for Adaptive, so the direction of the bill is unknown.</p>
+    <p>What does change is who makes the decision. Review depth moves from a fixed level to a choice the product makes, one pull request at a time. So before January 14th, do two things. Record what you're spending now, so you have a baseline. Then choose a review level on purpose, even if the one you choose is Adaptive.</p>
+    <p>One more check while you're in the settings. The same release made secret scanning, dependency checks, and license checks generally available. All three are off by default. General availability tells you a team can use them, not that anyone does.</p>
+    <p>So here's the takeaway on GitHub. You can now budget by the review, but you still need a policy for which code earns the expensive one. Our inference is that this becomes a routine engineering decision. Payments and authentication code might justify Max. A documentation change almost certainly doesn't.</p>
+    <p>GitHub put a price on the job. Google's claim is about how much work goes into one, and it means correcting something we said yesterday.</p>
+    <p>Yesterday we covered Gemini Helium, Google's model for high-volume work. We told you we had found no measured comparison between Helium and Hydrogen, the model it succeeds. That was wrong. Google's own announcement publishes comparisons, and we should have reported them.</p>
+    <p>The first is a coding test called SWE-sweep, which covers finding and fixing bugs across a whole repository. Google reports 18.9 percent for Helium, against 13.5 percent for Hydrogen. That's a relative gain of about 40 percent. It's also still a low score. Google's post doesn't spell out exactly what the percentage counts, so treat it as a sign of direction, not a success rate you can plan around.</p>
+    <p>The second comparison goes straight to the bill. Google says that at its default thinking setting, Helium matches Hydrogen's top intelligence score, quote, "while using over 40% fewer output tokens." With the token price unchanged, that would be a real saving. But Google doesn't name the test behind the figure, and it doesn't define that default setting.</p>
+    <p>There is some outside evidence, and it's less flattering. Artificial Analysis, an independent benchmarking firm, has measured each model on its own Intelligence Index. It ran both at a heavier thinking setting, called Xhigh. It reports them on separate pages, so the side-by-side is ours.</p>
+    <p>At that setting, the saving nearly disappears. Helium used only about three and a half percent fewer output tokens per task. And it wasn't cheaper. The average came to $3.80 per task for Helium, against $3.74 for Hydrogen.</p>
+    <p>That doesn't prove Google wrong. The two measurements may describe different settings, and both claims could hold. But we found no independent support for the 40 percent figure. The practical reading is that the saving may depend heavily on how hard you ask the model to think. That's our inference. So a team switching to Helium should test the setting along with the model.</p>
+    <p>Even a confirmed token saving wouldn't settle the question. If a model uses fewer tokens but fails more often, the retries can eat the difference. And neither a repository-wide coding test nor a general intelligence index looks much like a support queue or a document pipeline. The takeaway on Helium is that Google's figures are a reason to run the test on your own work, not a substitute for it.</p>
+    <p>Put the two stories together. A buyer needs two numbers side by side. One is what a finished job costs. The other is how often it's done right. GitHub supplies its own average for the first, and nothing we found on the second. Google supplies its own benchmark for part of the second, and a token claim that outside testing hasn't backed up. Neither gives you both numbers for your own work. For now, that measurement is yours to make.</p>
+    <p>Three things to watch. First, whether GitHub, or anyone independent, publishes a measured catch rate for each review level. Second, whether GitHub publishes an average cost for Adaptive once it becomes the default on January 14th. Third, whether anyone independent compares Helium and Hydrogen on the cost of a correctly completed task, at the settings customers actually use.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.</p>
+  </main>
+</body>
+</html>
