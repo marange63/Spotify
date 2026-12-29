@@ -1,0 +1,53 @@
+Good morning, it's Tuesday, December 29th, and this is your Cautious Optimism briefing on the frontier AI labs.
+
+One disclosure first. Anthropic makes the model behind this show, and it comes up briefly today as a competitor to others in the story.
+
+Here's the thesis. Washington can fence off hardware, but it can't fence off model weights. So the contest is shifting toward who sets the open-weight default. Nvidia's path back into China is about to get narrower. And Nvidia now says it wants to build frontier models of its own, and give them away.
+
+Start with the chip bill. Last Tuesday we told you to watch whether the president would sign the export control package. On Saturday, our semiconductors briefing quoted him saying he would. On Sunday he reversed himself.
+
+CNBC reports that he posted on Truth Social that he won't sign. He said the bill "is not necessary, and does serious damage to our relationship with China." But he also said he'd let it become law without his signature. By our count, that happens around January 1st. So it's not law yet.
+
+The obvious reading is a fresh compute shock for the Chinese labs. We'd challenge that. The best description we have is a summary from the House Foreign Affairs Committee, not the final text. It describes three different things.
+
+First, the bill keeps Nvidia's Blackwell-class chips out of China. But as we reported last Tuesday, citing CNBC, the package writes into law bans the president already had in place. Second, Nvidia's older H200 class isn't banned outright. It gets strict security conditions and a review by Congress. Third, the committee says the bill "codifies and strengthens" existing limits on remote access to AI chips. That's the route where a lab rents restricted computing power instead of buying it.
+
+So for DeepSeek, Alibaba or Moonshot, very little about Blackwell changes this week. What changes is the chance of a reversal. A president can loosen his own policy in an afternoon. Loosening a statute takes Congress. On buying Blackwell chips, our inference is that Chinese labs lose an option, not a supply line.
+
+Renting is the open question. The committee says those limits get stronger, but its summary doesn't say by how much. If Chinese labs lean heavily on rented chips, that's where the bill could hurt. So the wall gets more durable, and we can't yet say how much higher.
+
+At least one lab was already building around that wall. A report drawing on Nikkei says DeepSeek's December 14th changelog describes how its V4.1 Flash model was trained. It used both Nvidia and Huawei chips. Before that, DeepSeek had used Huawei chips only for inference.
+
+That's a meaningful step, because training is the harder job to move off Nvidia. But DeepSeek hasn't said how much of the work Huawei's chips did. It could be a large share or a token one. If it's large, our inference is that the law bites hardest on labs that haven't started the same shift. Domestic training has a foothold, but nobody outside DeepSeek can measure it.
+
+If the wall binds, the evidence should show up in what Chinese labs build and how they distribute it. Two recent releases help, as long as we don't ask too much of them.
+
+Alibaba's Qwen team has reportedly put out Qwen4-35B-A3B, the first open-weights model in its Qwen 4 line. That matters for the open-weight default, because developers can run and adapt a Qwen 4 model on their own hardware. Moonshot's Kimi K3.2 Flash, which we covered on Friday, is a different case. In the reporting we have, it still runs only inside Moonshot's own apps. The weights and the API are promised, not shipped.
+
+It's tempting to look at releases like these and say export controls have failed. That doesn't follow. Smaller, sparse models are designed to be cheap to run. They tell you little about the computing power needed to train the next frontier model. The controls could be failing at the cheap tier and working at the frontier, both at once.
+
+The opposite conclusion is just as weak. A chip ban doesn't prove that Chinese labs fall behind. And open weights themselves can be read two ways. They can be a strategy for winning developers. They can also be a sign that a lab lacks the capacity to sell hosted models at scale. The real test is the next frontier-scale training run, and we haven't seen that evidence.
+
+Chinese labs aren't the only ones who see value in giving models away. On the No Priors podcast released last week, Nvidia's Jensen Huang said the company will be a frontier AI model company. According to coverage of the interview, the plan is open base models that partners can fine-tune. They span robotics, autonomous driving, biology and simulations of the physical world.
+
+His claim was blunt. "With the exception of language, we are the frontier." That's a chief executive grading his own work, and we've seen no benchmark attached. The exception matters even more. Language is where OpenAI, Anthropic and Google compete hardest. Nvidia has its own language family, called Nemotron, and Huang concedes that it trails. So Nvidia isn't yet a direct threat to those three in their core product.
+
+Why would a chip company give models away? Here's our inference. Nvidia doesn't need to earn a return on every token. A capable free model gives more companies a reason to buy computing power, and Nvidia sells the computing power. A lab that lives on model revenue can't play it that way.
+
+There's a cost to that strategy. Nvidia would be competing with some of its own customers, including SpaceX, which owns xAI. A customer that trains its own models then has one more reason to diversify toward custom silicon. That's inference too, but it's the risk to watch.
+
+For investors, put two facts side by side. The bill lowers the odds of a China recovery for Nvidia. Open models are one way to build demand somewhere else. No source says the first caused the second, but they pull in the same direction.
+
+Now suppose the Chinese models and the Nvidia-backed ones both keep improving. Our inference is that the pressure lands first on the closed labs' cheaper tiers. It also lands on independent open-weight labs, such as Mistral, that don't have a chip business to pay the bills. The takeaway is that free models are most dangerous to whoever has to charge for something similar.
+
+That pushes the closed labs toward the other end of the market, where scarcity is the product. Last Tuesday we said OpenAI's Voyager program, which sells early access to a model called GPT-Ada, had no named customer. Now secondary reports name AMD and Shopify as partners. We haven't seen OpenAI confirm that in the material we have.
+
+Even if it's right, a named partner isn't a disclosed contract. There's still no price and no signed value. So Voyager has moved from a pitch to reported participation, and it hasn't reached booked revenue.
+
+So, the scoreboard. On compute access, the US labs' edge gets more durable, while Huawei gains a foothold of unknown size. On open-weight distribution, Alibaba adds a release, Moonshot still owes one, and Nvidia declares its intent. On ecosystem control, OpenAI has reported partners for a model the public can't test. On monetization, nobody has proved anything new.
+
+Two names are missing from that list. Anthropic released Claude Opus 5.6 on December 21st, and we covered it the next day. Since then, we've found no fresh move from Anthropic or Google solid enough to score. That isn't the same as either one standing still.
+
+Three things to watch. First, whether the chip bill formally becomes law around January 1st. Second, whether Kimi's weights and API actually ship. Third, a safety promise that comes due on Thursday. Early this month, six companies, including OpenAI, Anthropic and Google, pledged to hire external safety auditors by the end of December. The pledge isn't binding, so watch whether any of them names one.
+
+That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.

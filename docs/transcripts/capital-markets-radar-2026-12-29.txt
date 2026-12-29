@@ -1,0 +1,59 @@
+Good morning, it's Tuesday, December 29th, and this is your Capital Markets Radar.
+
+The United States struck Cuba on Monday, and the price of oil went down.
+
+Brent settled at 90.15 dollars a barrel, off 0.7 percent on the day, according to CNBC. A military strike would normally add to the fear in that price. This one didn't, and the reason is geography.
+
+Cuba hasn't imported any crude since March. Last year it was taking only about 35,000 barrels a day. Those figures come from Kpler, by way of CNBC. So there was almost no supply at risk, and the market declined to pay for it. Oil prices the location of a shock, not the size of the headline.
+
+This also updates something we said on Thursday. Part of crude's risk premium had come out, and we warned that it could return just as fast. Monday brought a military shock, and it didn't return. Brent is within a dollar of where it settled last Wednesday.
+
+Don't take that as proof that geopolitics has stopped mattering. Janiv Shah of Rystad Energy says the market is "pricing in a small chance of immediate resolution." We read that as a comment on the Middle East, which is where the barrels are. And this was one settlement in thin holiday trading. It tells you very little about how oil would react to a real supply disruption.
+
+There's a second-order point for rates. Oil that doesn't spike removes one upside risk to headline inflation. But oil that stays near 90 dollars is no help to the Fed either. The 10-year Treasury yield was flat on Monday, at 5.03 percent. The market is charging for exposure, not for headlines, and investors got no discount-rate relief out of the day.
+
+If headlines aren't setting prices, what is? Look at the front end of the Treasury curve.
+
+The 2-year yield was 4.85 percent on Monday. Set that against the Fed's own published path. After this month's hike, the median official projection for the policy rate in 2027 is 4.6 percent, according to TD Economics. By our arithmetic, the 2-year sits about 25 basis points above it.
+
+On Thursday we said the 2-year was trading on whether the Fed still wants a second move. This comparison sharpens that, because the yield is already above the path the Fed has laid out. If that gap is investors pricing extra hikes, a Fed that merely sticks to its projection could pull the 2-year lower. If it's term premium, or year-end supply and thin liquidity, it may not.
+
+The evidence we have can't separate those causes. So treat the gap as a fact, and any explanation for it as a guess.
+
+The consequence is easier to see, and this is our inference. Short Treasuries paying about 4.85 percent are serious competition for long-duration stocks, for leveraged credit and for bitcoin. As long as they pay this much, every risky asset has to clear a higher bar.
+
+The first place to look for that higher bar is inside the stock market, in the split between growth and value.
+
+The Russell 1000 Value index was up 21.8 percent for the year as of December 24th. The Growth index was down 4.5 percent. BigGo Finance, citing the Financial Times, calls that 26-point gap the widest since the dot-com bubble burst.
+
+The easy explanation is that the AI trade broke. But that runs into a problem we raised yesterday. The Philadelphia semiconductor index was still up more than 36 percent for the year, in CNBC's report on December 22nd. If AI had simply been marked down across the board, chips shouldn't look like that.
+
+Part of the answer is mechanical. In June's Russell reconstitution, three big chip names moved in full from the value index to the growth index. They were Micron, SanDisk and AMD, according to the consultant Callan. BigGo reports that the shares which moved then fell in the second half, once growth owned them. So whatever those stocks did before the move counted for value, and the later decline counted against growth. Any gains before June helped value, and growth got only the slide.
+
+That doesn't make the whole gap an accident. The reporting also points to higher rates and to worries about AI, and both fit what the bond market is telling you. What we can't give you is the split. We found no breakdown showing how much came from the reshuffle, and how much came from investors paying less for growth.
+
+What we can tell you is what the growth index looks like now. Callan puts semiconductors at about one-third of its weight. So an investor who buys the growth benchmark today is making a large and specific bet that demand for chips holds up. Check what your growth index owns before you blame AI for what it lost.
+
+Stocks at least get repriced every day. Private loans don't. But some of the funds that own them are listed, and there the doubt is out in the open.
+
+Morningstar DBRS tracks 45 listed business development companies. At the start of December, 26 of them traded below 70 percent of their reported net asset value, according to Reuters. At the beginning of 2025, it was just three. That is the public market disputing private marks.
+
+It is not a measure of losses. These funds borrow, so a small doubt about the loans becomes a bigger doubt about the equity. Fees, dividend risk and forced selling can all deepen a discount too.
+
+But it does tell you about trust. On Sunday we said that easing redemptions buy private credit managers time, without making the loans any better. Here, investors who can sell on a screen are no longer taking the reported values at face value. If you hold an unlisted fund with similar loans, you have the same question and no daily price to answer it.
+
+The discount can also do some damage of its own, and this is our inference. A fund trading far below net asset value can't easily issue new shares without diluting the holders it already has. That limits how much it can lend, and it could happen just as weaker borrowers need to refinance. Treat the discount as a warning about the marks and a constraint on new credit, not as a loss estimate.
+
+Those are assets with cash flows people doubt. Bitcoin has no cash flows at all. With nothing to pay a holder for waiting, we'd expect it to feel the pull of a 4.85 percent Treasury directly.
+
+Fortune had it at about 48,200 dollars early on Monday. We gave you roughly 49,300 for Saturday, from a different source. So the strong day of ETF buying on Christmas Eve hasn't led to a lasting move up in price. It hasn't led to a breakdown either, because bitcoin is still well above its December 5th low of about 40,900. We don't have ETF flows for Monday, so we won't guess at who was trading. The buyer showed up last week, and the follow-through hasn't.
+
+Put it together. There are two over-reads here. One is that a calm oil price means geopolitical risk has gone away. The other is that a deep discount on a listed credit fund equals the loss on its loans.
+
+The under-read is the discount rate. It doesn't make headlines on a quiet Monday, but it's still working against anything that depends on distant growth, on hard-to-check loan values, or on no cash flow at all.
+
+Our view is that this should change how you count your diversifiers. Suppose you own a growth index, an unlisted private credit fund and some bitcoin. That looks like three different asset classes. With short Treasuries paying what they do, we think all three share more rate exposure than the labels suggest.
+
+Three things to watch. First, the minutes of the Fed's December meeting, due tomorrow. Look for how officials see the path beyond that 4.6 percent median. Second, any actual disruption to crude flows from the Middle East, because that's the test Cuba didn't provide. Third, bitcoin ETF flows once tax selling ends on December 31st.
+
+That's the Capital Markets Radar for December 29th. Stay cautiously optimistic, and I'll see you next time.

@@ -1,0 +1,71 @@
+Good morning, it's Tuesday, December 29th, and this is your digital money briefing.
+
+Here's the thesis. Crypto's two big dollar pools, stablecoins and the bitcoin ETFs, have stopped shrinking for now, but neither has started growing. One stock, Circle, rallied 15 percent anyway, and that looks more like a bet on the market than evidence of more digital dollars.
+
+Start with that rally. Circle's shares went from $40.71 on December 16th to $46.82 on December 23rd. That's where our price window ends, so we can't tell you whether the gain has held.
+
+The timing matters more than the total. About two-thirds of the gain came on a single day, December 17th. Crypto stocks jumped together that day, and the S&P 500 rose about 3 percent. By our arithmetic, Circle gained roughly 10 percent in that one session, at least three times the index.
+
+We haven't pinned down what set off the wider rally. Our Capital Markets desk weighed strong earnings and short covering at the time, and didn't settle on either.
+
+Either way, Circle's jump looks like high-beta risk appetite. It doesn't look like news about Circle.
+
+There was one company-specific headline that week, a funding commitment to a trading platform called Variational. But the shares rose only nine-tenths of a percent on the day it was announced. So that deal doesn't explain the rally either.
+
+For shareholders, our inference is that they may own more index risk than they think. A stock that rises with the market can fall with it, even if the business underneath holds steady.
+
+So did the business grow too? Start with the widest measure, the total supply of stablecoins. DefiLlama put it at $277.7 billion on December 28th.
+
+That settles something we left open. On December 22nd, we told you the float was still draining. The same tracker had just gone from $278.6 billion to $277.6 billion in two days. A week later, the total is essentially unchanged. So the drain we described has paused.
+
+Paused is the right word, and no stronger one. This is one flat week, on an aggregator's reading, not an attestation from Tether or Circle. And look at how it overlaps with the stock. During Circle's rally, the total slipped by about a billion dollars, then went sideways. At no point in our readings did the pool grow enough to explain a 15 percent move.
+
+There's a small read-through for Treasury bills. Issuers hold bills against these tokens. If the float is flat, that source of demand has stopped falling at the margin. It isn't adding anything new. That's our inference, not a measured flow.
+
+Now the strongest case for Circle, because the total is not the right test of its business. Circle doesn't earn money on Tether's tokens. What matters is the supply of its own coin, USDC, and the yield on the reserves behind it.
+
+The third quarter shows how those two forces interact. We're relying here on a third-party summary of Circle's quarterly filing, not the filing itself. It says reserve income fell 7.5 percent from a year earlier, to $657.6 million. The return on those reserves dropped from 4.2 percent to 3.5 percent.
+
+Put those together, and there's a detail that's easy to miss. The yield fell by about a sixth, but the income fell by much less. By our arithmetic, that means the average reserve balance was roughly a tenth larger than a year before. So Circle had more digital dollars to earn on, and still earned less. Growth in the float was real, and lower rates more than consumed it.
+
+The same summary gives the sensitivity. Each percentage point on rates moves twelve months of reserve income by about $739 million. That's more than a quarter of the third quarter's annualized pace.
+
+It cuts both ways. If investors expect higher short rates, or a bigger share for USDC, they could rationally pay more for Circle while the total float goes nowhere. If rates fall instead, a flat float offers no cushion.
+
+There's one more point in the bulls' favor. Reserve income was 76 percent of revenue, down from 96 percent a year earlier. Simple arithmetic says that revenue from other sources grew a great deal. What we can't tell you is how much of it will recur.
+
+And we have a gap on the piece that matters most. DefiLlama had USDC at about $69 billion on December 28th. We couldn't find a matching figure for the start of the rally. So we can't say whether USDC grew that week.
+
+The takeaway is that Circle's rally may turn out to be justified, but nothing we can measure justifies it yet.
+
+The other dollar pool shows the same pause, but first, the shock that shaped its month. As we've reported, the NSA warned on December 2nd of a threat to the cryptography that protects sensitive information. Markets read that as a quantum-computing risk to bitcoin. Over the next few days, bitcoin fell by roughly 30 percent.
+
+It has won back only part of that. Bitcoin was around $48,200 early Monday morning, against roughly $58,800 before the fall. That's still about 18 percent lower. Price feeds varied by more than a thousand dollars on Monday, so that's approximate.
+
+Now the flows. The US spot bitcoin ETFs lost a net $1.7 billion in December through Christmas Eve, the last session we have. That total isn't new. What's new is its shape.
+
+On December 27th, we told you we had no verified total for the first days after that warning. We can now estimate it: roughly $1.4 billion of outflows in four sessions, December 1st through the 4th. The window opens the day before the warning. That's about four-fifths of the month's net loss. One day, December 3rd, accounts for $715.6 million.
+
+Here's how we got there. We took the month's total and removed the three weeks we'd already reported, which net to about $320 million of outflows. This is our arithmetic, across more than one tracker report, so treat it as an estimate.
+
+It changes how the month reads. December wasn't a steady leak. It was one violent week, followed by three weeks that swung hard and mostly cancelled out.
+
+It also qualifies what we said on Sunday. We used those last three weeks to argue that December's selling was modest. The selling around the early-December crash was much heavier. The larger conclusion still holds, though. November alone lost $6.2 billion, so the quantum scare can't be the main reason for the year's outflows.
+
+Nor does the timing prove a cause. Quantum fear, leverage being unwound, and ordinary macro selling all overlapped in those few days. We can pin the outflow to the week. We can't pin it to a reason.
+
+The month has a second concentration, and this one is in who sold. BlackRock's fund, IBIT, lost about $1.4 billion in December. That's equal to about 83 percent of the net outflow for the whole group.
+
+Part of that is size. The largest fund should usually see the largest flows. But it changes what the headline means. A monthly ETF number is largely a reading of one fund's clients, not a survey of institutions.
+
+So weigh the two sides. The bull case is that a source of selling has gone quiet in both pools at once. If that lasts, it has real value. Prices don't need a flood of new money to stabilize if the sellers are finished. And Circle has shown that it can grow its reserves over a year, even if lower rates hid it.
+
+The skeptic's answer is that neither pool shows new dollars arriving. The stablecoin total is flat after a decline. The ETFs' latest week was close to zero, and it came straight after a 900 million dollar loss. Meanwhile, the stock most closely tied to digital dollars made most of its gain on a day when nearly everything in the sector went up.
+
+Our judgment is that selling pressure has eased for now, and demand is unproven. Those are two separate claims. Only the first has any evidence behind it, and it's thin: one quiet week in each pool.
+
+Three things to watch. First, whether USDC grows in absolute dollars, because that's the number Circle actually earns on. Second, the ETF sessions after Christmas Eve, and especially the first full week of January, when the holiday distortions fade. Third, how Circle trades on a weak day for stocks. Holding up then would suggest that investors are buying the business and not the beta.
+
+The bottom line: the outflows have paused, for about a week, and a rally in Circle's stock is not proof that the dollars are coming back.
+
+That's digital money for December 29th. Thanks for listening, and we'll be back tomorrow.

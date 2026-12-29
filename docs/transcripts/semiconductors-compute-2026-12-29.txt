@@ -1,0 +1,49 @@
+Good morning, it's Tuesday, December 29th, and this is your semiconductors and compute briefing.
+
+A full order book protects a supplier's volume. It doesn't protect its terms. Washington is close to rewriting the terms for the companies that make chipmaking tools. And in memory, the biggest customer appears to be rewriting them for the suppliers.
+
+Start with a correction. On Saturday and Sunday we told you the President had said he would sign the chip export-control bill. He has since changed course. On Sunday he posted, quote, "I will allow this misguided Legislation to move forward, but will not sign it." He called the bill unnecessary, and said it damages the relationship with China.
+
+That changes the politics more than the legal force. The House passed the bill 331 to 0, and the Senate was unanimous too. NBC News reports that it reached the President on December 21st. He has until January 1st to sign it or veto it. If he does neither, it becomes law automatically, and an unsigned law binds exactly as a signed one does.
+
+But it isn't confirmed as law yet. He has stated an intention, and he has already changed his mind once. There's also a procedural question. If Congress is adjourned in a way that prevents a bill's return, not signing can work as a veto. We found nothing that settles whether that applies here, so treat enactment as likely, not done.
+
+Now to the part of the bill we've only mentioned in passing, which is equipment. We're working from a published summary here, not the final text. It says the covered tools include advanced lithography, hybrid bonding, and through-silicon-via manufacturing. The first of those is central to leading-edge logic. The other two are central to stacking and advanced packaging. So the bill reaches beyond the most advanced transistors, and into how chips are joined together.
+
+The bigger lever is aimed at allies. Commerce and State would have to seek matching controls from the main supplier countries, notably the Netherlands and Japan. The deadline is 150 days. If those countries don't align, and the delay is judged a national-security risk, Washington would extend its own controls to specified equipment made there.
+
+That condition matters. The fallback isn't purely automatic, because somebody has to make the judgment. This is where a reluctant President could still count. Our inference is that his hostility could shape how quickly Commerce writes the rules, and how hard it enforces them. What he can't do alone is erase the obligation. A later administration can loosen an agency rule. Undoing a statute takes Congress.
+
+So who is exposed? The Netherlands is home to ASML, and Japan is home to Tokyo Electron. We found no source saying the bill names either company, so their exposure is our inference from the countries involved. For American toolmakers like Lam Research and Applied Materials, it cuts two ways. Tighter rules threaten their sales to China. But if allies align, foreign rivals would have a harder time filling the gap.
+
+There's a trap here for investors, and this is also inference. Chinese customers have a reason to pull orders forward before restrictions bite. That could flatter equipment sales in the near term, and leave a hole later. So a strong China quarter from a toolmaker wouldn't prove durable demand. The order book tells you what has been bought. It doesn't tell you whether the next order will be allowed.
+
+That's Washington changing the terms from outside. In memory, the pressure is coming from the customer.
+
+On Sunday we led with SK hynix's claim that it had started mass production of HBM4E, its next AI memory chip. It began with a stack of eight memory dies, rather than twelve. We said we hadn't seen a reason why demand was moving that way. Now there's a reported one, and it's Nvidia.
+
+TrendForce, relaying Korean press, ties the move to a shift in Nvidia's demand. It says Nvidia is reportedly even requesting stacks of just four. That isn't an Nvidia statement, and no source gives Nvidia's reason. Yield, cost, power, and simple availability are all candidates. But if the report is right, the customer is setting the product, and the memory makers are adjusting to it.
+
+The arithmetic shows why that matters. This is our inference. Take the same number of good memory dies, and build stacks of eight instead of twelve. You get fifty percent more stacks, and each one holds a third less memory. Shorter stacks should also be easier to build, because there are fewer layers to bond.
+
+But the bottleneck doesn't vanish. It can move. Every stack still needs its own base die, and its own place in the package. So more, smaller stacks could ease the strain on memory makers, and add to it in advanced packaging.
+
+There's a cost for accelerator buyers too. Shorter stacks mean less memory per accelerator, unless more of them are fitted. That matters most for memory-hungry inference. A cloud provider could find it easier to get accelerators, and still need more of them to serve the same large model. So unit shipments could overstate how much useful capacity has been added.
+
+You might expect the first supplier to the new configuration to be the winner. TrendForce doesn't. It projects that SK hynix's share of HBM revenue will fall from 45 percent in 2026 to 32 percent in 2027. That's a loss of 13 points in the year after it got there first.
+
+Samsung is the rival to watch. It's targeting mass production of its own version in the first half of 2027, with volume ramping in the second half. Those are targets, and the share figure is a projection, so neither is a result. But the lesson holds. Being early and holding share are separate advantages, and SK hynix has only shown the first.
+
+Now the strongest argument against us. Maybe the suppliers hold the better hand. On its December 17th earnings call, Micron said it was sold out of high-bandwidth memory for calendar 2027, with pricing and volumes finalized. Management blamed the wider shortage on factory space. It said the industry is, quote, "severely short of cleanroom space."
+
+On that reading, demand is limited by supply, not by economics. Shorter stacks could simply be how a constrained industry ships more units. That would be a sign of scarcity, not of supplier weakness. And we can't rule it out.
+
+Two things would settle it. One is a stated reason from Nvidia. The other is pricing on contracts beyond 2027. Micron's new prices take effect on January 1st, three days from now, and it says they're significantly higher than this year's. That protects next year. It says nothing about the mix or the price of the contracts that follow.
+
+It also doesn't describe all of memory. One third-party data aggregator shows a server DRAM benchmark edging up in November. Over the same month, a NAND benchmark fell 8 percent. So HBM scarcity isn't a blanket memory supercycle, and investors shouldn't value it as one.
+
+Here's the scorecard, one dimension at a time. On policy access, the toolmakers have lost ground, and the size of the loss depends on how the rules are written. On time to market, SK hynix leads. On share, the projections favor its rivals. On pricing power, the memory makers look firm for 2027, and unproven after it. The valuation point is the same for both groups. Contracted volume deserves credit. The durability of the terms has to be argued separately.
+
+Three things to watch into the new year. First, confirmation that the export bill has become law, and then the first rules from Commerce. Second, a named customer for HBM4E, or an explanation from Nvidia for the shorter stacks. Third, any disclosure around the January 1st price reset.
+
+That's the briefing. Talk to you tomorrow.

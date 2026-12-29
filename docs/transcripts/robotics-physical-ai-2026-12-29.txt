@@ -1,0 +1,61 @@
+Good morning, and welcome to your Cautious Optimism briefing on robotics and physical AI for Tuesday, December 29th.
+
+Winter storms reportedly took San Francisco's robotaxis off the road over the holidays. Zoox is said to have paused rides there on December 24th. Waymo reportedly did the same around December 26th.
+
+That sets up today's theme. In each of our stories, the limit is not how clever the machine is on a good day. It is everything around the machine: weather, parts, testing, contracts and licenses.
+
+A word on evidence first. Most of today's news reaches us through secondary reports, and we have not seen the underlying documents. We will tell you where that matters. And on robot foundation models, we found no fresh evidence today.
+
+Start with the storms. Pausing is the cautious choice you want from a driverless operator. But it also tells you something about the product. Two of the most experienced fleets in the country still treat a bad enough storm as a reason to stop.
+
+That has a cost. On December 23rd, we estimated that Waymo averages about nineteen rides per vehicle per day across its cities. That was our math, from the company's reported totals. When a city pauses, those rides fall to zero. The vehicles and the depots still have to be paid for.
+
+There is a second problem, and this is our inference. A storm hits every car in a city at once. A human driver can choose to work through the rain. A paused fleet misses that demand entirely. So a robotaxi model built on average utilization should also carry a line for weather days. We have no count of the hours lost, so we cannot size that line yet. The takeaway is that uptime belongs in the valuation, right beside safety.
+
+Tesla, meanwhile, is pushing forward. It reportedly began driverless rides in its two-seat Cybercab in Miami on December 10th. It has also reportedly applied in California for a permit to test without a safety driver.
+
+Now there is a safety question to go with that push. A report published yesterday cites excerpts from a police report in Round Rock, Texas. It says a Cybercab made an unsafe lane change before a crash.
+
+Be careful with this one. We have not seen the police report. We do not have a confirmed crash date, and we cannot say whether the software was in control. One crash also cannot give you a failure rate.
+
+What it can do is raise the pressure for disclosure. On December 25th, we said a strong average and a dangerous rare failure can exist in the same fleet. Waymo publishes an average, so outsiders have something to argue with. The useful answer from Tesla would be miles driven, crashes, and who or what was in control. Until we have that, treat the crash as a question, and not as a verdict on the Cybercab.
+
+The same gap between a working machine and a working business shows up in trucking. There, though, the bottleneck is the factory.
+
+Aurora Innovation is reportedly building about twenty driverless trucks a week. Trade coverage says the ramp is running about six weeks late. The reported causes are material shortages and problems in end-of-line testing. A milestone of two hundred trucks may now slip into February. We have not confirmed those figures in Aurora's own shareholder letter.
+
+Six weeks late sounds bad. The arithmetic is more interesting. Aurora is reported to be targeting more than a thousand driverless trucks by the end of 2027. At twenty a week, a thousand trucks takes fifty weeks. From early December, Aurora had about fifty-six. So if the reported pace is real and it holds, the 2027 target survives this delay. But there is little cushion left. Another slip of the same size would use it up.
+
+The harder number comes after that. Aurora's goal for 2030 is reported at thirty thousand trucks. Getting there from one thousand, in three years, means building roughly a hundred and eighty-five a week. That is about nine times today's reported rate. Those sums are ours, not the company's.
+
+So the delay matters less for its length than for its cause. If testing is already a constraint at twenty trucks a week, it has to work at nine times the volume. That is a manufacturing problem. A better driving model does not solve it.
+
+It matters for customers too. The carrier Hirschbach reportedly plans to run five hundred autonomous trucks, paying for the driver as a service, starting in 2027. Under that kind of model, a truck stuck in testing is not hauling freight, and should not be earning service fees. For Aurora, then, the number to watch is not the 2030 goal. It is trucks delivered per week.
+
+In defense, the constraint changes again. The buyer is a government, and the question is who controls the whole system it buys.
+
+Shield AI, which makes autonomy software for military aircraft, reportedly agreed in November to buy Echodyne, a radar maker. The price is reported in the billions of dollars, with closing expected in early 2027. Separately, Anduril's British arm reportedly signed a contract this month with the UK Ministry of Defence. It covers autonomous drones that would fly ahead of Apache helicopters. That one is reported in the tens of millions of pounds.
+
+These are different companies and different kinds of money, so do not read them as one trend line. Assembling the full stack is priced in billions. The contract we can point to this month is a small fraction of that. That compares a purchase price with one contract, so it shows where capital is going, not what it earns.
+
+Here is the strategic logic, as we read it. An autonomy company that relies on someone else's radar depends on that supplier's price, schedule and data. Own the radar, and you can tune the sensor and the software together. You may also gain a say in what your rivals can buy.
+
+The exposed group is the traditional defense contractors that sell sensors as separate subsystems. If perception comes bundled with autonomy, that margin is at risk. The counterargument is that militaries may resist being locked in to one vendor, and insist on open interfaces. So this is a bet on integration, and the contracts have not yet proven it right.
+
+Military use is also part of Beijing's stated reason for a new export rule that starts today. China now requires licenses to export certain legged robots, along with related joints, software and technology. The commerce ministry says the covered items have, quote, "clear dual-use characteristics."
+
+Walking robots and wheel-legged robots are caught if they meet technical tests, such as weight and movement speed. High-torque joints are reportedly caught too. Machines that miss those tests fall outside the hardware rule. But the software and technology controls reportedly reach every type of legged robot. We have no sourced figure for how much of the market that covers.
+
+The clock starts today, and there is no result yet. As of last night, we had found no reported license decision, and no confirmed Western buyer caught by the rule.
+
+On December 23rd, we argued that export licensing can redirect growth rather than stop it. This is now a live test of that idea. Quick, predictable approvals would make the rule mostly paperwork. Slow ones would act like a tax on time. Western robot makers would then have a stronger reason to pay more for joints made elsewhere. Delay alone could do that, without a single refusal. So watch how long the first licenses take, and not just whether they are granted.
+
+So, pulling the threads together. Robotaxis are a real service, but not yet an all-weather one. Driverless trucks appear to be in production, with the factory setting the pace. Defense autonomy has capital, and still needs contracts to match. On general-purpose robot brains, we said on December 25th to watch whether Nvidia would confirm the release and license terms of its GR00T 2 model by month-end. We have not found that confirmation.
+
+The biggest open question is who can keep these machines working on the bad days, and at what cost.
+
+Three catalysts are close. The first is any regulator's response to the Cybercab report. The second is CES in early January, where Agility is due to show its Digit 5 humanoid. A price or an intervention rate there would be worth more than another demonstration. The third is Aurora's two-hundred-truck milestone.
+
+And here is what would change our mind. Aurora raises its weekly build rate without another delay, or a robotaxi fleet publishes its uptime through a full winter. Either would suggest the limits around the machine are starting to give.
+
+That's the briefing for today. Stay cautiously optimistic.

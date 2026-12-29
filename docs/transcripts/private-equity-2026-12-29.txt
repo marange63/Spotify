@@ -1,0 +1,55 @@
+Good morning, it's Tuesday, December 29th, 2026, and this is your private equity briefing from Cautious Optimism.
+
+Here's the thesis. The exit logjam is now an argument about price. Many companies can be sold, but perhaps not at the value on the sponsor's books. Waiting for that value has a cost. Limited partners bear it, and sponsors rarely spell it out.
+
+The way in is a remark from David Solomon, the chief executive of Goldman Sachs. According to a Bloomberg report that circulated on December 28th, he told a group of private equity executives to stop complaining and start selling. It reportedly happened at a private dinner at his New York home in late November. The executives had been discussing why they couldn't return cash to their investors.
+
+Solomon is not a neutral witness. Goldman earns advisory and underwriting fees when sponsors sell. But he can be conflicted and still be right, so his argument deserves a test on its merits.
+
+Start with the evidence on his side. PitchBook counted fewer than 1,200 global buyout exits this year through December 15th. That's the lowest level in six years, although the year wasn't quite finished.
+
+The cash tells a similar story. On MSCI data, distributions to investors in the first half came to 9% of net asset value. The Bloomberg report calls that well below the long-run average, but it gives no figure for the average. This is also a half-year number, so don't set it against the annual rates you've heard elsewhere. The direction is clear enough. Limited partners are getting less back than they're used to.
+
+Now the evidence that complicates it. Last Wednesday, we used Mergermarket's North American tally to argue that exits should be measured in dollars. Through mid-December, the number of exits there was up 4%, while their value fell 18%. That covers a different region and uses different definitions, so it doesn't cancel out PitchBook's global count. But it does show that companies are being sold. We don't have a recent sale to set against its sponsor's last mark, so no single deal tests our thesis yet. What the totals do show is that proceeds are scarce.
+
+And there's a line for those proceeds. You've heard this figure from us before. PitchBook counts nearly fourteen thousand US sponsor-owned companies awaiting a sale. So a sponsor waiting for the market to reopen is waiting alongside everyone else, for many of the same buyers.
+
+So if sales are possible, why wait? Sponsors have a respectable answer. Selling a good company into a weak bid hands value to the buyer. And a limited partner who needs cash doesn't have to force that sale. It can sell its own fund stake in the secondary market instead.
+
+That answer has a flaw. It moves the discount onto the limited partner, while the sponsor keeps its mark. The investor who needed cash takes a real loss, and the reported value of the company never gets tested.
+
+There are also less noble reasons to hold, and this part is our inference. A sale below the mark turns an estimate into a result. It can raise questions about similar companies still in the portfolio. And it ends a stream of fees. On December 24th, we argued that public shareholders reward managers for durable fees more than for exits. That gives a listed manager one more reason to be patient.
+
+But waiting isn't free. According to iCapital, about a quarter of US sponsor-backed companies have now been held for eight years or longer. The average from 2012 to 2024 was 19%.
+
+Here's what that kind of delay does to returns. This is our own arithmetic, purely as an illustration. Double your money in five years, and you've earned roughly 15% a year. Double it in eight years, and you've earned roughly 9%. The multiple is identical. The sponsor can still advertise two times invested capital. But the limited partner went three extra years without money it could have put to work elsewhere.
+
+Now apply the same thinking to a discount. Suppose an investor needs a 10% annual return. A buyer offers 25% below the mark today. Taking that offer is worth about the same as waiting three years and then collecting the mark in full, if the mark doesn't grow in the meantime.
+
+So three years is roughly the break-even. A sponsor who can get full price sooner is right to refuse. Beyond that, growth has to pay for the delay. On a five-year wait, the company would need to grow in value by nearly 4% a year just to match the discounted offer. That may not sound demanding. But it also assumes the mark was right to begin with. The question for any sponsor holding out is simple. How long will it take, and what growth are you counting on?
+
+So what is the right price? That Bloomberg report on the Solomon dinner offers one clue. Stakes in funds run by Thoma Bravo and Vista, two managers known for software buyouts, were priced at discounts of 25% or more in the secondary market. Both firms declined to comment. We don't know which funds were involved, or how many trades sit behind the figure.
+
+On December 24th, we looked at whether doubts about software marks could explain the weakness in listed managers' shares. We called that story still a suspicion. Thoma Bravo and Vista aren't listed, so this doesn't settle that question. But it's the first pricing evidence we've brought you that points toward doubts about software marks.
+
+It still isn't proof that the marks are wrong. A discount on a fund stake is not a discount on a company. It also reflects future fees, the remaining life of the fund, and commitments not yet drawn. And it reflects how badly the seller needs cash. The fair conclusion is that buyers want to be paid for uncertainty, and that software-heavy funds are carrying plenty of it.
+
+Now compare that with a corner of the secondary market where the sponsor runs the sale. In the first half of this year, single-asset continuation vehicles priced at an average discount of just 2.9%. That number reaches us through a secondary source, so treat it as indicative.
+
+The two discounts measure different things. One is an average for single companies, chosen by their sponsors. The other describes stakes in whole funds at two particular managers. So the gap between them can't tell you that anyone's marks are inflated.
+
+It does raise a question, and there are two ways to answer it. The benign answer is selection. Sponsors tend to put their best companies into these vehicles, and the best companies should sell close to their marks. The skeptical answer is influence. The sponsor sets the mark, and it also runs the process that appears to confirm it.
+
+One piece of evidence would help separate the two. Watch what happens when those companies are eventually sold to an independent buyer. If they earn a competitive return on what the continuation vehicle paid, that favors selection. If they fall short, that favors influence.
+
+Suppose sponsors do take Solomon's advice. Three things could follow, and all three are our inference. First, it may look like bad news. Reported values would fall while cash distributions rose. Limited partners should generally prefer that to steady marks and no cash.
+
+Second, be careful with the returns that secondary buyers report. Buy a stake at 25% below its reported value, then carry it at that value, and you've booked a gain of about a third. No company in the fund had to improve. Early performance in a secondaries fund can simply be the purchase discount, so ask how much of it has been realized.
+
+Third, timing matters. If many sponsors sell at once, the extra supply could push prices lower. That rewards whoever moves first, and it makes waiting for the crowd the riskier choice.
+
+So where does the cycle stand? Sales are happening, but buyers and sponsors haven't agreed on what the remaining companies are worth. That disagreement is the biggest unresolved risk. The complacent read is that a mark is simply cash that's running late. The overdone read is that a 25% discount on some fund stakes means the companies inside are worth a quarter less. The evidence we have doesn't support either one.
+
+Three things will test this. First, late-January earnings from the listed managers, and whether realizations pick up. Second, full-year data on exits and distributions, which will show whether the second half was any better than the first. Third, and most important, the price of early 2027 sales against the last reported mark. If companies sell at or above their marks, the marks were sound, and the remaining question is whether the wait was worth it. If they sell below, Solomon had a point, whatever his motives.
+
+That's the briefing for December 29th. Thanks for listening, and I'll talk to you next time.
