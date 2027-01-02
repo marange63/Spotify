@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Products &amp; Applications — Transcript</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:1.125rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .show a { text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; text-decoration:none; opacity:.7; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:.4rem 0 .25rem; }
+  .date { opacity:.6; font-size:.95rem; margin:0 0 2rem; }
+  p { margin:0 0 1.15rem; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="show"><a href="https://marange63.github.io/Spotify/">Cautious Optimism Briefings</a></p>
+    <h1>AI Products &amp; Applications</h1>
+    <p class="date">Transcript · January 2, 2027</p>
+    <p>Good morning, it's Saturday, January 2nd, and this is your Cautious Optimism briefing on AI products. One disclosure up front: Anthropic makes the model behind this show, and one of its products appears in today's briefing.</p>
+    <p>Today's thesis is about unbundling. An AI agent used to arrive as one package with three parts. There's the model. There's the harness, meaning the software loop that gives the model its tools and runs its work. And there's the administrative layer, which controls who can use it. Those parts are starting to come apart. That changes who you buy from, and what you end up paying.</p>
+    <p>Start with the clearest example. Amazon Web Services has a preview called Bedrock Managed Agents for OpenAI. Press coverage from Unite.AI dates it to December 28th. Plenty of clouds will sell you access to someone else's model. This goes a step further. Amazon is running OpenAI's own agent harness, the one behind its Codex coding tool, as a managed service.</p>
+    <p>AWS's documentation is explicit about that. It describes both the models and the Codex harness as third-party content provided by OpenAI. But you sign in with an AWS identity role. The documentation says, quote, "You don't need an OpenAI API key."</p>
+    <p>So a team that already runs on Amazon can use OpenAI's agent loop under the access rules it has today. It doesn't need to manage a separate OpenAI credential. For a large company, that removes a real piece of friction.</p>
+    <p>A skeptical buyer's first question is whether OpenAI sees the work. AWS answers it directly: quote, "Nothing is shared with OpenAI." It says the service calls OpenAI models hosted on Bedrock, and doesn't send your session data to OpenAI. That's the vendor's own statement, not an outside audit. But it's a clear commitment, and a security team can hold Amazon to it.</p>
+    <p>Now the limits, because this is a preview. The biggest one is isolation between users, and there isn't any. Anyone in your account and region with the right permissions can see, use, and delete every session and every saved agent there. For a small pilot team, that's manageable. For a company-wide rollout, it's a blocker.</p>
+    <p>The price is unsettled too. There's no additional charge for the service during the preview. You still pay for OpenAI model inference, and for the AWS resources your application uses. And AWS says pricing is subject to change at general availability. So no extra fee describes today. It doesn't describe the product you'd be running next year.</p>
+    <p>There's a smaller sign of immaturity. Sessions created on an earlier endpoint don't carry over to this one, so those users have to start new sessions. We also found no named customers, no reliability data, and no production results.</p>
+    <p>This extends a pattern. On December 24th, we covered AWS Greenlight, which moves the rule check outside the agent. Now the hosting of the agent is separating from the company that built it. Amazon is selling the layers around the agent, even when the agent isn't its own.</p>
+    <p>The way you pay changes as well. In mid-December, OpenAI put ChatGPT and Codex on one shared usage allowance. Buy from OpenAI, and the work draws on that allowance. Buy through Bedrock, and you pay for inference plus AWS resources. We don't have the size of the allowance, so we can't tell you which route is cheaper.</p>
+    <p>So here's the takeaway for an AWS customer. This is a good reason to run a pilot. It isn't yet a reason to standardize.</p>
+    <p>Amazon is hosting another company's agent. Google is doing something related, but different. It's making room for other companies' models under its own controls.</p>
+    <p>That comes from Google's December recap, published on the 29th. It says the Gemini agent for businesses has expanded globally, on web and mobile. And it says the admin controls can, quote, "also include models from Anthropic and OpenAI." The recap covers a whole month and doesn't date this item, so we can't tell you exactly when it arrived.</p>
+    <p>Be careful about what that wording covers. It describes models within Google's admin controls. It doesn't say Google is hosting Anthropic's or OpenAI's agents. It doesn't say whether features are equal across models. And we found no figure for how many customers use the option.</p>
+    <p>The obvious reading of both stories is that the big clouds are becoming neutral. We'd challenge that, and this is our inference. Each platform gives up exclusivity on the model. In return, it keeps the customer relationship and the administrative layer.</p>
+    <p>That may be the better seat. Swapping one model for another could become fairly easy. Moving your permissions, your policies, and your saved agents is likely to be much harder. So a company could escape lock-in to a model, and walk into lock-in to a control layer. The takeaway on Google: a choice of models is useful, but it isn't the same as independence from the platform.</p>
+    <p>If the harness can be bought separately, then it matters what the harness does to your bill. That brings us to Anthropic, and to a question we left open.</p>
+    <p>On December 24th, we covered Claude Sonnet 5.6. We said we'd found no measurement of what its new defaults would cost. Now there's a partial answer. The tracking site llm-stats says Anthropic reports that Sonnet 5.6 costs about ten percent more per task in Claude Code, at default settings. The wording we have doesn't say what that's measured against. The reason given is that additional tools are included in the model's context.</p>
+    <p>That figure needs some care. If the comparison is with the previous Sonnet, the model changed too, so the number suggests a harness effect without isolating one. Sonnet 5.6 also shipped with a lower default effort level. On its own, that would be expected to push cost down, and the figure doesn't separate it out. We haven't seen the Anthropic document behind any of this. And the claim covers Claude Code at its defaults, not Sonnet everywhere.</p>
+    <p>It also isn't proof of worse value. We have nothing on whether those extra tools improve the results. If they do, ten percent could be money well spent.</p>
+    <p>But look at where the increase is said to come from. The list price didn't move. On the reported explanation, the cost of a task did, because the harness put more into the context. If that's right, choosing a harness is a cost decision, as well as a convenience.</p>
+    <p>Put the three stories together, and a buyer has three separate questions to ask. Who hosts the harness? Who administers it? And what does it add to the cost of each task?</p>
+    <p>For engineering and finance teams, the third question has a practical consequence. A harness update could change the bill without any change to the price list. So measure cost per task when the harness changes, not only when the model does. Otherwise an increase could show up on an invoice, with no obvious cause.</p>
+    <p>The first two questions matter more to vendors, and what follows is our inference. Take the independent companies that sell agent orchestration and governance. Large platforms now offer managed hosting, and administration across several labs' models. That narrows the space. The stronger ground for an independent is working across clouds, where a customer doesn't want any single platform in charge. We have no evidence of lost share yet.</p>
+    <p>OpenAI faces a trade of its own. Selling through Amazon could reach customers who prefer to buy from the cloud they already use. The cost is sharing that customer relationship with Amazon. Whether that's a good deal depends on adoption, and we found no adoption figures.</p>
+    <p>Three things to watch. First, whether AWS sets a fee or a general availability date once the preview ends. Second, whether a named customer reports production results from running Codex through Bedrock. Third, whether anyone publishes cost per task for the same model in different harnesses. That last number is the one that would really test today's thesis.</p>
+    <p>That's the briefing. Stay cautiously optimistic, and I'll talk to you tomorrow.</p>
+  </main>
+</body>
+</html>

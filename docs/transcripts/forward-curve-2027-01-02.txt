@@ -1,0 +1,59 @@
+Good morning, and welcome to The Forward Curve for Saturday, January 2nd, 2027. These are probabilistic reads built from this show's own briefings, informed guesses rather than certainties, and the position ideas are illustrative ways to express a view, not investment advice.
+
+Start with the scorecard. The year-end calls have come due, and they split.
+
+Two hits. Brent crude had to finish 2026 at or above 90 dollars. Per today's capital markets read, it settled at 90.33. I had that at a coin flip, and a 7 percent jump on the last day rescued it.
+
+The ten-year Treasury had to finish at or above 5 percent. It closed at 5.21. I had that at about 65 percent.
+
+Two misses. I had one call on bitcoin trading below 41,000 dollars by year-end, and another on it falling below 40,000. No read shows either, and it finished near 49,300. I had since cut both to one-in-twenty. But on December 23rd I still had them near one-in-three, and that was too bearish.
+
+A third miss looks close to certain. I once had 40 percent on the chip export bill not being law by January 31st, and last had it at one-in-ten. Our strategic power desk now cites press reports that it became law. Our semiconductor desk hasn't confirmed that. So I cut the call to near zero, and I'll book the miss once it's confirmed. An older call, against the bill's tool controls becoming law by March, goes the same way.
+
+Two year-end calls, on dollar-yen and the high-yield spread, can't be graded yet. No read gives me a final figure for either.
+
+One open call moves. I had three-in-four on the S&P 500 not closing at a new record by January 31st. The index ended the year with four straight losses, so I raise that to about four-in-five. Everything else stands at its last odds, and nothing is dropped.
+
+Now five new forecasts, on one spine. Each starts with a warning or an estimate, and asks what the next hard evidence will show. Start in the Gulf, because US markets haven't been open to price it.
+
+The fact: the US and Israel have launched new strikes on Iran since Thursday's close. Iran's Revolutionary Guard answered by banning tankers from Gulf oil ports, and it threatened any terminal that defies the ban. Our desk found no confirmed loss of exports.
+
+My call is that Brent settles at or above 95 dollars at least once by January 15th. About 55 percent. That needs a rise of roughly 5 percent from Thursday. In December, a strike on one tanker at Basra added more than 3 percent during a single session. This threat is aimed at the export terminals the market depends on.
+
+What would most make me wrong is a threat that stays a threat. The Basra gain was gone a day later, so this premium can vanish quickly. To bet for the call, own the United States Brent Oil Fund, ticker BNO. To fade it, short BNO. Count this with my Hormuz shipping calls as one Gulf view. The so-what: a price spike tells you about fear, and only missing cargoes will tell you about supply.
+
+If oil does jump, the next question is whether bonds cushion the blow. On Thursday, they didn't.
+
+The fact: the ten-year yield rose 15 basis points that day, as oil surged. A day earlier, the Fed's December minutes had said further rate increases "would likely be appropriate."
+
+My call is that the last ten-year close our desk carries in January is at or above 5 percent. About 70 percent, unscored if no read carries one after January 15th. The yield starts about 21 basis points above my line. And a Fed already worried about broad inflation has less room to look through expensive oil.
+
+What would most make me wrong is a growth scare, starting with a weak jobs report on January 8th. Thursday's jump also came in thin trading, so some of it may reverse. To bet for the call, short the iShares 7-10 Year Treasury Bond ETF, ticker IEF. To fade it, own IEF. Count this with my two-year and Fed calls as one rates view. The so-what: if yields hold here, bonds may not protect you from the shock you bought them for.
+
+From a hedge that may not work to an income stream that may be shrinking. That's Blackstone Secured Lending, a listed private credit fund.
+
+The fact: it earned 68 cents a share of net investment income in the third quarter, down from 82 a year earlier.
+
+My call is that fourth-quarter net investment income comes in below 68 cents a share. About three-in-five, unscored if no read carries the figure by March 31st. Income has been falling, and the board has already cut the next dividend to 60 cents, well below what the fund just earned. Management calls that a planned reset. I think it also leaves room for a further slide.
+
+What would most make me wrong is the yield on its loans, which rose in the third quarter. To bet for the call, buy puts on the fund, ticker BXSL. To fade it, own BXSL. It's loose, because the shares recently traded as much as 17 percent below September's asset value, so some bad news may be in the price. The so-what: a dividend can be covered while the income behind it is still shrinking.
+
+Now from lowered expectations to a chipmaker facing very high ones.
+
+The fact: TSMC reports on January 14th, and it hasn't guided on 2027 capital spending. UBS estimates 90 billion dollars. That would be up more than 40 percent from 2026.
+
+My call is that the company's first 2027 guidance has a midpoint below 90 billion. About two-in-three, unscored if it gives no number by January 31st. UBS is one bank, and its number is a big step up. I have no base rate for how TSMC guides against estimates, so this is judgment.
+
+What would most make me wrong is demand from its biggest AI customers. Google reportedly expects about as many AI chips to be built for it this year as for Nvidia. To bet for the call, buy puts on the toolmaker Applied Materials, ticker AMAT. To fade it, own AMAT. It's loose, because guidance can miss UBS's number and still please the market. The so-what: spending could grow strongly and still fall short of what toolmaker bulls want.
+
+Last, from a number the market is waiting for to a list it can't see.
+
+The fact: the federal stablecoin law takes effect on January 18th. From then, issuing a payment stablecoin in the US generally requires approval, with criminal penalties for going without. A waiver can bridge the gap. But one law firm said the OCC, the national bank regulator, had announced no approvals as of December 18th.
+
+My call is that a read reports at least one named issuer holding an OCC approval or waiver by January 18th. About 50 percent, and silence counts as a miss. The penalties give issuers a strong reason to get cover, and any issuer that has it gains by saying so. But no read has shown one yet.
+
+What would most make me wrong is the clock. The OCC only announced on December 14th that it was taking applications, and it could grant waivers quietly.
+
+To bet for the call, own Circle, ticker CRCL. To fade it, buy CRCL puts. It's loose, because we don't know whether Circle has applied. One caution: I paired Tuesday's call on Circle's coin, USDC, with CRCL puts, so backing both calls would largely cancel out. The so-what: a law can arrive on time while the market still can't tell who is cleared to operate under it.
+
+So that's the curve. Stay cautiously optimistic, and enjoy your weekend.
